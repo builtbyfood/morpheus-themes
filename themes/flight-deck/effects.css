@@ -1,0 +1,39 @@
+/* Flight Deck — effects.css (v0.8.0): the captain's seat. Display bezel corners, a heading tape along the bottom,
+   and behind every page the view from the left seat: windscreen, glareshield and glass displays, with the view
+   outside cycling (sunset cruise, night over the city, dusk approach) while the horizon banks gently.
+   Original artwork (generic cockpit, no real aircraft). Fainter away from the dashboard. */
+html[data-theme="flight-deck"]::before {
+  content: ""; position: fixed; inset: 0; z-index: 2147483000; pointer-events: none;
+  background:
+    linear-gradient(var(--mt-accent), var(--mt-accent)) 8px 8px / 22px 2px no-repeat,
+    linear-gradient(var(--mt-accent), var(--mt-accent)) 8px 8px / 2px 22px no-repeat,
+    linear-gradient(var(--mt-accent), var(--mt-accent)) calc(100% - 8px) 8px / 22px 2px no-repeat,
+    linear-gradient(var(--mt-accent), var(--mt-accent)) calc(100% - 8px) 8px / 2px 22px no-repeat,
+    linear-gradient(var(--mt-accent), var(--mt-accent)) 8px calc(100% - 8px) / 22px 2px no-repeat,
+    linear-gradient(var(--mt-accent), var(--mt-accent)) 8px calc(100% - 8px) / 2px 22px no-repeat,
+    linear-gradient(var(--mt-accent), var(--mt-accent)) calc(100% - 8px) calc(100% - 8px) / 22px 2px no-repeat,
+    linear-gradient(var(--mt-accent), var(--mt-accent)) calc(100% - 8px) calc(100% - 8px) / 2px 22px no-repeat;
+  opacity: .7;
+}
+html[data-theme="flight-deck"]::after {
+  content: ""; position: fixed; left: 25vw; right: 25vw; bottom: 0; height: 14px; z-index: 2147483000; pointer-events: none;
+  border-top: 1px solid var(--mt-accent); background-color: rgba(5,8,12,.85);
+  background-image:
+    repeating-linear-gradient(90deg, var(--mt-fg) 0 1px, transparent 1px 10px),
+    repeating-linear-gradient(90deg, var(--mt-accent-2) 0 2px, transparent 2px 50px);
+  background-size: 100% 5px, 100% 10px; background-repeat: repeat-x;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+          mask: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="flight-deck"]::after { animation: mt-fd-tape 9s ease-in-out infinite alternate; }
+}
+@keyframes mt-fd-tape { to { background-position: 120px 0, 120px 0; } }
+
+/* the view from the left seat: artwork 1600x400 at 46vh tall (184vh wide), centred */
+html[data-theme="flight-deck"] body::before {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 46vh; z-index: -1; pointer-events: none;
+  background: url("mt/cockpit.svg") calc(50vw - 92vh) 100% / auto 100% no-repeat; opacity: .5;
+  -webkit-mask: linear-gradient(to top, #000 70%, rgba(0,0,0,.35)); mask: linear-gradient(to top, #000 70%, rgba(0,0,0,.35));
+}
+html[data-theme="flight-deck"] body:not([data-page="dashboard/index"])::before { opacity: .32; }

@@ -1,0 +1,19 @@
+{
+  "code": "concourse",
+  "name": "Concourse",
+  "description": "Airport terminal: terrazzo floors, wayfinding yellow on charcoal, a departures-board banner and gate captions, and behind every page the view through the terminal glass of jets at the gate, taxiing and taking off",
+  "base": "hpe",
+  "dark": false,
+  "neutrals": [[0, "#000000"], [0.3, "#1f2329"], [0.46, "#4a525e"], [0.8, "#a8b0ba"], [0.91, "#dcdfe3"], [0.95, "#eeedea"], [1, "#f7f6f2"]],
+  "accents": [
+    {"hues": [140, 195], "minSat": 0.3, "color": "#1f2329", "ref": "#01a982"},
+    {"hues": [195, 225], "minSat": 0.3, "color": "#2f6db5", "ref": "#146e97"}
+  ],
+  "vars": {
+    "--mt-accent": "#ffcc00",
+    "--mt-sign": "#1f2329",
+    "--mt-link": "#2f6db5",
+    "--mt-bg": "#f7f6f2",
+    "--mt-fg": "#1f2329"
+  }
+}

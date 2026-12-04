@@ -1,0 +1,54 @@
+{
+  "code": "orbital-drop",
+  "name": "Orbital Drop",
+  "description": "Drop-pod trooper: gunmetal, hazard yellow, stencil caps and warning stripes",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#0d0f12"
+    ],
+    [
+      0.133,
+      "#14171c"
+    ],
+    [
+      0.22,
+      "#262b33"
+    ],
+    [
+      0.5,
+      "#7a828e"
+    ],
+    [
+      1,
+      "#eef1f4"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#f5c400",
+      "ref": "#01a982"
+    }
+  ],
+  "exact": {
+    "#1ed8ae": "#ffd84a"
+  },
+  "vars": {
+    "--mt-accent": "#f5c400",
+    "--mt-accent-2": "#ff6a13",
+    "--mt-bg": "#0d0f12",
+    "--mt-fg": "#eef1f4",
+    "--mt-on-accent": "#111111"
+  }
+}

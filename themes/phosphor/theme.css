@@ -1,0 +1,6 @@
+/* Phosphor — theme.css (v0.1.0) */
+html[data-theme="phosphor"] body, html[data-theme="phosphor"] body * {
+  font-family: "IBM Plex Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", "Courier New", monospace !important;
+}
+html[data-theme="phosphor"] body { text-shadow: 0 0 3px var(--mt-glow); }
+html[data-theme="phosphor"] ::selection { background: var(--mt-accent); color: #000; }

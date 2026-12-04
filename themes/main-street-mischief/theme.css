@@ -1,0 +1,31 @@
+/* Main Street Mischief — theme.css (v0.7.0). Original artwork, characters and captions. */
+html[data-theme="main-street-mischief"] #app-header { box-shadow: inset 0 -3px 0 #c8312b, 0 4px 0 -1px #2f8f5b !important; }
+html[data-theme="main-street-mischief"] .dashboard-widget {
+  border: 1px solid #22392f !important; border-radius: 8px !important; box-shadow: 0 2px 10px rgba(0,0,0,.35) !important;
+}
+html[data-theme="main-street-mischief"] .dashboard-widget-header { border-bottom: 2px dashed rgba(242,184,75,.35) !important; }
+html[data-theme="main-street-mischief"] .dashboard-widget-header::after {
+  content: "❄"; float: right; color: #cfe2f7; opacity: .6; font-size: 12px;
+}
+html[data-theme="main-street-mischief"] h1.title::after {
+  display: block; margin-top: 2px; font: italic 600 12px/1.4 Georgia, "Times New Roman", serif; color: #f2b84b;
+}
+html[data-theme="main-street-mischief"] body h1.title::after                                 { content: "Pine Hollow · Christmas Eve"; }
+html[data-theme="main-street-mischief"] body[data-page="instances/index"] h1.title::after    { content: "Every house on the street · count them before the imps do"; }
+html[data-theme="main-street-mischief"] body[data-page="serverGroups/index"] h1.title::after { content: "The town square"; }
+html[data-theme="main-street-mischief"] body[data-page^="backups/"] h1.title::after          { content: "Spare presents · hidden in the attic"; }
+html[data-theme="main-street-mischief"] body[data-page^="networks/"] h1.title::after         { content: "The string lights · somebody chewed through one again"; }
+html[data-theme="main-street-mischief"] body[data-page^="storage"] h1.title::after           { content: "The toy shop stockroom"; }
+html[data-theme="main-street-mischief"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Christmas catalog · circle what you want"; }
+html[data-theme="main-street-mischief"] body[data-page^="policies"] h1.title::after          { content: "House rules · keep the imps out of the kitchen"; }
+html[data-theme="main-street-mischief"] body[data-page^="logs"] h1.title::after              { content: "Overheard at the diner"; }
+html[data-theme="main-street-mischief"] body[data-page^="users"] h1.title::after             { content: "Nice list"; }
+html[data-theme="main-street-mischief"] body[data-page="dashboard/index"] .main.container::before {
+  content: "Pine Hollow Main Street · shops open late · imp sightings: several";
+  display: block; margin: 10px 0 14px; padding: 9px 14px; border-radius: 8px; border: 1px solid #22392f;
+  border-left: 4px solid #c8312b; background: #142520; font: italic 600 13px/1.4 Georgia, serif; color: #f6f1e4;
+}
+html[data-theme="main-street-mischief"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="main-street-mischief"] tr.empty-table-tableRow td::after {
+  content: "Empty. Check under the tree, and behind the couch, and inside the chimney."; font-size: 13px; color: #7f9a8c; font-style: italic;
+}

@@ -1,0 +1,54 @@
+{
+  "code": "neon-grid",
+  "name": "Neon Grid",
+  "description": "Synthwave night drive: deep violet, hot pink, electric cyan and a horizon grid",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#140a26"
+    ],
+    [
+      0.133,
+      "#1b0f33"
+    ],
+    [
+      0.22,
+      "#2f1c55"
+    ],
+    [
+      0.5,
+      "#8a72b8"
+    ],
+    [
+      1,
+      "#f6eeff"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#ff2a93",
+      "ref": "#01a982"
+    }
+  ],
+  "exact": {
+    "#1ed8ae": "#00e5ff"
+  },
+  "vars": {
+    "--mt-accent": "#ff2a93",
+    "--mt-accent-2": "#00e5ff",
+    "--mt-accent-3": "#ffb000",
+    "--mt-bg": "#140a26",
+    "--mt-fg": "#f6eeff"
+  }
+}

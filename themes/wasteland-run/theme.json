@@ -1,0 +1,12 @@
+{
+  "code": "wasteland-run",
+  "name": "Wasteland Run",
+  "description": "Post-apocalyptic road run: rust and sand, riveted scrap-metal panels, stencilled headings, a fuel gauge on empty, dunes, dust storms and heat haze",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [[0, "#000000"], [0.11, "#1a120b"], [0.133, "#241810"], [0.22, "#3a2616"], [0.5, "#a88a6a"], [1, "#f3e2c7"]],
+  "neutralSaturation": 0.22,
+  "accents": [{"hues": [140, 195], "minSat": 0.3, "color": "#d9531e", "ref": "#01a982"}],
+  "exact": {"#1ed8ae": "#e8b04b"},
+  "vars": {"--mt-accent": "#d9531e", "--mt-accent-2": "#e8b04b", "--mt-chrome": "#c0c6cc", "--mt-bg": "#1a120b", "--mt-fg": "#f3e2c7"}
+}

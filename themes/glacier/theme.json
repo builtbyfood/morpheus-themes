@@ -1,0 +1,52 @@
+{
+  "code": "glacier",
+  "name": "Glacier",
+  "description": "Calm arctic night: slate blues and frost cyan, easy on the eyes",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#1b2230"
+    ],
+    [
+      0.133,
+      "#222a3a"
+    ],
+    [
+      0.22,
+      "#323c50"
+    ],
+    [
+      0.5,
+      "#8792a8"
+    ],
+    [
+      1,
+      "#eceff4"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#88c0d0",
+      "ref": "#01a982"
+    }
+  ],
+  "exact": {
+    "#1ed8ae": "#8fbcbb"
+  },
+  "vars": {
+    "--mt-accent": "#88c0d0",
+    "--mt-bg": "#1b2230",
+    "--mt-fg": "#eceff4"
+  }
+}

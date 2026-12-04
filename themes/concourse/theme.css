@@ -1,0 +1,63 @@
+/* Concourse — theme.css (v0.8.1). Airport wayfinding look. Original captions; no airport or airline marks. */
+html[data-theme="concourse"] body, html[data-theme="concourse"] button, html[data-theme="concourse"] input {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+/* charcoal sign header with a yellow rule */
+html[data-theme="concourse"] #app-header > header, html[data-theme="concourse"] #app-header { background: var(--mt-sign) !important; }
+html[data-theme="concourse"] #app-header { box-shadow: inset 0 -3px 0 var(--mt-accent) !important; }
+html[data-theme="concourse"] #app-header a, html[data-theme="concourse"] #app-header a *,
+html[data-theme="concourse"] #app-header [class*="_top-nav_"] * { color: #fff !important; }
+html[data-theme="concourse"] #app-header [class*="_top-nav_"] a:hover,
+html[data-theme="concourse"] #app-header [class*="_top-nav_"] a:hover * { color: var(--mt-accent) !important; }
+html[data-theme="concourse"] #app-header [class*="_sub-nav_"] { background: #2a2f37 !important; }
+html[data-theme="concourse"] #app-header input { background: #fff !important; color: #1f2329 !important; }
+/* panels are signs: charcoal title strip, yellow text, a gate-number tab */
+html[data-theme="concourse"] .dashboard-widget {
+  background: #fff !important; border: 1px solid #dcdfe3 !important; border-radius: 6px !important; overflow: hidden;
+}
+html[data-theme="concourse"] .dashboard-widget-header {
+  background: var(--mt-sign) !important; color: var(--mt-accent) !important; font-weight: 700; letter-spacing: .04em;
+  padding-left: 46px !important; position: relative;
+}
+html[data-theme="concourse"] .dashboard-widget-header::before {
+  content: "✈"; position: absolute; left: 0; top: 0; bottom: 0; width: 34px; display: grid; place-items: center;
+  background: var(--mt-accent); color: var(--mt-sign); font-size: 15px;
+}
+html[data-theme="concourse"] .btn-primary, html[data-theme="concourse"] .btn.btn-primary {
+  background: var(--mt-sign) !important; border-color: var(--mt-sign) !important; color: var(--mt-accent) !important; border-radius: 4px !important; font-weight: 700;
+}
+html[data-theme="concourse"] a { color: var(--mt-link); }
+/* gate captions */
+html[data-theme="concourse"] h1.title::after {
+  display: inline-block; margin: 4px 0 0; padding: 2px 8px; border-radius: 3px; background: var(--mt-sign); color: var(--mt-accent);
+  font: 700 11px/1.5 "Segoe UI", Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase;
+}
+html[data-theme="concourse"] body h1.title::after                                 { content: "Concourse B · this way"; }
+html[data-theme="concourse"] body[data-page="instances/index"] h1.title::after    { content: "Gates 1–99 · now boarding"; }
+html[data-theme="concourse"] body[data-page="serverGroups/index"] h1.title::after { content: "Terminals"; }
+html[data-theme="concourse"] body[data-page^="backups/"] h1.title::after          { content: "Baggage claim · nothing left behind"; }
+html[data-theme="concourse"] body[data-page^="networks/"] h1.title::after         { content: "Connections · moving walkway →"; }
+html[data-theme="concourse"] body[data-page^="storage"] h1.title::after           { content: "Cargo terminal"; }
+html[data-theme="concourse"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Duty free · take what you need"; }
+html[data-theme="concourse"] body[data-page^="policies"] h1.title::after          { content: "Security checkpoint · liquids in a clear bag"; }
+html[data-theme="concourse"] body[data-page^="users"] h1.title::after             { content: "Passengers"; }
+html[data-theme="concourse"] body[data-page^="logs"] h1.title::after              { content: "Announcements"; }
+html[data-theme="concourse"] body[data-page^="workflows/"] h1.title::after,
+html[data-theme="concourse"] body[data-page^="tasks/"] h1.title::after            { content: "Ground crew · turnaround in 40 minutes"; }
+/* the departures board above the dashboard */
+html[data-theme="concourse"] body[data-page="dashboard/index"] .main.container::before {
+  content: "DEPARTURES    MORPHEUS 9.1    GATE B12    ON TIME"; white-space: pre;
+  display: block; margin: 10px 0 14px; padding: 9px 16px; border-radius: 4px; background: #111418;
+  font: 700 14px/1.4 Consolas, "Courier New", monospace; letter-spacing: .14em; color: var(--mt-accent);
+  box-shadow: inset 0 -1px 0 #2a2f37, inset 0 14px 0 rgba(255,255,255,.03);
+}
+html[data-theme="concourse"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="concourse"] tr.empty-table-tableRow td::after { content: "No flights at this gate. Check the departures board."; font-size: 13px; color: #4a525e; }
+html[data-theme="concourse"] footer.footer { border-top: 3px solid var(--mt-accent) !important; }
+
+/* top-right toolbar (Support, activity, user menu) on the dark header: white like the nav (v0.8.1) */
+html[data-theme="concourse"] #app-header [class*="_toolbar-right_"],
+html[data-theme="concourse"] #app-header [class*="_toolbar-right_"] * { color: #fff !important; }
+/* widget titles are links; keep them sign-yellow on the charcoal strip (v0.8.1) */
+html[data-theme="concourse"] .dashboard-widget-header a,
+html[data-theme="concourse"] .dashboard-widget-header a * { color: var(--mt-accent) !important; }

@@ -1,0 +1,90 @@
+/* Motif Workstation — theme.css (v0.5.0). Original artwork; inspired by 90s UNIX desktops, no product marks. */
+html[data-theme="motif-workstation"] * { border-radius: 0 !important; }
+html[data-theme="motif-workstation"] body {
+  background: #8e93a8 url("mt/weave.svg") 0 0 / 8px 8px repeat !important;
+  font-family: Helvetica, "Nimbus Sans", "Liberation Sans", Arial, sans-serif !important;
+}
+html[data-theme="motif-workstation"] ::selection { background: var(--mt-title); color: #fff; }
+
+/* header: a thick bevelled bar; nav: push buttons */
+html[data-theme="motif-workstation"] #app-header {
+  background: var(--mt-face) !important;
+  border: 3px solid !important; border-color: var(--mt-top) var(--mt-bot) var(--mt-bot) var(--mt-top) !important;
+}
+html[data-theme="motif-workstation"] #app-header > header,
+html[data-theme="motif-workstation"] [class*="_top-nav_"] { background: transparent !important; }
+html[data-theme="motif-workstation"] #app-header, html[data-theme="motif-workstation"] #app-header * { color: #101320 !important; }
+html[data-theme="motif-workstation"] [class*="_top-nav_"] a {
+  border: 2px solid transparent; margin: 2px;
+}
+html[data-theme="motif-workstation"] [class*="_top-nav_"] a:hover {
+  border-color: var(--mt-top) var(--mt-bot) var(--mt-bot) var(--mt-top); background: #c0c4d6 !important;
+}
+
+/* windows: thick Motif bevel, steel-blue title with menu button left, min/max right */
+html[data-theme="motif-workstation"] .dashboard-widget, html[data-theme="motif-workstation"] .modal-content,
+html[data-theme="motif-workstation"] .dropdown-menu, html[data-theme="motif-workstation"] .card {
+  background: var(--mt-face) !important; padding: 3px !important;
+  border: 3px solid !important; border-color: var(--mt-top) var(--mt-bot) var(--mt-bot) var(--mt-top) !important;
+  box-shadow: 3px 3px 0 rgba(0,0,0,.35) !important;
+}
+html[data-theme="motif-workstation"] .dashboard-widget *:not(svg):not(svg *) { color: #101320; }
+html[data-theme="motif-workstation"] .dashboard-widget-header {
+  position: relative; min-height: 22px; padding: 2px 46px 2px 26px !important; margin-bottom: 4px !important;
+  text-align: center; font-weight: 700 !important; font-size: 12px !important;
+  background: var(--mt-title) !important;
+  border: 2px solid; border-color: var(--mt-top) var(--mt-bot) var(--mt-bot) var(--mt-top);
+}
+html[data-theme="motif-workstation"] .dashboard-widget-header, html[data-theme="motif-workstation"] .dashboard-widget-header * { color: #fff !important; }
+html[data-theme="motif-workstation"] .dashboard-widget-header svg { filter: brightness(0) invert(1); }
+html[data-theme="motif-workstation"] .dashboard-widget-header::before {
+  content: ""; position: absolute; left: 1px; top: 50%; width: 20px; height: 18px; margin-top: -9px;
+  background: url("mt/title-menu.svg") 0 0 / 20px 18px no-repeat;
+}
+html[data-theme="motif-workstation"] .dashboard-widget-header::after {
+  content: ""; position: absolute; right: 1px; top: 50%; width: 40px; height: 18px; margin-top: -9px;
+  background: url("mt/title-buttons.svg") 0 0 / 40px 18px no-repeat;
+}
+html[data-theme="motif-workstation"] .dashboard-widget:not(:hover) .dashboard-widget-header { background: var(--mt-title-off) !important; }
+html[data-theme="motif-workstation"] h1.title {
+  display: inline-block; padding: 2px 12px !important; font-size: 14px !important; color: #fff !important; background: var(--mt-title);
+  border: 2px solid; border-color: var(--mt-top) var(--mt-bot) var(--mt-bot) var(--mt-top);
+}
+
+/* controls */
+html[data-theme="motif-workstation"] .btn {
+  background: var(--mt-face) !important; color: #101320 !important; text-shadow: none !important;
+  border: 3px solid !important; border-color: var(--mt-top) var(--mt-bot) var(--mt-bot) var(--mt-top) !important;
+}
+html[data-theme="motif-workstation"] .btn * { color: #101320 !important; }
+html[data-theme="motif-workstation"] .btn:active { border-color: var(--mt-bot) var(--mt-top) var(--mt-top) var(--mt-bot) !important; }
+html[data-theme="motif-workstation"] input:not([type=checkbox]):not([type=radio]), html[data-theme="motif-workstation"] select,
+html[data-theme="motif-workstation"] textarea {
+  background: #c4c8da !important; color: #101320 !important;
+  border: 2px solid !important; border-color: var(--mt-bot) var(--mt-top) var(--mt-top) var(--mt-bot) !important;
+}
+
+/* tables read like a terminal window */
+html[data-theme="motif-workstation"] table td {
+  font-family: "Misc Fixed", "DejaVu Sans Mono", "Liberation Mono", Consolas, monospace !important; font-size: 12px;
+}
+html[data-theme="motif-workstation"] table thead th {
+  background: var(--mt-face) !important; color: #101320 !important;
+  border: 2px solid !important; border-color: var(--mt-top) var(--mt-bot) var(--mt-bot) var(--mt-top) !important;
+}
+html[data-theme="motif-workstation"] table tbody tr:hover td { background: var(--mt-title) !important; }
+html[data-theme="motif-workstation"] table tbody tr:hover td * { color: #fff !important; }
+html[data-theme="motif-workstation"] a { color: #1a2f9c; }
+html[data-theme="motif-workstation"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="motif-workstation"] tr.empty-table-tableRow td::after { content: "ls: no such file or directory"; font: 12px "DejaVu Sans Mono", monospace; color: #3c3f50; }
+
+/* dashboard banner: a message of the day */
+html[data-theme="motif-workstation"] body[data-page="dashboard/index"] .main.container::before {
+  content: "Message of the day:  all filesystems mounted · backups ran clean · please log out of idle sessions";
+  display: block; margin: 8px 0 12px; padding: 8px 12px; color: #33ff66; background: #000;
+  font: 12px "DejaVu Sans Mono", "Liberation Mono", monospace;
+  border: 3px solid; border-color: var(--mt-bot) var(--mt-top) var(--mt-top) var(--mt-bot);
+}
+html[data-theme="motif-workstation"] body { padding-bottom: 60px; }
+html[data-theme="motif-workstation"] footer.footer { background: var(--mt-face) !important; }
+html[data-theme="motif-workstation"] footer.footer, html[data-theme="motif-workstation"] footer.footer * { color: #101320 !important; }

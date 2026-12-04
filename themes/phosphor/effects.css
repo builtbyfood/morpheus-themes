@@ -1,0 +1,11 @@
+/* Phosphor — effects.css (v0.1.0): scanlines, vignette, faint flicker. */
+html[data-theme="phosphor"]::after {
+  content: ""; position: fixed; inset: 0; z-index: 2147483000; pointer-events: none;
+  background:
+    repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at center, transparent 60%, rgba(0,0,0,.45) 100%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="phosphor"]::after { animation: mt-ph-flicker 6s infinite; }
+}
+@keyframes mt-ph-flicker { 0%, 96%, 100% { opacity: 1; } 97% { opacity: .85; } 98% { opacity: 1; } 99% { opacity: .9; } }

@@ -1,0 +1,17 @@
+{
+  "code": "main-street-mischief",
+  "name": "Main Street Mischief",
+  "description": "Christmas Eve in 1980s small-town Pine Hollow: pine-night greens, holiday red and warm window gold, snow, a lit Main Street, and a gang of frost imps (original characters) causing trouble now and then",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [[0, "#000000"], [0.11, "#0e1a16"], [0.133, "#142520"], [0.22, "#22392f"], [0.5, "#7f9a8c"], [1, "#f6f1e4"]],
+  "accents": [{"hues": [140, 195], "minSat": 0.3, "color": "#c8312b", "ref": "#01a982"}],
+  "exact": {"#1ed8ae": "#f2b84b", "#01a982": "#c8312b"},
+  "vars": {
+    "--mt-accent": "#c8312b",
+    "--mt-accent-2": "#f2b84b",
+    "--mt-accent-3": "#2f8f5b",
+    "--mt-bg": "#0e1a16",
+    "--mt-fg": "#f6f1e4"
+  }
+}

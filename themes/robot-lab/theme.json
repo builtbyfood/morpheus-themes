@@ -1,0 +1,17 @@
+{
+  "code": "robot-lab",
+  "name": "Robot Lab",
+  "description": "1980s robotics lab: gunmetal consoles, warning-yellow stripes, CRT-green readouts, and Ohm, an original little robot who rolls, peeks and dangles into view now and then",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [[0, "#000000"], [0.11, "#14171c"], [0.133, "#1b1f26"], [0.22, "#2a303a"], [0.5, "#7d8796"], [1, "#e9edf2"]],
+  "accents": [{"hues": [140, 195], "minSat": 0.3, "color": "#f5c400", "ref": "#01a982"}],
+  "exact": {"#1ed8ae": "#39ff88", "#01a982": "#f5c400"},
+  "vars": {
+    "--mt-accent": "#f5c400",
+    "--mt-accent-2": "#39ff88",
+    "--mt-accent-3": "#ff7a1a",
+    "--mt-bg": "#14171c",
+    "--mt-fg": "#e9edf2"
+  }
+}

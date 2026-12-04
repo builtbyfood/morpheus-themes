@@ -1,0 +1,52 @@
+{
+  "code": "ember",
+  "name": "Ember",
+  "description": "Warm campfire dark: charcoal browns and glowing orange",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#16110e"
+    ],
+    [
+      0.133,
+      "#1d1612"
+    ],
+    [
+      0.22,
+      "#33271f"
+    ],
+    [
+      0.5,
+      "#9a8676"
+    ],
+    [
+      1,
+      "#f6ede6"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#ff7a1a",
+      "ref": "#01a982"
+    }
+  ],
+  "exact": {
+    "#1ed8ae": "#ffb347"
+  },
+  "vars": {
+    "--mt-accent": "#ff7a1a",
+    "--mt-bg": "#16110e",
+    "--mt-fg": "#f6ede6"
+  }
+}

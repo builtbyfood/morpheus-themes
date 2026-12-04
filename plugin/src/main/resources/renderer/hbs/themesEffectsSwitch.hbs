@@ -1,0 +1,120 @@
+<script nonce="{{nonce}}" data-mt-version="{{version}}" data-mt-builder="{{asset "/mt-builder.js"}}?v={{version}}">
+/* Morpheus Themes {{version}}: per-user effects switch, theme builder launcher, reload after a theme change.
+   Effects choice lives in this browser only. The builder only loads when asked for (#theme-builder,
+   or the button on User Settings) and only previews in this browser. */
+(function () {
+  var KEY = 'mt-fx', root = document.documentElement;
+  var me = document.currentScript, NONCE = me ? (me.nonce || me.getAttribute('nonce') || '') : '';
+  var BUILDER = me ? me.getAttribute('data-mt-builder') : '';
+  window.mtNonce = NONCE;
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function put(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function apply(off) { root.classList.toggle('mt-fx-off', !!off); }
+  apply(get() === 'off');
+
+  /* React pages (User Settings, Administration...) never link the theme's app.css, only style.css.
+     For a custom theme, load the theme's lighter newui.css there so those pages are themed too. */
+  (function () {
+    var t = root.getAttribute('data-theme') || '';
+    if (!t || /^(hpe|hpedark|morpheus|default|darkmode|dark)$/.test(t) || !/^[a-z][a-z0-9-]{1,40}$/.test(t)) return;
+    if (document.querySelector('link[href*="/assets/themes/"][href*="/app"]') || document.getElementById('mt-newui')) return;
+    var l = document.createElement('link');
+    l.id = 'mt-newui'; l.rel = 'stylesheet';
+    /* nginx sends no Cache-Control for theme files: change the URL every 10 minutes so updates show up */
+    l.href = '/assets/themes/' + t + '/newui.css?v={{version}}-' + Math.floor(Date.now() / 600000);
+    if (NONCE) l.nonce = NONCE;
+    document.head.appendChild(l);
+  })();
+
+  /* 0.8.4: User Settings saves in the background, so a new theme only showed after a manual reload.
+     When Save is clicked and the dropdown holds a different theme, ask the server for this page again
+     (a plain GET, nothing is changed) and read which theme it is drawn with; once it's the new one, reload.
+     Works however the page sends its save. If the server still has the old theme after ~8 s, show a clear
+     reload banner instead. */
+  (function () {
+    if (!/^\/user-settings/.test(location.pathname)) return;
+    var drawn = root.getAttribute('data-theme') || '', busy = false;
+    function serverTheme() {
+      return fetch(location.pathname, { credentials: 'same-origin', cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.text() : ''; })
+        .then(function (t) { var m = t.match(/<html\b[^>]*\bdata-theme="([^"]*)"/i); return m ? m[1] : ''; })
+        .catch(function () { return ''; });
+    }
+    function banner(want) {
+      if (document.getElementById('mt-reload')) return;
+      var b = document.createElement('button');
+      b.id = 'mt-reload'; b.type = 'button';
+      b.textContent = '↻ Theme saved: click to reload and apply it';
+      b.style.cssText = 'position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:2147483002;padding:10px 18px;' +
+        'font:600 14px/1.3 system-ui,sans-serif;border-radius:22px;cursor:pointer;color:#fff;background:#1f2329;' +
+        'border:2px solid var(--mt-accent,#01a982);box-shadow:0 6px 24px rgba(0,0,0,.35)';
+      b.onclick = function () { location.reload(); };
+      document.body.appendChild(b);
+    }
+    function watch(want) {
+      if (busy) return; busy = true;
+      var waits = [700, 900, 1200, 1600, 2000, 2600], n = 0;
+      (function step() {
+        if (n >= waits.length) { busy = false; banner(want); return; }
+        setTimeout(function () {
+          serverTheme().then(function (t) {
+            if (t && t !== drawn) {
+              try { sessionStorage.setItem('mt-reloaded-for', t); } catch (e) {}
+              location.reload(); return;
+            }
+            n++; step();
+          });
+        }, waits[n]);
+      })();
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target && e.target.closest ? e.target.closest('button,input[type=submit]') : null;
+      if (!b || !/save/i.test((b.textContent || '') + (b.value || ''))) return;
+      var sel = document.querySelector('select[name="activeTheme"]'), want = sel ? sel.value : '';
+      if (want && want !== drawn) watch(want);
+    }, true);
+  })();
+
+  function pill(id, text, title, left, onclick) {
+    var b = document.createElement('button');
+    b.id = id; b.type = 'button'; b.textContent = text; b.title = title;
+    b.style.cssText = 'position:fixed;left:' + left + 'px;bottom:12px;z-index:2147483001;padding:4px 10px;' +
+      'font:600 11px/1.4 system-ui,sans-serif;letter-spacing:.04em;border-radius:12px;cursor:pointer;' +
+      'color:var(--mt-fg,#fff);background:rgba(0,0,0,.55);border:1px solid var(--mt-accent,#888);opacity:.55;transition:opacity .2s';
+    b.onmouseenter = function () { b.style.opacity = '1'; };
+    b.onmouseleave = function () { b.style.opacity = '.55'; };
+    b.onclick = onclick;
+    document.body.appendChild(b);
+    return b;
+  }
+  function loadBuilder() {
+    if (window.__mtBuilder) { window.__mtBuilder.open(); return; }
+    if (!BUILDER) return;
+    var s = document.createElement('script');
+    s.src = BUILDER; if (NONCE) s.nonce = NONCE;
+    document.head.appendChild(s);
+  }
+  function build() {
+    var left = 12;
+    if (!document.getElementById('mt-fx-switch') && getComputedStyle(root).getPropertyValue('--mt-fx').trim()) {
+      var b = pill('mt-fx-switch', '', '', left, function () {
+        var off = !root.classList.contains('mt-fx-off'); apply(off); put(off ? 'off' : 'on'); label();
+      });
+      var label = function () {
+        var on = !root.classList.contains('mt-fx-off');
+        b.textContent = on ? '✦ Effects on' : '✧ Effects off';
+        b.title = on ? 'Turn theme effects off (only for you, in this browser)' : 'Turn theme effects on';
+        b.setAttribute('aria-pressed', String(on));
+      };
+      label(); left += 130;
+    }
+    if (/^\/user-settings/.test(location.pathname) && !document.getElementById('mt-builder-open')) {
+      pill('mt-builder-open', '✎ Theme builder', 'Design a theme and preview it on this page (only you see it)', left, loadBuilder);
+    }
+    var keep = false; try { keep = !!(JSON.parse(sessionStorage.getItem('mt-builder-state') || '{}')._active); } catch (e) {}
+    if (location.hash === '#theme-builder' || keep) loadBuilder();
+  }
+  window.addEventListener('hashchange', function () { if (location.hash === '#theme-builder') loadBuilder(); });
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
+})();
+</script>

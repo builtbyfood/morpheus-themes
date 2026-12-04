@@ -1,0 +1,51 @@
+{
+  "code": "phosphor",
+  "name": "Phosphor",
+  "description": "Green-screen terminal: black glass, P1 phosphor green, monospace, scanlines and a soft glow",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#020a03"
+    ],
+    [
+      0.133,
+      "#041206"
+    ],
+    [
+      0.22,
+      "#0b2a10"
+    ],
+    [
+      0.5,
+      "#2f8f40"
+    ],
+    [
+      1,
+      "#b9ffc4"
+    ]
+  ],
+  "neutralSaturation": 0.2,
+  "accents": [
+    {
+      "hues": [
+        0,
+        360
+      ],
+      "minSat": 0.2,
+      "color": "#33ff66",
+      "ref": "#01a982"
+    }
+  ],
+  "vars": {
+    "--mt-accent": "#33ff66",
+    "--mt-bg": "#020a03",
+    "--mt-fg": "#b9ffc4",
+    "--mt-glow": "rgba(51,255,102,.45)"
+  }
+}

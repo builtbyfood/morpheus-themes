@@ -1,0 +1,13 @@
+/* Orbital Drop — theme.css (v0.1.0) */
+html[data-theme="orbital-drop"] h1, html[data-theme="orbital-drop"] h2, html[data-theme="orbital-drop"] h3,
+html[data-theme="orbital-drop"] .page-title, html[data-theme="orbital-drop"] th {
+  text-transform: uppercase; letter-spacing: .08em; font-weight: 700;
+}
+html[data-theme="orbital-drop"] .btn-primary, html[data-theme="orbital-drop"] .btn-success,
+html[data-theme="orbital-drop"] .btn-primary:hover, html[data-theme="orbital-drop"] .btn-success:hover { color: var(--mt-on-accent) !important; }
+html[data-theme="orbital-drop"] body {
+  background-image:
+    linear-gradient(rgba(245,196,0,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245,196,0,.035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

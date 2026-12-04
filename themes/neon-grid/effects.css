@@ -1,0 +1,17 @@
+/* Neon Grid — effects.css (v0.1.0): horizon glow + rolling perspective grid behind the bottom of the page. */
+html[data-theme="neon-grid"]::before {
+  content: ""; position: fixed; left: -25vw; right: -25vw; bottom: -6vh; height: 42vh; z-index: 2147482999; pointer-events: none;
+  opacity: .16;
+  background:
+    repeating-linear-gradient(90deg, var(--mt-accent-2) 0 1px, transparent 1px 70px),
+    repeating-linear-gradient(0deg, var(--mt-accent) 0 1px, transparent 1px 44px);
+  transform: perspective(320px) rotateX(62deg); transform-origin: 50% 100%;
+}
+html[data-theme="neon-grid"]::after {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 30vh; z-index: 2147482998; pointer-events: none;
+  background: linear-gradient(to top, rgba(255,42,147,.10), transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="neon-grid"]::before { animation: mt-ng-roll 3s linear infinite; }
+}
+@keyframes mt-ng-roll { to { background-position: 0 0, 0 44px; } }

@@ -1,0 +1,9 @@
+/* Dial-Up 98 — effects.css (v0.3.0): taskbar with Start button and a tray whose modem lights blink. */
+html[data-theme="dialup-98"]::after {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 28px; z-index: 2147483000; pointer-events: none;
+  background:
+    url("mt/start-button.svg") 2px 3px / 58px 22px no-repeat,
+    url("mt/tray.svg") right 2px top 3px / 112px 22px no-repeat,
+    var(--mt-face);
+  border-top: 2px solid #dfdfdf; box-shadow: 0 -1px 0 #fff;
+}

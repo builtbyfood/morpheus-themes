@@ -1,0 +1,2 @@
+/* Ember — theme.css (v0.1.0) */
+html[data-theme="ember"] #app-header { box-shadow: 0 1px 0 rgba(255,122,26,.45), 0 8px 24px rgba(255,122,26,.08); }

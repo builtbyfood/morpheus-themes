@@ -1,0 +1,2 @@
+/* Glacier — theme.css (v0.1.0) */
+html[data-theme="glacier"] #app-header { box-shadow: 0 1px 0 rgba(136,192,208,.35); }

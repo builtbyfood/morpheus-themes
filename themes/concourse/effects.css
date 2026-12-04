@@ -1,0 +1,20 @@
+/* Concourse — effects.css (v0.8.0)
+   Behind every page (fainter away from the dashboard), the view through the terminal glass: a jet at the gate
+   with its jet bridge, another taxiing past, one taking off now and then, a baggage tug, the tower. The
+   departures board flickers like a split-flap. Original artwork. Click-through; still with "reduce motion". */
+html[data-theme="concourse"] body::before {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 32vh; z-index: -1; pointer-events: none;
+  background: url("mt/apron.svg") calc(50vw - 80vh) 100% / auto 100% repeat-x; opacity: .5;
+  -webkit-mask: linear-gradient(to top, #000 70%, transparent); mask: linear-gradient(to top, #000 70%, transparent);
+}
+html[data-theme="concourse"] body:not([data-page="dashboard/index"])::before { opacity: .32; }
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="concourse"] body[data-page="dashboard/index"] .main.container::before { animation: mt-cc-flap 11s steps(1, end) infinite; }
+}
+@keyframes mt-cc-flap {
+  0%, 86%  { content: "DEPARTURES    MORPHEUS 9.1    GATE B12    ON TIME"; }
+  87%      { content: "DEPARTURES    M#R%HE&S 9.1    GATE B1?    O# T@ME"; }
+  88%      { content: "DEPARTURES    MORPHEUS 9.1    GATE B12    BOARDING"; }
+  96%      { content: "DEPARTURES    MORPHEUS 9.1    GATE B12    B%A#D$NG"; }
+  97%,100% { content: "DEPARTURES    MORPHEUS 9.1    GATE B12    ON TIME"; }
+}

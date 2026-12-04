@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="46" viewBox="0 0 300 46">
+<!-- Holiday Heist string lights (original artwork, MIT) -->
+<style>
+.glow{filter:drop-shadow(0 0 2.5px currentColor)}
+@media (prefers-reduced-motion: no-preference){
+ .b{animation:tw 2.4s ease-in-out infinite}
+ .b1{animation-delay:.4s} .b2{animation-delay:.8s} .b3{animation-delay:1.2s} .b4{animation-delay:1.6s} .b5{animation-delay:2s}
+ .all{animation:fuse 41s linear infinite}
+}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes fuse{0%,94%{opacity:1}94.5%{opacity:.08}95.5%{opacity:.6}96%{opacity:.08}97.5%,100%{opacity:1}}
+</style>
+<path d="M0,3 Q150,49 300,3" fill="none" stroke="#163016" stroke-width="1.6"/>
+<g class="all">
+<g class="b b0" transform="translate(24.0,8.8) rotate(10)">
+  <rect x="-2.2" y="0" width="4.4" height="4" rx="1" fill="#1d3b1d"/>
+  <ellipse cx="0" cy="9" rx="3.6" ry="5.6" fill="#ff3b3b" class="glow"/>
+  <ellipse cx="-1.1" cy="7.2" rx="1" ry="1.8" fill="#fff" opacity=".55"/>
+</g><g class="b b1" transform="translate(75.0,19.2) rotate(-12)">
+  <rect x="-2.2" y="0" width="4.4" height="4" rx="1" fill="#1d3b1d"/>
+  <ellipse cx="0" cy="9" rx="3.6" ry="5.6" fill="#2ee86f" class="glow"/>
+  <ellipse cx="-1.1" cy="7.2" rx="1" ry="1.8" fill="#fff" opacity=".55"/>
+</g><g class="b b2" transform="translate(126.0,24.4) rotate(10)">
+  <rect x="-2.2" y="0" width="4.4" height="4" rx="1" fill="#1d3b1d"/>
+  <ellipse cx="0" cy="9" rx="3.6" ry="5.6" fill="#ffd23f" class="glow"/>
+  <ellipse cx="-1.1" cy="7.2" rx="1" ry="1.8" fill="#fff" opacity=".55"/>
+</g><g class="b b3" transform="translate(174.0,24.4) rotate(-12)">
+  <rect x="-2.2" y="0" width="4.4" height="4" rx="1" fill="#1d3b1d"/>
+  <ellipse cx="0" cy="9" rx="3.6" ry="5.6" fill="#3da5ff" class="glow"/>
+  <ellipse cx="-1.1" cy="7.2" rx="1" ry="1.8" fill="#fff" opacity=".55"/>
+</g><g class="b b4" transform="translate(225.0,19.2) rotate(10)">
+  <rect x="-2.2" y="0" width="4.4" height="4" rx="1" fill="#1d3b1d"/>
+  <ellipse cx="0" cy="9" rx="3.6" ry="5.6" fill="#ff8a1f" class="glow"/>
+  <ellipse cx="-1.1" cy="7.2" rx="1" ry="1.8" fill="#fff" opacity=".55"/>
+</g><g class="b b5" transform="translate(276.0,8.8) rotate(-12)">
+  <rect x="-2.2" y="0" width="4.4" height="4" rx="1" fill="#1d3b1d"/>
+  <ellipse cx="0" cy="9" rx="3.6" ry="5.6" fill="#ff5ec8" class="glow"/>
+  <ellipse cx="-1.1" cy="7.2" rx="1" ry="1.8" fill="#fff" opacity=".55"/>
+</g>
+</g>
+</svg>

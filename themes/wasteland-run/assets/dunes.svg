@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="300" viewBox="0 0 1600 300" preserveAspectRatio="xMidYMax slice"><!-- Wasteland Run dunes (original, MIT) -->
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a3c" stop-opacity="0"/><stop offset="1" stop-color="#ff8a3c" stop-opacity=".35"/></linearGradient></defs>
+<rect width="1600" height="300" fill="url(#s)"/>
+<circle cx="1180" cy="150" r="70" fill="#ffb15e" opacity=".45"/>
+<path d="M0 210C180 170 320 190 470 205S760 150 930 175 1250 210 1600 170V300H0z" fill="#7a3d18" opacity=".7"/>
+<path d="M0 250C220 215 420 240 640 230S1000 200 1250 235 1500 230 1600 220V300H0z" fill="#4a2410"/>
+<g fill="#24140a"><path d="M240 244l10-26 6 0 6 26zM1360 232l14-34 8 0 10 34z"/><path d="M700 238h70l10 -12h40l16 12h20v8H700z"/></g>
+</svg>

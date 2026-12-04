@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="44" viewBox="0 0 420 44"><!-- Web 1996 under-construction banner (original, MIT) -->
+<defs><pattern id="hz" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="24" fill="#ffd700"/><rect x="12" width="12" height="24" fill="#111"/></pattern></defs>
+<style>@media (prefers-reduced-motion: no-preference){.m{animation:mv 1s linear infinite}}@keyframes mv{to{transform:translateX(34px)}}</style>
+<rect width="420" height="44" fill="#111"/><g class="m"><rect x="-40" y="0" width="500" height="44" fill="url(#hz)"/></g>
+<rect x="62" y="8" width="296" height="28" fill="#ffd700" stroke="#111" stroke-width="2"/>
+<g transform="translate(76,11)"><rect x="9" y="0" width="4" height="4" fill="#111"/><path d="M11 4v7M11 6l-5 4M11 6l6 2M11 11l-4 9M11 11l4 9" stroke="#111" stroke-width="2.4" fill="none"/><path d="M17 8l7-6" stroke="#8a5a00" stroke-width="2.5"/></g>
+<text x="222" y="27" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="17" letter-spacing="1.5" fill="#111">UNDER CONSTRUCTION</text></svg>

@@ -1,0 +1,54 @@
+{
+  "code": "deep-space",
+  "name": "Deep Space",
+  "description": "Space opera: starfield black, nebula violet, hyperdrive blue and twinkling stars",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#04050b"
+    ],
+    [
+      0.133,
+      "#090b16"
+    ],
+    [
+      0.22,
+      "#171a2e"
+    ],
+    [
+      0.5,
+      "#6d7396"
+    ],
+    [
+      1,
+      "#eef0ff"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#3d8bff",
+      "ref": "#01a982"
+    }
+  ],
+  "exact": {
+    "#1ed8ae": "#ffcf3d"
+  },
+  "vars": {
+    "--mt-accent": "#3d8bff",
+    "--mt-accent-2": "#ffcf3d",
+    "--mt-accent-3": "#e8475a",
+    "--mt-bg": "#04050b",
+    "--mt-fg": "#eef0ff"
+  }
+}

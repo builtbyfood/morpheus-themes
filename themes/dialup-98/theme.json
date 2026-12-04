@@ -1,0 +1,74 @@
+{
+  "code": "dialup-98",
+  "name": "Dial-Up 98",
+  "description": "Late-90s desktop, done properly: teal wallpaper, window chrome on every panel, bevelled buttons, sunken fields, chunky scrollbars, taskbar with Start and tray",
+  "base": "hpe",
+  "dark": false,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.27,
+      "#000000"
+    ],
+    [
+      0.3,
+      "#202020"
+    ],
+    [
+      0.46,
+      "#555555"
+    ],
+    [
+      0.8,
+      "#a0a0a0"
+    ],
+    [
+      0.91,
+      "#bdbdbd"
+    ],
+    [
+      0.95,
+      "#c0c0c0"
+    ],
+    [
+      1,
+      "#d4d0c8"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#000080",
+      "ref": "#01a982"
+    },
+    {
+      "hues": [
+        195,
+        225
+      ],
+      "minSat": 0.3,
+      "color": "#0000ee",
+      "ref": "#146e97"
+    }
+  ],
+  "vars": {
+    "--mt-accent": "#000080",
+    "--mt-accent-2": "#1084d0",
+    "--mt-desktop": "#008080",
+    "--mt-face": "#c0c0c0",
+    "--mt-hi": "#ffffff",
+    "--mt-shadow": "#808080",
+    "--mt-dk": "#404040",
+    "--mt-title": "#000080",
+    "--mt-title-2": "#1084d0",
+    "--mt-title-off": "#808080",
+    "--mt-title-off-2": "#b5b5b5"
+  }
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="250" viewBox="0 0 64 250">
+<!-- Ohm hanging from a ceiling hoist by his antenna (original character, MIT) -->
+<style>@media (prefers-reduced-motion: no-preference){.eyes{animation:lk 3s ease-in-out infinite;transform-origin:32px 32px}}@keyframes lk{0%,100%{transform:translateX(0)}30%{transform:translateX(-4px)}70%{transform:translateX(4px)}}</style>
+<rect x="31" y="0" width="2" height="168" fill="#5c6472"/><rect x="27" y="160" width="10" height="8" rx="2" fill="#f5c400"/>
+<g transform="translate(0,166)"><g id="ohm">
+<rect x="31" y="2" width="2" height="12" fill="#9aa3b2"/><circle class="bulb" cx="32" cy="3" r="3.2" fill="#ff7a1a"/>
+<ellipse cx="32" cy="46" rx="24" ry="27" fill="#f2f2ee"/><ellipse cx="32" cy="46" rx="24" ry="27" fill="none" stroke="#c9ccc6" stroke-width="1.5"/>
+<path d="M10 50 q22 10 44 0 v6 q-22 10 -44 0 z" fill="#ff7a1a"/>
+<rect x="15" y="22" width="34" height="22" rx="7" fill="#101418"/>
+<g class="eyes" fill="#39ff88"><rect x="21" y="29" width="6" height="7" rx="1"/><rect x="37" y="29" width="6" height="7" rx="1"/></g>
+<rect x="27" y="39" width="10" height="2" rx="1" fill="#39ff88" opacity=".7"/>
+<path d="M8 46 l-6 6 l3 3 l2 -2 l1 3 l3 -2 z" fill="#9aa3b2"/><path d="M56 46 l6 6 l-3 3 l-2 -2 l-1 3 l-3 -2 z" fill="#9aa3b2"/>
+<rect x="28" y="71" width="8" height="4" fill="#9aa3b2"/>
+<g class="wheel"><circle cx="32" cy="78" r="6" fill="#2a303a"/><rect x="31" y="72.5" width="2" height="11" fill="#7d8796"/></g>
+</g></g>
+</svg>

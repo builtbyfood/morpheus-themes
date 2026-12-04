@@ -1,0 +1,130 @@
+/* Dial-Up 98 — theme.css (v0.5.3). Original artwork; no operating-system marks. */
+html[data-theme="dialup-98"] * { border-radius: 0 !important; }
+html[data-theme="dialup-98"] body {
+  background: var(--mt-desktop) !important;
+  font-family: Tahoma, "MS Sans Serif", "Microsoft Sans Serif", Verdana, sans-serif !important;
+  cursor: default;
+}
+html[data-theme="dialup-98"] ::selection { background: var(--mt-title); color: #fff; }
+html[data-theme="dialup-98"] :focus-visible { outline: 1px dotted #000 !important; outline-offset: -3px; }
+
+/* ---------- the header is a window title bar; the nav is its menu bar ---------- */
+html[data-theme="dialup-98"] #app-header {
+  background: linear-gradient(90deg, var(--mt-title), var(--mt-title-2)) !important;
+  border-bottom: 2px solid #fff !important; box-shadow: 0 1px 0 #808080, 0 2px 0 #000 !important;
+}
+html[data-theme="dialup-98"] #app-header, html[data-theme="dialup-98"] #app-header * { color: #fff !important; }
+html[data-theme="dialup-98"] [class*="_top-nav_"], html[data-theme="dialup-98"] nav[class*="top-nav"] {
+  background: var(--mt-face) !important; border-bottom: 1px solid #808080 !important;
+}
+html[data-theme="dialup-98"] [class*="_top-nav_"] a, html[data-theme="dialup-98"] [class*="_top-nav_"] a * { color: #000 !important; }
+html[data-theme="dialup-98"] [class*="_top-nav_"] a:hover { background: var(--mt-title) !important; color: #fff !important; }
+html[data-theme="dialup-98"] [class*="_top-nav_"] a:hover * { color: #fff !important; }
+html[data-theme="dialup-98"] #app-header input {
+  background: #fff !important; color: #000 !important;
+  border: 2px solid !important; border-color: #808080 #fff #fff #808080 !important; box-shadow: inset 1px 1px 0 #000 !important;
+}
+html[data-theme="dialup-98"] #app-header input::placeholder { color: #808080 !important; }
+
+/* ---------- every dashboard widget is a window ---------- */
+html[data-theme="dialup-98"] .dashboard-widget, html[data-theme="dialup-98"] .card,
+html[data-theme="dialup-98"] .panel, html[data-theme="dialup-98"] .modal-content,
+html[data-theme="dialup-98"] .dropdown-menu, html[data-theme="dialup-98"] .popover {
+  background: var(--mt-face) !important; color: #000 !important;
+  border: 2px solid !important; border-color: #dfdfdf #000 #000 #dfdfdf !important;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #808080 !important; padding: 2px !important;
+}
+html[data-theme="dialup-98"] .dashboard-widget *:not(svg):not(svg *) { color: #000; }
+html[data-theme="dialup-98"] .dashboard-widget-header {
+  position: relative; min-height: 20px; padding: 2px 64px 2px 6px !important; margin: 0 0 4px !important;
+  background: linear-gradient(90deg, var(--mt-title), var(--mt-title-2)) !important;
+  font-weight: 700 !important; font-size: 12px !important; letter-spacing: .02em;
+}
+html[data-theme="dialup-98"] .dashboard-widget-header, html[data-theme="dialup-98"] .dashboard-widget-header * { color: #fff !important; }
+html[data-theme="dialup-98"] .dashboard-widget-header svg { filter: brightness(0) invert(1); }
+html[data-theme="dialup-98"] .dashboard-widget-header::after {
+  content: ""; position: absolute; right: 3px; top: 50%; width: 52px; height: 14px; margin-top: -7px;
+  background: url("mt/titlebar-buttons.svg") 0 0 / 52px 14px no-repeat;
+}
+html[data-theme="dialup-98"] .dashboard-widget:not(:hover) .dashboard-widget-header {
+  background: linear-gradient(90deg, var(--mt-title-off), var(--mt-title-off-2)) !important;
+}
+html[data-theme="dialup-98"] .dashboard-widget-body { background: var(--mt-face) !important; }
+
+/* page headings become a small window caption */
+html[data-theme="dialup-98"] h1.title {
+  display: inline-block; padding: 2px 10px !important; font-size: 14px !important; font-weight: 700 !important;
+  background: linear-gradient(90deg, var(--mt-title), var(--mt-title-2)); color: #fff !important;
+  border: 2px solid; border-color: #dfdfdf #000 #000 #dfdfdf;
+}
+
+/* ---------- controls ---------- */
+html[data-theme="dialup-98"] .btn, html[data-theme="dialup-98"] button:not(#mt-fx-switch):not([class*="_nav"]) {
+  background: var(--mt-face) !important; color: #000 !important; font-weight: 400;
+  border: 2px solid !important; border-color: #fff #000 #000 #fff !important;
+  box-shadow: inset -1px -1px 0 #808080, inset 1px 1px 0 #dfdfdf !important; text-shadow: none !important;
+}
+html[data-theme="dialup-98"] .btn:active, html[data-theme="dialup-98"] button:active {
+  border-color: #000 #fff #fff #000 !important; box-shadow: inset 1px 1px 0 #808080 !important;
+}
+html[data-theme="dialup-98"] .btn * { color: #000 !important; }
+html[data-theme="dialup-98"] input:not([type=checkbox]):not([type=radio]), html[data-theme="dialup-98"] select,
+html[data-theme="dialup-98"] textarea {
+  background: #fff !important; color: #000 !important;
+  border: 2px solid !important; border-color: #808080 #fff #fff #808080 !important; box-shadow: inset 1px 1px 0 #000 !important;
+}
+
+/* ---------- tables ---------- */
+html[data-theme="dialup-98"] table { background: #fff !important; }
+html[data-theme="dialup-98"] table td, html[data-theme="dialup-98"] table td * { color: #000; }
+html[data-theme="dialup-98"] table thead th {
+  background: var(--mt-face) !important; color: #000 !important; font-weight: 400 !important;
+  border: 1px solid !important; border-color: #fff #808080 #808080 #fff !important;
+}
+html[data-theme="dialup-98"] table tbody tr:hover td { background: var(--mt-title) !important; color: #fff !important; }
+html[data-theme="dialup-98"] table tbody tr:hover td * { color: #fff !important; }
+html[data-theme="dialup-98"] a { color: #0000ee; }
+
+/* ---------- chunky scrollbars with arrow buttons ---------- */
+html[data-theme="dialup-98"] ::-webkit-scrollbar { width: 16px; height: 16px; background: #dfdfdf; }
+html[data-theme="dialup-98"] ::-webkit-scrollbar-track {
+  background: repeating-conic-gradient(#c0c0c0 0 25%, #ffffff 0 50%) 0 0 / 2px 2px;
+}
+html[data-theme="dialup-98"] ::-webkit-scrollbar-thumb {
+  background: var(--mt-face); border: 2px solid; border-color: #dfdfdf #000 #000 #dfdfdf;
+  box-shadow: inset 1px 1px 0 #fff, inset -1px -1px 0 #808080;
+}
+html[data-theme="dialup-98"] ::-webkit-scrollbar-button:single-button {
+  display: block; width: 16px; height: 16px; background-color: var(--mt-face);
+  border: 2px solid; border-color: #dfdfdf #000 #000 #dfdfdf; background-repeat: no-repeat; background-position: center;
+}
+html[data-theme="dialup-98"] ::-webkit-scrollbar-button:single-button:vertical:decrement { background-image: url("mt/arrow-up.svg"); }
+html[data-theme="dialup-98"] ::-webkit-scrollbar-button:single-button:vertical:increment { background-image: url("mt/arrow-down.svg"); }
+html[data-theme="dialup-98"] ::-webkit-scrollbar-button:single-button:horizontal:decrement { background-image: url("mt/arrow-left.svg"); }
+html[data-theme="dialup-98"] ::-webkit-scrollbar-button:single-button:horizontal:increment { background-image: url("mt/arrow-right.svg"); }
+html[data-theme="dialup-98"] { scrollbar-color: #c0c0c0 #dfdfdf; }
+
+/* ---------- tip of the day on the dashboard ---------- */
+html[data-theme="dialup-98"] body[data-page="dashboard/index"] .main.container::before {
+  content: "Tip of the Day:  Did you know you can take a snapshot before every upgrade? Your future self says thanks.";
+  display: block; margin: 8px 0 12px; padding: 10px 12px 10px 50px; color: #000; font-size: 12px;
+  background: #ffffe1 url("mt/tip-bulb.svg") 14px 50% / 20px 24px no-repeat;
+  border: 2px solid; border-color: #808080 #fff #fff #808080; box-shadow: inset 1px 1px 0 #000;
+}
+
+/* ---------- footer is a status bar ---------- */
+html[data-theme="dialup-98"] footer.footer {
+  background: var(--mt-face) !important; border-top: 2px solid #fff !important; box-shadow: 0 -1px 0 #808080;
+}
+html[data-theme="dialup-98"] footer.footer, html[data-theme="dialup-98"] footer.footer * { color: #000 !important; }
+html[data-theme="dialup-98"] body { padding-bottom: 30px; }
+
+/* the header colour sits on an inner <header> that the design system paints; let ours show through (0.4.1) */
+html[data-theme="dialup-98"] #app-header > header { background: transparent !important; }
+
+/* 0.5.3: nav and sub-nav sit inside #app-header; scope under it so the menu bar keeps black text */
+html[data-theme="dialup-98"] #app-header [class*="_top-nav_"], html[data-theme="dialup-98"] #app-header [class*="_sub-nav_"] { background: var(--mt-face) !important; }
+html[data-theme="dialup-98"] #app-header [class*="_top-nav_"] a, html[data-theme="dialup-98"] #app-header [class*="_top-nav_"] a *,
+html[data-theme="dialup-98"] #app-header [class*="_sub-nav_"] a, html[data-theme="dialup-98"] #app-header [class*="_sub-nav_"] a * { color: #000 !important; }
+html[data-theme="dialup-98"] #app-header [class*="_top-nav_"] a:hover, html[data-theme="dialup-98"] #app-header [class*="_sub-nav_"] a:hover { background: var(--mt-title) !important; }
+html[data-theme="dialup-98"] #app-header [class*="_top-nav_"] a:hover *, html[data-theme="dialup-98"] #app-header [class*="_sub-nav_"] a:hover * { color: #fff !important; }

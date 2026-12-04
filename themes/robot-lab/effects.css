@@ -1,0 +1,52 @@
+/* Robot Lab — effects.css (v0.7.0)
+   Ohm (original character) turns up now and then: rolls across the bottom, peeks in from the right edge,
+   and dangles from the top on a cable. A faint CRT scan line drifts down the page.
+   All click-through, all hidden by default, nothing moves with "reduce motion". */
+
+/* CRT scan line */
+html[data-theme="robot-lab"]::after {
+  content: ""; position: fixed; left: 0; right: 0; top: -40px; height: 40px; z-index: 2147482990; pointer-events: none;
+  background: linear-gradient(transparent, rgba(57,255,136,.06), transparent);
+}
+
+/* Ohm rolling across the bottom, then later peeking in from the right edge */
+html[data-theme="robot-lab"] body::before {
+  content: ""; position: fixed; left: 0; bottom: 6px; width: 64px; height: 84px; z-index: 2147483000; pointer-events: none;
+  background: url("mt/ohm.svg") center / contain no-repeat; opacity: 0;
+}
+/* Ohm dangling from the top on a cable */
+html[data-theme="robot-lab"] body::after {
+  content: ""; position: fixed; left: 62%; top: 0; width: 56px; height: 220px; z-index: 2147483000; pointer-events: none;
+  background: url("mt/ohm-dangle.svg") center top / contain no-repeat; opacity: 0; transform: translateY(-230px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="robot-lab"]::after { animation: mt-rl-scan 9s linear infinite; }
+  html[data-theme="robot-lab"] body::before { animation: mt-rl-ohm 113s linear 25s infinite; }
+  html[data-theme="robot-lab"] body::after  { animation: mt-rl-dangle 157s ease-in-out 80s infinite; }
+}
+@keyframes mt-rl-scan { from { transform: translateY(0); } to { transform: translateY(calc(100vh + 80px)); } }
+/* 0-14%: roll left to right along the bottom. 50-62%: peek in from the right edge, look around, leave. */
+@keyframes mt-rl-ohm {
+  0%        { opacity: 0; transform: translateX(-80px); }
+  0.5%      { opacity: 1; }
+  14%       { opacity: 1; transform: translateX(calc(100vw + 10px)); }
+  14.1%, 49.9% { opacity: 0; transform: translateX(calc(100vw + 10px)); }
+  50%       { opacity: 1; transform: translateX(100vw) rotate(-14deg); }
+  53%       { transform: translateX(calc(100vw - 52px)) rotate(-14deg); }
+  57%       { transform: translateX(calc(100vw - 52px)) rotate(-4deg); }
+  59%       { transform: translateX(calc(100vw - 52px)) rotate(-18deg); }
+  62%       { opacity: 1; transform: translateX(100vw) rotate(-14deg); }
+  62.1%, 100% { opacity: 0; transform: translateX(100vw); }
+}
+@keyframes mt-rl-dangle {
+  0%        { opacity: 0; transform: translateY(-230px); }
+  0.3%      { opacity: 1; }
+  3%        { transform: translateY(0) rotate(0); }
+  5%        { transform: translateY(0) rotate(6deg); }
+  7%        { transform: translateY(0) rotate(-5deg); }
+  9%        { transform: translateY(0) rotate(3deg); }
+  11%       { transform: translateY(0) rotate(0); }
+  14%       { opacity: 1; transform: translateY(-230px); }
+  14.1%, 100% { opacity: 0; transform: translateY(-230px); }
+}

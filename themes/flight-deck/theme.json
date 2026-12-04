@@ -1,0 +1,57 @@
+{
+  "code": "flight-deck",
+  "name": "Flight Deck",
+  "description": "The captain's seat: glass-cockpit blacks with avionics cyan and magenta, a horizon header, and behind every page the windscreen view cycling from sunset cruise to night over the city to a dusk approach",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#05080c"
+    ],
+    [
+      0.133,
+      "#0a0f16"
+    ],
+    [
+      0.22,
+      "#16202c"
+    ],
+    [
+      0.5,
+      "#6c7f95"
+    ],
+    [
+      1,
+      "#e8f4ff"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#00d7ff",
+      "ref": "#01a982"
+    }
+  ],
+  "exact": {
+    "#1ed8ae": "#ff4fd8"
+  },
+  "vars": {
+    "--mt-accent": "#00d7ff",
+    "--mt-accent-2": "#ff4fd8",
+    "--mt-accent-3": "#3cff6e",
+    "--mt-amber": "#ffbf00",
+    "--mt-sky": "#1e6fd9",
+    "--mt-ground": "#7a4a1e",
+    "--mt-bg": "#05080c",
+    "--mt-fg": "#e8f4ff"
+  }
+}

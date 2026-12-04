@@ -1,0 +1,42 @@
+/* Robot Lab — theme.css (v0.7.0). Original artwork and captions. */
+html[data-theme="robot-lab"] #app-header {
+  box-shadow: inset 0 -4px 0 0 #000, 0 2px 0 0 #000 !important;
+  border-bottom: 4px solid transparent !important;
+  border-image: repeating-linear-gradient(-45deg, #f5c400 0 10px, #111 10px 20px) 4 !important;
+}
+html[data-theme="robot-lab"] .dashboard-widget {
+  border: 1px solid #2a303a !important; border-radius: 4px !important;
+  box-shadow: inset 0 0 0 1px rgba(57,255,136,.05), 0 2px 0 #000 !important;
+  background-image: linear-gradient(rgba(57,255,136,.025) 1px, transparent 1px) !important; background-size: 100% 3px !important;
+}
+html[data-theme="robot-lab"] .dashboard-widget-header {
+  font-family: "Consolas", "Courier New", monospace !important; text-transform: uppercase; letter-spacing: .12em;
+  color: #39ff88 !important; text-shadow: 0 0 6px rgba(57,255,136,.45);
+}
+html[data-theme="robot-lab"] .dashboard-widget-header::before { content: "▸ "; color: #f5c400; }
+html[data-theme="robot-lab"] h1.title::after {
+  display: block; margin-top: 2px; font: 600 11px/1.4 Consolas, "Courier New", monospace;
+  letter-spacing: .14em; text-transform: uppercase; color: #ff7a1a;
+}
+html[data-theme="robot-lab"] body h1.title::after                                 { content: "Lab 4 · authorised personnel only"; }
+html[data-theme="robot-lab"] body[data-page="instances/index"] h1.title::after    { content: "Units in the field · all accounted for (probably)"; }
+html[data-theme="robot-lab"] body[data-page="serverGroups/index"] h1.title::after { content: "Assembly bay"; }
+html[data-theme="robot-lab"] body[data-page^="backups/"] h1.title::after          { content: "Memory core backups · Ohm insists on two copies"; }
+html[data-theme="robot-lab"] body[data-page^="networks/"] h1.title::after         { content: "Wiring harness"; }
+html[data-theme="robot-lab"] body[data-page^="storage"] h1.title::after           { content: "Parts bins"; }
+html[data-theme="robot-lab"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Spare parts catalog · build your own"; }
+html[data-theme="robot-lab"] body[data-page^="workflows/"] h1.title::after,
+html[data-theme="robot-lab"] body[data-page^="tasks/"] h1.title::after            { content: "Routines · step by step, no improvising"; }
+html[data-theme="robot-lab"] body[data-page^="policies"] h1.title::after          { content: "Lab safety rules · rule 1: don't let it out"; }
+html[data-theme="robot-lab"] body[data-page^="logs"] h1.title::after              { content: "Telemetry"; }
+html[data-theme="robot-lab"] body[data-page^="users"] h1.title::after             { content: "Lab staff · badge required"; }
+html[data-theme="robot-lab"] body[data-page="dashboard/index"] .main.container::before {
+  content: "LAB 4 · ROBOTICS TEST FLOOR · ALL SYSTEMS NOMINAL · HAS ANYONE SEEN OHM?";
+  display: block; margin: 10px 0 14px; padding: 8px 14px; border: 1px solid #2a303a; border-left: 4px solid #f5c400;
+  font: 600 12px/1.4 Consolas, "Courier New", monospace; letter-spacing: .12em; color: #39ff88; background: #101317;
+}
+html[data-theme="robot-lab"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="robot-lab"] tr.empty-table-tableRow td::after {
+  content: "Nothing here. Ohm checked twice and is now sulking."; font: 13px Consolas, "Courier New", monospace; color: #7d8796;
+}
+html[data-theme="robot-lab"] .btn-primary { border-radius: 2px !important; text-transform: uppercase; letter-spacing: .08em; }

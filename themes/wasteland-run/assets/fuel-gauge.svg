@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="40" viewBox="0 0 64 40"><!-- Wasteland Run fuel gauge (original, MIT) -->
+<style>@media (prefers-reduced-motion: no-preference){.n{animation:w 2.2s ease-in-out infinite alternate;transform-origin:32px 34px}}@keyframes w{from{transform:rotate(-58deg)}to{transform:rotate(-44deg)}}.n{transform:rotate(-52deg);transform-origin:32px 34px}</style>
+<path d="M6 34a26 26 0 0 1 52 0" fill="#1a110a" stroke="#8d6a45" stroke-width="3"/>
+<path d="M10 34a22 22 0 0 1 6-15" stroke="#d9531e" stroke-width="3" fill="none"/>
+<g stroke="#e8d2a8" stroke-width="1.4"><path d="M12 32l3-1M17 19l2 2M32 13v3M47 19l-2 2M52 32l-3-1"/></g>
+<text x="10" y="40" font-family="Impact,'Arial Black',sans-serif" font-size="7" fill="#d9531e">E</text><text x="50" y="40" font-family="Impact,'Arial Black',sans-serif" font-size="7" fill="#e8d2a8">F</text>
+<line class="n" transform="rotate(-52 32 34)" x1="32" y1="34" x2="32" y2="13" stroke="#f3e2c7" stroke-width="2"/><circle cx="32" cy="34" r="3" fill="#8d6a45"/></svg>

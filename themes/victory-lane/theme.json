@@ -1,0 +1,54 @@
+{
+  "code": "victory-lane",
+  "name": "Victory Lane",
+  "description": "Stock-car Sunday: asphalt, race red, caution yellow, checkered flag strip and number-board headings",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#111214"
+    ],
+    [
+      0.133,
+      "#18191c"
+    ],
+    [
+      0.22,
+      "#2a2c31"
+    ],
+    [
+      0.5,
+      "#80848c"
+    ],
+    [
+      1,
+      "#f5f5f5"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#e10600",
+      "ref": "#01a982"
+    }
+  ],
+  "exact": {
+    "#1ed8ae": "#ffd200"
+  },
+  "vars": {
+    "--mt-accent": "#e10600",
+    "--mt-accent-2": "#ffd200",
+    "--mt-accent-3": "#0a5bd3",
+    "--mt-bg": "#111214",
+    "--mt-fg": "#f5f5f5"
+  }
+}

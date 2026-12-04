@@ -1,0 +1,8 @@
+/* Motif Workstation — effects.css (v0.5.0): the front-panel dock (clock hand turns, the eyes look around). */
+html[data-theme="motif-workstation"]::after {
+  content: ""; position: fixed; left: 50%; bottom: 0; width: 560px; height: 56px; margin-left: -280px;
+  z-index: 2147483000; pointer-events: none;
+  background: url("mt/front-panel.svg") 0 0 / 560px 56px no-repeat;
+  filter: drop-shadow(0 -2px 6px rgba(0,0,0,.35));
+}
+@media (max-width: 760px) { html[data-theme="motif-workstation"]::after { transform: scale(.7); transform-origin: 50% 100%; } }

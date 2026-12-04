@@ -1,0 +1,12 @@
+{
+  "code": "text-mode",
+  "name": "Text Mode",
+  "description": "A blue-screen DOS utility: VGA colours, monospace everything, double-line boxes with drop shadows, a blinking cursor and a function-key bar",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [[0, "#000000"], [0.11, "#0000aa"], [0.133, "#0000aa"], [0.22, "#0000cc"], [0.5, "#aaaaaa"], [1, "#ffffff"]],
+  "neutralSaturation": 0.16,
+  "accents": [{"hues": [140, 195], "minSat": 0.3, "color": "#00aaaa", "ref": "#01a982"}],
+  "exact": {"#1ed8ae": "#ffff55"},
+  "vars": {"--mt-accent": "#00aaaa", "--mt-accent-2": "#ffff55", "--mt-bg": "#0000aa", "--mt-fg": "#ffffff", "--mt-gray": "#aaaaaa"}
+}

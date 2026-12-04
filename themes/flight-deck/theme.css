@@ -1,0 +1,38 @@
+/* Flight Deck — theme.css (v0.8.0): the captain's seat. Original captions. */
+html[data-theme="flight-deck"] #app-header {
+  background: linear-gradient(180deg, var(--mt-sky) 0%, #3c8ff0 49%, #fff 49.5%, #fff 50.5%, #8a5a2b 51%, var(--mt-ground) 100%) !important;
+}
+html[data-theme="flight-deck"] #app-header, html[data-theme="flight-deck"] #app-header * {
+  color: #fff !important; text-shadow: 0 1px 2px rgba(0,0,0,.6);
+}
+html[data-theme="flight-deck"] th, html[data-theme="flight-deck"] .page-title, html[data-theme="flight-deck"] h1, html[data-theme="flight-deck"] h2 {
+  font-family: "B612", "B612 Mono", "Consolas", "DejaVu Sans Mono", monospace; letter-spacing: .06em; text-transform: uppercase;
+}
+html[data-theme="flight-deck"] .text-success, html[data-theme="flight-deck"] .status-ok { color: var(--mt-accent-3) !important; }
+html[data-theme="flight-deck"] .text-warning { color: var(--mt-amber) !important; }
+
+/* the header colour sits on an inner <header> that the design system paints; let ours show through (0.4.1) */
+html[data-theme="flight-deck"] #app-header > header { background: transparent !important; }
+
+/* captain's captions (0.8.0) */
+html[data-theme="flight-deck"] h1.title::after {
+  display: block; margin-top: 2px; font: 600 11px/1.4 "B612 Mono", Consolas, monospace; letter-spacing: .14em; color: var(--mt-accent);
+}
+html[data-theme="flight-deck"] body h1.title::after                                 { content: "CAPT · LEFT SEAT · AUTOPILOT ENGAGED"; }
+html[data-theme="flight-deck"] body[data-page="instances/index"] h1.title::after    { content: "PASSENGER MANIFEST · ALL SEATED"; }
+html[data-theme="flight-deck"] body[data-page="serverGroups/index"] h1.title::after { content: "ENGINES · ALL RUNNING NORMAL"; }
+html[data-theme="flight-deck"] body[data-page^="backups/"] h1.title::after          { content: "FLIGHT DATA RECORDER"; }
+html[data-theme="flight-deck"] body[data-page^="networks/"] h1.title::after         { content: "NAV / COMMS · FREQUENCIES SET"; }
+html[data-theme="flight-deck"] body[data-page^="storage"] h1.title::after           { content: "CARGO HOLD · WEIGHT AND BALANCE OK"; }
+html[data-theme="flight-deck"] body[data-page^="workflows/"] h1.title::after,
+html[data-theme="flight-deck"] body[data-page^="tasks/"] h1.title::after            { content: "CHECKLISTS · READ, DO, VERIFY"; }
+html[data-theme="flight-deck"] body[data-page^="policies"] h1.title::after          { content: "OPERATING LIMITS"; }
+html[data-theme="flight-deck"] body[data-page^="logs"] h1.title::after              { content: "COCKPIT VOICE RECORDER"; }
+html[data-theme="flight-deck"] body[data-page^="provisioning/catalog"] h1.title::after { content: "FLIGHT PLANS · FILE ONE"; }
+html[data-theme="flight-deck"] body[data-page="dashboard/index"] .main.container::before {
+  content: "CRUISE FL370 · AUTOPILOT ON · SEATBELT SIGN OFF · ALL SYSTEMS GREEN";
+  display: block; margin: 10px 0 14px; padding: 8px 14px; border: 1px solid #1a2230; border-left: 3px solid var(--mt-accent-3);
+  font: 600 12px/1.4 "B612 Mono", Consolas, monospace; letter-spacing: .12em; color: var(--mt-accent-3); background: rgba(5,8,12,.8);
+}
+html[data-theme="flight-deck"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="flight-deck"] tr.empty-table-tableRow td::after { content: "NO TRAFFIC · CLEAR SKIES"; font: 13px "B612 Mono", Consolas, monospace; color: #6b7a90; letter-spacing: .1em; }

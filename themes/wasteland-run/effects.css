@@ -1,0 +1,29 @@
+/* Wasteland Run — effects.css (v0.7.2): dunes behind the dashboard, a drifting dust storm, heat haze. */
+html[data-theme="wasteland-run"] body::before {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 34vh; z-index: -1; pointer-events: none;
+  background: url("mt/dunes.svg") 50% 100% / auto 100% repeat-x; opacity: .7;
+}
+html[data-theme="wasteland-run"]::after {
+  content: ""; position: fixed; inset: 0; z-index: 2147482999; pointer-events: none; opacity: .5;
+  background:
+    radial-gradient(ellipse 60% 30% at 20% 70%, rgba(214,140,70,.18), transparent 70%),
+    radial-gradient(ellipse 50% 25% at 80% 40%, rgba(200,120,60,.14), transparent 70%),
+    radial-gradient(circle, rgba(232,190,130,.55) 0 1px, transparent 1.6px) 0 0 / 97px 61px,
+    radial-gradient(circle, rgba(232,190,130,.35) 0 1.4px, transparent 2px) 30px 20px / 163px 89px;
+}
+html[data-theme="wasteland-run"]::before {
+  content: ""; position: fixed; left: 0; right: 0; top: 0; height: 90px; z-index: 2147482998; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255,138,60,.16), transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="wasteland-run"]::after { animation: mt-wr-dust 14s linear infinite; }
+  html[data-theme="wasteland-run"]::before { animation: mt-wr-haze 5s ease-in-out infinite alternate; }
+}
+@keyframes mt-wr-dust {
+  from { background-position: 0 0, 0 0, 0 0, 30px 20px; }
+  to   { background-position: -380px 30px, -260px -20px, -970px 61px, -1600px 109px; }
+}
+@keyframes mt-wr-haze { from { opacity: .6; transform: translateY(0); } to { opacity: 1; transform: translateY(3px); } }
+
+/* every page shows the dunes; away from the dashboard they are fainter so tables and forms stay calm */
+html[data-theme="wasteland-run"] body:not([data-page="dashboard/index"])::before { opacity: .45; }

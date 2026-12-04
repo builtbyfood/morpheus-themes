@@ -1,0 +1,55 @@
+/* Web 1996 — theme.css (v0.3.0). Original artwork. */
+html[data-theme="web-1996"] body {
+  background: #000010 url("mt/stars-tile.svg") 0 0 / 64px 64px repeat !important;
+  font-family: Verdana, Geneva, sans-serif !important;
+}
+html[data-theme="web-1996"] h1, html[data-theme="web-1996"] h2, html[data-theme="web-1996"] h3,
+html[data-theme="web-1996"] .dashboard-widget-header {
+  font-family: "Comic Sans MS", "Comic Neue", "Chalkboard SE", cursive !important; color: var(--mt-accent-3) !important;
+  text-shadow: 2px 2px 0 #ff00ff;
+}
+html[data-theme="web-1996"] a { color: var(--mt-accent-2) !important; text-decoration: underline !important; }
+html[data-theme="web-1996"] a:visited { color: #cc88ff !important; }
+html[data-theme="web-1996"] a:hover { color: #ffff00 !important; background: #ff00ff; }
+html[data-theme="web-1996"] .dashboard-widget-header {
+  background: url("mt/rainbow.svg") 0 100% / 100% 4px no-repeat !important; padding-bottom: 6px !important;
+}
+html[data-theme="web-1996"] .dashboard-widget {
+  border: 3px ridge #8888cc !important; background: rgba(0,0,51,.88) !important;
+}
+html[data-theme="web-1996"] .btn {
+  background: #c0c0c0 !important; color: #000 !important; font-family: "Times New Roman", serif !important;
+  border: 3px outset #e0e0e0 !important; border-radius: 0 !important; text-shadow: none !important;
+}
+html[data-theme="web-1996"] .btn * { color: #000 !important; }
+html[data-theme="web-1996"] .btn:active { border-style: inset !important; }
+html[data-theme="web-1996"] table { border: 2px outset #8888cc !important; }
+html[data-theme="web-1996"] table th { background: #000066 !important; color: #ffff00 !important; border: 1px inset #8888cc !important; }
+html[data-theme="web-1996"] #app-header { border-bottom: 4px solid transparent !important;
+  border-image: url("mt/rainbow.svg") 0 0 4 0 stretch !important; }
+
+/* page headings: blinking NEW! starburst */
+html[data-theme="web-1996"] h1.title::after {
+  content: ""; display: inline-block; width: 46px; height: 21px; margin-left: 10px; vertical-align: middle;
+  background: url("mt/new-badge.svg") center / contain no-repeat;
+}
+
+/* dashboard: under-construction banner + marquee */
+html[data-theme="web-1996"] body[data-page="dashboard/index"] .main.container::before {
+  content: ""; display: block; height: 44px; margin: 8px 0 6px;
+  background: url("mt/under-construction.svg") center / auto 44px no-repeat;
+}
+html[data-theme="web-1996"] body[data-page="dashboard/index"] .main.container::after {
+  content: "*** Welcome to my server homepage!!! *** You are visitor #004417 *** Sign my guestbook! *** This page is best viewed at 800x600 *** Last updated: today ***";
+  display: block; overflow: hidden; white-space: nowrap; margin: 12px 0; padding: 4px 0;
+  font: bold 14px "Courier New", monospace; color: #00ff00; background: #000; border: 2px inset #8888cc;
+}
+
+/* footer: webring + hit counter */
+html[data-theme="web-1996"] footer.footer { flex-wrap: wrap; }
+html[data-theme="web-1996"] footer.footer::after {
+  content: "<< Prev  |  * The Sysadmin WebRing *  |  Random  |  Next >>        You are visitor:";
+  display: block; flex: 0 0 100%; order: 99; margin-top: 8px; padding-right: 104px; text-align: center;
+  font: 12px "Times New Roman", serif; color: #ffff00;
+  background: url("mt/hit-counter.svg") right center / 94px 24px no-repeat; min-height: 26px; line-height: 26px;
+}

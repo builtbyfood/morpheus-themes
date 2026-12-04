@@ -1,0 +1,9 @@
+/* Deep Space — theme.css (v0.1.0) */
+html[data-theme="deep-space"] body {
+  background-image: radial-gradient(ellipse at 80% -10%, rgba(120,80,220,.18), transparent 55%),
+                    radial-gradient(ellipse at 0% 110%, rgba(61,139,255,.14), transparent 50%);
+  background-attachment: fixed;
+}
+html[data-theme="deep-space"] h1, html[data-theme="deep-space"] h2, html[data-theme="deep-space"] .page-title {
+  letter-spacing: .12em; text-transform: uppercase; color: var(--mt-accent-2);
+}

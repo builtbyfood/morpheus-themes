@@ -1,0 +1,24 @@
+/* Deep Space — effects.css (v0.1.0): two-layer starfield with slow drift and twinkle. */
+html[data-theme="deep-space"]::before, html[data-theme="deep-space"]::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 2147482999;
+}
+html[data-theme="deep-space"]::before {
+  opacity: .55;
+  background-image:
+    radial-gradient(circle, #fff 0 1px, transparent 1.5px),
+    radial-gradient(circle, rgba(200,215,255,.9) 0 .8px, transparent 1.3px),
+    radial-gradient(circle, rgba(255,230,200,.8) 0 .7px, transparent 1.2px);
+  background-size: 233px 233px, 157px 157px, 97px 97px;
+  background-position: 13px 47px, 71px 11px, 37px 61px;
+}
+html[data-theme="deep-space"]::after {
+  opacity: .35;
+  background-image: radial-gradient(circle, #fff 0 1.4px, transparent 2px);
+  background-size: 411px 411px; background-position: 120px 200px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="deep-space"]::before { animation: mt-ds-drift 120s linear infinite; }
+  html[data-theme="deep-space"]::after { animation: mt-ds-twinkle 3.5s ease-in-out infinite alternate; }
+}
+@keyframes mt-ds-drift { to { background-position: -220px 47px, -86px 11px, -60px 61px; } }
+@keyframes mt-ds-twinkle { from { opacity: .15; } to { opacity: .5; } }

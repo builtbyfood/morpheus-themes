@@ -1,2 +1,11 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# shell scripts must keep LF so they run on Linux; Windows batch keeps CRLF
+*.sh text eol=lf
+gradlew text eol=lf
+themectl.py text eol=lf
+tools/*.py text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.woff2 binary

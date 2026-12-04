@@ -1,0 +1,116 @@
+/* Holiday Heist — theme.css (v0.5.2)
+   Christmas Eve, 30th floor. Original jokes and artwork; no film lines, names or marks. */
+
+/* ---------- general polish ---------- */
+html[data-theme="holiday-heist"] a:hover { color: var(--mt-accent-2) !important; }
+html[data-theme="holiday-heist"] #app-header { box-shadow: 0 2px 0 var(--mt-accent-2), 0 6px 18px rgba(242,193,78,.18); }
+html[data-theme="holiday-heist"] ::selection { background: var(--mt-accent); color: #fff; }
+
+/* candy-cane rule under every dashboard widget header, ornament on the right */
+html[data-theme="holiday-heist"] .dashboard-widget-header {
+  position: relative;
+  background-image: repeating-linear-gradient(-45deg, var(--mt-accent) 0 6px, #f4f7ff 6px 12px);
+  background-size: 100% 3px; background-repeat: no-repeat; background-position: 0 100%;
+}
+html[data-theme="holiday-heist"] .dashboard-widget-header::after {
+  content: ""; position: absolute; right: 10px; top: 50%; width: 14px; height: 18px; margin-top: -9px;
+  background: url("mt/ornament.svg") center / contain no-repeat;
+}
+
+/* ---------- page headings get a floor-directory subtitle ---------- */
+html[data-theme="holiday-heist"] h1.title::after {
+  display: inline-block; margin-left: .6em; padding: 2px 8px; vertical-align: middle;
+  font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--mt-accent-2); border: 1px solid rgba(242,193,78,.45); border-radius: 3px;
+  background: rgba(242,193,78,.08);
+}
+html[data-theme="holiday-heist"] body[data-page="instances/index"] h1.title::after       { content: "Tenant directory · 30th floor"; }
+html[data-theme="holiday-heist"] body[data-page="serverGroups/index"] h1.title::after    { content: "The whole building"; }
+html[data-theme="holiday-heist"] body[data-page^="backups/"] h1.title::after             { content: "The vault"; }
+html[data-theme="holiday-heist"] body[data-page="backups/jobs/index"] h1.title::after    { content: "The vault · seven locks, one very patient crew"; }
+html[data-theme="holiday-heist"] body[data-page^="instances/"]:not([data-page="instances/index"]) h1.title::after { content: "Tenant file"; }
+html[data-theme="holiday-heist"] body[data-page^="apps/"] h1.title::after                { content: "Office suites"; }
+html[data-theme="holiday-heist"] body[data-page^="workflows/"] h1.title::after,
+html[data-theme="holiday-heist"] body[data-page^="tasks/"] h1.title::after               { content: "The plan · every step timed"; }
+html[data-theme="holiday-heist"] body[data-page^="networks/"] h1.title::after            { content: "Wiring closet"; }
+html[data-theme="holiday-heist"] body[data-page^="storage"] h1.title::after              { content: "Basement storage"; }
+
+/* ---------- more of the building directory (0.5.1) ---------- */
+html[data-theme="holiday-heist"] body h1.title::after                                              { content: "30th floor · party in progress"; }
+html[data-theme="holiday-heist"] body[data-page="instances/index"] h1.title::after                 { content: "Tenant directory · 30th floor"; }
+html[data-theme="holiday-heist"] body[data-page^="backups/"] h1.title::after                       { content: "The vault"; }
+html[data-theme="holiday-heist"] body[data-page="backups/jobs/index"] h1.title::after              { content: "The vault · seven locks, one very patient crew"; }
+html[data-theme="holiday-heist"] body[data-page="serverGroups/index"] h1.title::after              { content: "The whole building"; }
+html[data-theme="holiday-heist"] body[data-page^="provisioning/catalog"] h1.title::after           { content: "Gift shop · everything comes pre-wrapped"; }
+html[data-theme="holiday-heist"] body[data-page^="cypher"] h1.title::after                         { content: "Key cabinet · don't leave it open on Christmas Eve"; }
+html[data-theme="holiday-heist"] body[data-page^="wiki"] h1.title::after                           { content: "Building directory · now with stairwells"; }
+html[data-theme="holiday-heist"] body[data-page^="jobTemplates"] h1.title::after                           { content: "Night shift · nobody goes home early"; }
+html[data-theme="holiday-heist"] body[data-page^="users"] h1.title::after                          { content: "Guest list · check it twice"; }
+html[data-theme="holiday-heist"] body[data-page^="roles"] h1.title::after                          { content: "Who gets a key card"; }
+html[data-theme="holiday-heist"] body[data-page^="policies"] h1.title::after                       { content: "Building rules · no climbing in the ducts"; }
+html[data-theme="holiday-heist"] body[data-page^="integrations"] h1.title::after                   { content: "Visitors from out of town"; }
+html[data-theme="holiday-heist"] body[data-page^="logs"] h1.title::after                           { content: "Overheard on the intercom"; }
+html[data-theme="holiday-heist"] body[data-page^="health"] h1.title::after,
+html[data-theme="holiday-heist"] body[data-page^="monitoring"] h1.title::after                     { content: "Security cameras · all floors"; }
+html[data-theme="holiday-heist"] body[data-page^="reports"] h1.title::after                        { content: "Quarterly party report"; }
+html[data-theme="holiday-heist"] body[data-page^="executions"] h1.title::after                     { content: "Elevator log · going up"; }
+html[data-theme="holiday-heist"] body[data-page^="code"] h1.title::after,
+html[data-theme="holiday-heist"] body[data-page^="scm"] h1.title::after                            { content: "The architect's drawings"; }
+html[data-theme="holiday-heist"] body[data-page^="load-balancers"] h1.title::after                  { content: "Lobby revolving door"; }
+html[data-theme="holiday-heist"] body[data-page^="keyPairs"] h1.title::after,
+html[data-theme="holiday-heist"] body[data-page^="certificates"] h1.title::after                   { content: "The master key ring"; }
+html[data-theme="holiday-heist"] body[data-page^="virtual-images"] h1.title::after                  { content: "Office photos · from before the party"; }
+
+/* empty tables: one joke per kind of page */
+html[data-theme="holiday-heist"] body[data-page^="instances"] tr.empty-table-tableRow td::after   { content: "No tenants on this floor. Suspiciously quiet."; }
+html[data-theme="holiday-heist"] body[data-page^="users"] tr.empty-table-tableRow td::after       { content: "Nobody on the guest list. More eggnog for us."; }
+html[data-theme="holiday-heist"] body[data-page^="cypher"] tr.empty-table-tableRow td::after      { content: "The key cabinet is empty. Check the elevator shaft."; }
+html[data-theme="holiday-heist"] body[data-page^="jobTemplates"] tr.empty-table-tableRow td::after        { content: "Night shift went home. Somebody has to stay."; }
+html[data-theme="holiday-heist"] body[data-page^="logs"] tr.empty-table-tableRow td::after        { content: "The intercom is quiet. Too quiet."; }
+html[data-theme="holiday-heist"] body[data-page^="blueprints"] tr.empty-table-tableRow td::after  { content: "No blueprints here. Try the vents."; }
+
+/* loading bars and spinners get a hint of tinsel */
+html[data-theme="holiday-heist"] .progress-bar { background-image: repeating-linear-gradient(-45deg, var(--mt-accent) 0 8px, #f2c14e 8px 16px) !important; }
+
+/* the search box in the header: a little "who's on the roof?" */
+html[data-theme="holiday-heist"] #app-header input[type="search"]::placeholder,
+html[data-theme="holiday-heist"] #app-header input::placeholder { color: rgba(242,193,78,.75) !important; }
+
+/* tooltips on widget ornaments */
+html[data-theme="holiday-heist"] .dashboard-widget:hover .dashboard-widget-header::after { transform: rotate(-12deg); transition: transform .3s; }
+
+/* ---------- inventory / blueprints / activity: no h1.title, so a banner rides the container ---------- */
+html[data-theme="holiday-heist"] body[data-page="inventory/index"] .main.container::before,
+html[data-theme="holiday-heist"] body[data-page="blueprints/index"] .main.container::before,
+html[data-theme="holiday-heist"] body[data-page="reports/activity"] .main.container::before,
+html[data-theme="holiday-heist"] body[data-page="dashboard/index"] .main.container::before {
+  display: block; margin: 6px 0 14px; padding: 7px 14px 7px 40px;
+  font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #f4f7ff;
+  background: linear-gradient(90deg, rgba(214,40,57,.85), rgba(214,40,57,.15) 70%, transparent),
+              url("mt/ornament.svg") 14px 50% / 14px 17px no-repeat;
+  border-left: 3px solid var(--mt-accent-2);
+}
+html[data-theme="holiday-heist"] body[data-page="dashboard/index"] .main.container::before  { content: "Holiday party in progress · 30th floor · all systems festive"; }
+html[data-theme="holiday-heist"] body[data-page="inventory/index"] .main.container::before  { content: "Floor plans · know every stairwell"; }
+html[data-theme="holiday-heist"] body[data-page="blueprints/index"] .main.container::before { content: "Building blueprints · best studied from inside a vent"; }
+html[data-theme="holiday-heist"] body[data-page="reports/activity"] .main.container::before { content: "Security desk log · someone took the stairs. All of them."; }
+
+/* ---------- empty tables ---------- */
+html[data-theme="holiday-heist"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="holiday-heist"] tr.empty-table-tableRow td::after {
+  content: "Empty floor. Nobody here but the air ducts.";
+  font-size: 13px; font-style: italic; color: var(--mt-accent-2);
+}
+html[data-theme="holiday-heist"] body[data-page^="backups/"] tr.empty-table-tableRow td::after { content: "The vault is empty. Somebody beat you to it."; }
+html[data-theme="holiday-heist"] body[data-page="serverGroups/index"] tr.empty-table-tableRow td::after { content: "No other buildings. Just this one. Tonight."; }
+
+/* ---------- footer ---------- */
+html[data-theme="holiday-heist"] footer.footer { flex-wrap: wrap; }
+html[data-theme="holiday-heist"] footer.footer::after {
+  content: "Happy holidays from the 30th floor · please stay off the roof · the ducts are not a shortcut";
+  display: block; flex: 0 0 100%; width: 100%; order: 99; margin-top: 8px; text-align: center;
+  font-size: 11px; letter-spacing: .08em; color: var(--mt-accent-2);
+}
+
+/* keep dashboard content clear of the vent in the corner */
+html[data-theme="holiday-heist"] body[data-page="dashboard/index"] .main.container { padding-bottom: 170px; }

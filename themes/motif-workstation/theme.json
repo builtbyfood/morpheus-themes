@@ -1,0 +1,12 @@
+{
+  "code": "motif-workstation",
+  "name": "Motif Workstation",
+  "description": "90s UNIX workstation desktop: stippled root window, thick lilac-grey bevels, steel-blue title bars, terminal-style tables and a front-panel dock with a clock, workspaces and watchful eyes",
+  "base": "hpe",
+  "dark": false,
+  "neutrals": [[0, "#000000"], [0.27, "#101320"], [0.46, "#3c3f50"], [0.80, "#7d8197"], [0.91, "#9da2b8"], [0.95, "#b0b4c8"], [1, "#c4c8da"]],
+  "accents": [{"hues": [140, 195], "minSat": 0.3, "color": "#4f6f9e", "ref": "#01a982"},
+              {"hues": [195, 225], "minSat": 0.3, "color": "#1a2f9c", "ref": "#146e97"}],
+  "vars": {"--mt-accent": "#4f6f9e", "--mt-face": "#b0b4c8", "--mt-top": "#e4e6f0", "--mt-bot": "#5c6076",
+           "--mt-title": "#7e9cc4", "--mt-title-off": "#9da2b8", "--mt-bg": "#8e93a8", "--mt-fg": "#101320"}
+}

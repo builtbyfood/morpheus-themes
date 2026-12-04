@@ -1,0 +1,6 @@
+/* Neon Grid — theme.css (v0.1.0) */
+html[data-theme="neon-grid"] h1, html[data-theme="neon-grid"] h2, html[data-theme="neon-grid"] .page-title {
+  text-shadow: 0 0 6px var(--mt-accent), 0 0 18px rgba(255,42,147,.45);
+}
+html[data-theme="neon-grid"] a { text-shadow: 0 0 6px rgba(0,229,255,.35); }
+html[data-theme="neon-grid"] #app-header { box-shadow: 0 1px 0 var(--mt-accent-2), 0 0 22px rgba(255,42,147,.35); }

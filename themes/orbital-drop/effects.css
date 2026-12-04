@@ -1,0 +1,15 @@
+/* Orbital Drop — effects.css (v0.1.0): hazard stripe + slow sweep. */
+html[data-theme="orbital-drop"]::before {
+  content: ""; position: fixed; left: 0; right: 0; top: 0; height: 6px; z-index: 2147483000; pointer-events: none;
+  background: repeating-linear-gradient(-45deg, #f5c400 0 14px, #111 14px 28px);
+}
+html[data-theme="orbital-drop"]::after {
+  content: ""; position: fixed; inset: 0; z-index: 2147482999; pointer-events: none;
+  background: linear-gradient(180deg, transparent 0%, rgba(245,196,0,.05) 50%, transparent 100%) 0 -100vh / 100% 60vh no-repeat;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="orbital-drop"]::before { animation: mt-od-march 1.2s linear infinite; }
+  html[data-theme="orbital-drop"]::after { animation: mt-od-sweep 7s ease-in-out infinite; }
+}
+@keyframes mt-od-march { to { background-position: 39.6px 0; } }
+@keyframes mt-od-sweep { 0% { background-position: 0 -60vh; } 100% { background-position: 0 160vh; } }

@@ -1,0 +1,11 @@
+{
+  "code": "web-1996",
+  "name": "Web 1996",
+  "description": "A hand-built 90s homepage: starfield tiles, neon text, rainbow rules, an under-construction banner, a marquee, blinking NEW! badges, a hit counter and a webring",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [[0, "#000000"], [0.11, "#000010"], [0.133, "#000033"], [0.22, "#00005a"], [0.5, "#8888cc"], [1, "#ffffcc"]],
+  "accents": [{"hues": [140, 195], "minSat": 0.3, "color": "#ff00ff", "ref": "#01a982"}],
+  "exact": {"#1ed8ae": "#00ffff"},
+  "vars": {"--mt-accent": "#ff00ff", "--mt-accent-2": "#00ffff", "--mt-accent-3": "#ffff00", "--mt-bg": "#000010", "--mt-fg": "#ffffcc"}
+}

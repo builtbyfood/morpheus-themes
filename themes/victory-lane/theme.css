@@ -1,0 +1,9 @@
+/* Victory Lane — theme.css (v0.1.0) */
+html[data-theme="victory-lane"] h1, html[data-theme="victory-lane"] h2, html[data-theme="victory-lane"] .page-title {
+  font-style: italic; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
+}
+html[data-theme="victory-lane"] #app-header { border-bottom: 4px solid var(--mt-accent) !important; }
+html[data-theme="victory-lane"] body {
+  background-image: radial-gradient(rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 4px 4px;
+}

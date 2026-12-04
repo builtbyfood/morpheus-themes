@@ -1,0 +1,55 @@
+{
+  "code": "holiday-heist",
+  "name": "Holiday Heist",
+  "description": "Christmas Eve on the 30th floor: midnight blues, ornament red, tinsel gold, string lights, snow, a skyline with a landmark tower (party on the 30th floor, and now and then police, a helicopter, a news van, a limo or a blackout) and a vent worth crawling through",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#0a1024"
+    ],
+    [
+      0.133,
+      "#0f1832"
+    ],
+    [
+      0.22,
+      "#1d2a52"
+    ],
+    [
+      0.5,
+      "#6b7aa6"
+    ],
+    [
+      1,
+      "#f4f7ff"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#c8102e",
+      "ref": "#01a982"
+    }
+  ],
+  "exact": {
+    "#1ed8ae": "#f2c14e",
+    "#01a982": "#d62839"
+  },
+  "vars": {
+    "--mt-accent": "#d62839",
+    "--mt-accent-2": "#f2c14e",
+    "--mt-accent-3": "#1f8a4c",
+    "--mt-bg": "#0a1024",
+    "--mt-fg": "#f4f7ff"
+  }
+}

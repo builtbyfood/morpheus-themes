@@ -1,0 +1,49 @@
+/* Holiday Heist — effects.css (v0.8.2)
+   lights along the top, falling snow, the skyline behind the dashboard, and the vent in the corner.
+   Everything is click-through; motion stops for "reduce motion". */
+
+/* string lights (animated inside the SVG: twinkle + the occasional blown fuse) */
+html[data-theme="holiday-heist"]::before {
+  content: ""; position: fixed; left: 0; right: 0; top: -6px; height: 46px; z-index: 2147483000; pointer-events: none;
+  background: url("mt/lights.svg") 0 0 / 300px 46px repeat-x;
+}
+
+/* snow: three layers, different sizes and speeds */
+html[data-theme="holiday-heist"]::after {
+  content: ""; position: fixed; inset: 0; z-index: 2147482999; pointer-events: none; opacity: .7;
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,.95) 0 1.6px, transparent 2.2px),
+    radial-gradient(circle, rgba(255,255,255,.8) 0 2.4px, transparent 3px),
+    radial-gradient(circle, rgba(255,255,255,.6) 0 1.2px, transparent 1.8px);
+  background-size: 190px 190px, 310px 310px, 120px 120px;
+  background-position: 0 0, 60px 90px, 30px 40px;
+}
+
+/* skyline behind every page: the tower in the left margin, 30th-floor party lit, crane on the unfinished floors.
+   Now and then: police at the base, a helicopter on the roof, a news van, a limo, the lights going out
+   (all inside skyline.svg, each on its own long cycle so they seem random; none of it runs with reduced motion).
+   The mask only softens the top, so the crown and crane stay visible but faint. */
+html[data-theme="holiday-heist"] body::before {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 48vh; z-index: -1; pointer-events: none;
+  /* the artwork is 1600x420 drawn at 48vh tall (182.86vh wide), tower in its middle (91.43vh in). Centre the tower
+     in the empty margin left of the ~1180px content column, never closer than 9vw to the edge (0.8.2) */
+  background: url("mt/skyline.svg") calc(max(9vw, (100vw - 1180px) / 4) - 91.43vh) 100% / auto 100% repeat-x; opacity: .6;
+  -webkit-mask: linear-gradient(to top, #000 62%, rgba(0,0,0,.45)); mask: linear-gradient(to top, #000 62%, rgba(0,0,0,.45));
+}
+
+/* the air vent (dashboard only, so it never covers table data) */
+html[data-theme="holiday-heist"] body[data-page="dashboard/index"]::after {
+  content: ""; position: fixed; right: 18px; bottom: 14px; width: 176px; height: 128px; z-index: 2147482998; pointer-events: none;
+  background: url("mt/vent.svg") center / contain no-repeat;
+  filter: drop-shadow(0 6px 14px rgba(0,0,0,.55));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="holiday-heist"]::after { animation: mt-hh-snow 22s linear infinite; }
+}
+@keyframes mt-hh-snow { from { background-position: 0 0, 60px 90px, 30px 40px; } to { background-position: 40px 570px, 0 1020px, 70px 520px; } }
+
+@media (max-width: 900px) { html[data-theme="holiday-heist"] body[data-page="dashboard/index"]::after { width: 110px; height: 80px; } }
+
+/* every page shows the scene; away from the dashboard it is fainter so tables and forms stay calm */
+html[data-theme="holiday-heist"] body:not([data-page="dashboard/index"])::before { opacity: .4; }

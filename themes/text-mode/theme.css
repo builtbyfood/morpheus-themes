@@ -1,0 +1,67 @@
+/* Text Mode — theme.css (v0.5.3) */
+html[data-theme="text-mode"] body, html[data-theme="text-mode"] body *:not(svg):not(svg *) {
+  font-family: "Perfect DOS VGA 437", "Cascadia Mono", Consolas, "Lucida Console", "DejaVu Sans Mono", monospace !important;
+  border-radius: 0 !important;
+}
+html[data-theme="text-mode"] body { background: #0000aa !important; }
+html[data-theme="text-mode"] ::selection { background: #aaaaaa; color: #0000aa; }
+
+/* menu bar: grey with black text */
+html[data-theme="text-mode"] #app-header { background: #aaaaaa !important; box-shadow: none !important; }
+html[data-theme="text-mode"] #app-header, html[data-theme="text-mode"] #app-header * { color: #000 !important; }
+html[data-theme="text-mode"] #app-header input { background: #000 !important; color: #aaaaaa !important; border: 0 !important; }
+html[data-theme="text-mode"] [class*="_top-nav_"] { background: #0000aa !important; border-bottom: 1px solid #aaaaaa !important; }
+html[data-theme="text-mode"] [class*="_top-nav_"] a, html[data-theme="text-mode"] [class*="_top-nav_"] a * { color: #ffffff !important; }
+html[data-theme="text-mode"] [class*="_top-nav_"] a:hover { background: #00aaaa !important; }
+html[data-theme="text-mode"] [class*="_top-nav_"] a:hover * { color: #000 !important; }
+
+/* windows: double-line box with a hard drop shadow, title centred in the top border */
+html[data-theme="text-mode"] .dashboard-widget, html[data-theme="text-mode"] .modal-content,
+html[data-theme="text-mode"] .dropdown-menu {
+  background: #0000aa !important; border: 4px double #ffffff !important; box-shadow: 8px 8px 0 #000 !important;
+}
+html[data-theme="text-mode"] .dashboard-widget-header {
+  text-align: center; font-weight: 400 !important; color: #ffff55 !important; border-bottom: 1px solid #aaaaaa;
+}
+html[data-theme="text-mode"] .dashboard-widget-header svg { display: none; }
+html[data-theme="text-mode"] .dashboard-widget-header::before { content: "[ "; color: #ffffff; }
+html[data-theme="text-mode"] .dashboard-widget-header::after { content: " ]"; color: #ffffff; }
+html[data-theme="text-mode"] h1.title { color: #ffff55 !important; text-transform: uppercase; }
+html[data-theme="text-mode"] h1.title::after { content: "_"; margin-left: .3em; color: #ffffff; }
+
+/* buttons: cyan bars with a shadow, like a dialog */
+html[data-theme="text-mode"] .btn {
+  background: #00aaaa !important; color: #000 !important; border: 0 !important;
+  box-shadow: 4px 4px 0 #000 !important; text-shadow: none !important;
+}
+html[data-theme="text-mode"] .btn * { color: #000 !important; }
+html[data-theme="text-mode"] .btn:active { transform: translate(4px, 4px); box-shadow: none !important; }
+html[data-theme="text-mode"] input:not([type=checkbox]):not([type=radio]), html[data-theme="text-mode"] select {
+  background: #000 !important; color: #aaaaaa !important; border: 0 !important; border-bottom: 1px solid #aaaaaa !important;
+}
+html[data-theme="text-mode"] table thead th { background: #00aaaa !important; color: #000 !important; text-transform: uppercase; }
+html[data-theme="text-mode"] table tbody tr:hover td { background: #00aaaa !important; }
+html[data-theme="text-mode"] table tbody tr:hover td * { color: #000 !important; }
+html[data-theme="text-mode"] a { color: #ffff55 !important; }
+html[data-theme="text-mode"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="text-mode"] tr.empty-table-tableRow td::after { content: "File not found."; font-size: 13px; color: #aaaaaa; }
+
+/* function-key bar along the bottom: number on black, label on cyan */
+html[data-theme="text-mode"] body { padding-bottom: 26px; }
+html[data-theme="text-mode"] body::after {
+  content: "1Help   2Menu   3View   4Edit   5Copy   6Move   7Mkdir  8Delete 9PullDn 10Quit ";
+  white-space: pre; position: fixed; left: 0; right: 0; bottom: 0; height: 22px; line-height: 22px; z-index: 2147483000;
+  pointer-events: none; font: 15px/22px "Perfect DOS VGA 437", Consolas, "Lucida Console", monospace; color: #fff;
+  background: repeating-linear-gradient(90deg, #000 0 1ch, #00aaaa 1ch 7ch, #000 7ch 8ch) 0 0 / 8ch 100%;
+  text-shadow: none;
+}
+
+/* the header colour sits on an inner <header> that the design system paints; let ours show through (0.4.1) */
+html[data-theme="text-mode"] #app-header > header { background: transparent !important; }
+
+/* 0.5.3: the nav sits inside #app-header, so scope under it to beat "#app-header * { color: #000 }" */
+html[data-theme="text-mode"] #app-header [class*="_top-nav_"], html[data-theme="text-mode"] #app-header [class*="_sub-nav_"] { background: #0000aa !important; }
+html[data-theme="text-mode"] #app-header [class*="_top-nav_"] a, html[data-theme="text-mode"] #app-header [class*="_top-nav_"] a *,
+html[data-theme="text-mode"] #app-header [class*="_sub-nav_"] a, html[data-theme="text-mode"] #app-header [class*="_sub-nav_"] a * { color: #ffffff !important; }
+html[data-theme="text-mode"] #app-header [class*="_top-nav_"] a:hover, html[data-theme="text-mode"] #app-header [class*="_sub-nav_"] a:hover { background: #00aaaa !important; }
+html[data-theme="text-mode"] #app-header [class*="_top-nav_"] a:hover *, html[data-theme="text-mode"] #app-header [class*="_sub-nav_"] a:hover * { color: #000 !important; }

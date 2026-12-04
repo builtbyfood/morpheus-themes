@@ -1,0 +1,12 @@
+/* Web 1996 — effects.css (v0.3.0): the marquee scrolls and the stars twinkle. */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="web-1996"] body[data-page="dashboard/index"] .main.container::after { animation: mt-w96-marquee 18s linear infinite; }
+  html[data-theme="web-1996"]::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 2147482999;
+    background: radial-gradient(circle, #fff 0 1px, transparent 1.6px) 23px 41px / 173px 173px,
+                radial-gradient(circle, #ffffaa 0 1px, transparent 1.6px) 91px 7px / 251px 251px;
+    animation: mt-w96-twinkle 2.6s steps(2, jump-none) infinite;
+  }
+}
+@keyframes mt-w96-marquee { from { text-indent: 100%; } to { text-indent: -160%; } }
+@keyframes mt-w96-twinkle { from { opacity: .2; } to { opacity: .9; } }

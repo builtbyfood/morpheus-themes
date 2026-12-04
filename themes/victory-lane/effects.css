@@ -1,0 +1,14 @@
+/* Victory Lane — effects.css (v0.1.0): checkered flag strip + a passing pace stripe. */
+html[data-theme="victory-lane"]::before {
+  content: ""; position: fixed; left: 0; right: 0; top: 0; height: 10px; z-index: 2147483000; pointer-events: none;
+  background:
+    conic-gradient(#111 25%, #f5f5f5 0 50%, #111 0 75%, #f5f5f5 0) 0 0 / 10px 10px;
+}
+html[data-theme="victory-lane"]::after {
+  content: ""; position: fixed; left: 0; right: 0; top: 10px; height: 3px; z-index: 2147483000; pointer-events: none;
+  background: linear-gradient(90deg, transparent, var(--mt-accent) 40%, var(--mt-accent-2) 50%, var(--mt-accent-3) 60%, transparent) -40vw 0 / 40vw 100% no-repeat;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="victory-lane"]::after { animation: mt-vl-lap 4s cubic-bezier(.6,0,.4,1) infinite; }
+}
+@keyframes mt-vl-lap { to { background-position: 140vw 0; } }

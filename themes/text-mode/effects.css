@@ -1,0 +1,11 @@
+/* Text Mode — effects.css (v0.3.0): blinking cursor, slow retrace flicker. */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="text-mode"] h1.title::after { animation: mt-tm-blink 1.06s steps(1, end) infinite; }
+  html[data-theme="text-mode"]::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 2147482999;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,.12) 0 1px, transparent 1px 3px);
+    animation: mt-tm-flicker 9s infinite;
+  }
+}
+@keyframes mt-tm-blink { 50% { opacity: 0; } }
+@keyframes mt-tm-flicker { 0%, 97%, 100% { opacity: 1; } 98% { opacity: .75; } }
