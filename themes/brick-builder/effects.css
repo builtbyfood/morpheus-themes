@@ -1,0 +1,11 @@
+/* Brick Builder — effects.css (v0.9.0)
+   Along the bottom of every page (fainter away from the dashboard): a green baseplate where a little house is
+   built brick by brick on a 72 s cycle, holds, then tumbles and starts again; a stray brick skids past now and
+   then. Original artwork (generic studded bricks). Click-through; nothing moves with "reduce motion". */
+/* artwork 1600x300 drawn 26vh tall (138.7vh wide); the house sits 68vh in: centre it in the empty margin left
+   of the ~1180px content column, never closer than 9vw to the edge */
+html[data-theme="brick-builder"] body::after {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 26vh; z-index: -1; pointer-events: none;
+  background: url("mt/build.svg") calc(max(9vw, (100vw - 1180px) / 4) - 68vh) 100% / auto 100% repeat-x; opacity: .9;
+}
+html[data-theme="brick-builder"] body:not([data-page="dashboard/index"])::after { opacity: .55; }

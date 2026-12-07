@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # morpheus-themes / themectl.py
-# Version: 0.8.4
+# Version: 0.10.1
 # Builds and registers custom UI themes on an HPE Morpheus 9.1+ appliance.
 #
 # How it works (verified on Morpheus 9.1.0):
@@ -26,7 +26,7 @@ import shutil
 import subprocess
 import sys
 
-VERSION = "0.8.4"
+VERSION = "0.10.1"
 
 STORAGE = "/var/opt/morpheus/nginx/storage/assets"
 MANIFESTS = [

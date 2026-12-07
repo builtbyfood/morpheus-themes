@@ -1,0 +1,61 @@
+{
+  "code": "gear-works",
+  "name": "Gear Works",
+  "base": "hpedark",
+  "dark": true,
+  "description": "Technic-style build: grey beams with pin holes, red, yellow and blue pins, and along the bottom of every page a gear train, a pumping piston and a conveyor of crates",
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#1b1d20"
+    ],
+    [
+      0.133,
+      "#1b1d20"
+    ],
+    [
+      0.22,
+      "#2a2d31"
+    ],
+    [
+      0.5,
+      "#6d7396"
+    ],
+    [
+      1,
+      "#eef0f2"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#c91a09",
+      "ref": "#01a982"
+    },
+    {
+      "hues": [
+        195,
+        225
+      ],
+      "minSat": 0.3,
+      "color": "#0055bf",
+      "ref": "#146e97"
+    }
+  ],
+  "vars": {
+    "--mt-accent": "#c91a09",
+    "--mt-bg": "#1b1d20",
+    "--mt-fg": "#eef0f2",
+    "--mt-yellow": "#f2cd37",
+    "--mt-blue": "#0055bf",
+    "--mt-grey": "#a0a5a9"
+  }
+}

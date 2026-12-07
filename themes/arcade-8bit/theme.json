@@ -1,0 +1,60 @@
+{
+  "code": "arcade-8bit",
+  "name": "8-Bit Arcade",
+  "base": "hpedark",
+  "dark": true,
+  "description": "Arcade cabinet: hard pixel edges and drop shadows, pixel-font headings, neon pink, cyan and coin gold, and along the bottom an invented pixel hero running a platformer level",
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#0b0b1a"
+    ],
+    [
+      0.133,
+      "#0b0b1a"
+    ],
+    [
+      0.22,
+      "#16163a"
+    ],
+    [
+      0.5,
+      "#6d7396"
+    ],
+    [
+      1,
+      "#ffffff"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#ff5a8a",
+      "ref": "#01a982"
+    },
+    {
+      "hues": [
+        195,
+        225
+      ],
+      "minSat": 0.3,
+      "color": "#3ee0ff",
+      "ref": "#146e97"
+    }
+  ],
+  "vars": {
+    "--mt-accent": "#ff5a8a",
+    "--mt-bg": "#0b0b1a",
+    "--mt-fg": "#ffffff",
+    "--mt-cyan": "#3ee0ff",
+    "--mt-gold": "#ffd34a"
+  }
+}

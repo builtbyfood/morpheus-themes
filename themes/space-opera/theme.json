@@ -1,0 +1,60 @@
+{
+  "code": "space-opera",
+  "name": "Space Opera",
+  "base": "hpedark",
+  "dark": true,
+  "description": "Starship bridge: deep navy, holo-blue readouts and gold trim, wide-set display type, and along the bottom a starfield with a ringed planet, invented starships and a hyperspace jump now and then",
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#060914"
+    ],
+    [
+      0.133,
+      "#060914"
+    ],
+    [
+      0.22,
+      "#0f1730"
+    ],
+    [
+      0.5,
+      "#6d7396"
+    ],
+    [
+      1,
+      "#e8ecf8"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#e8b04a",
+      "ref": "#01a982"
+    },
+    {
+      "hues": [
+        195,
+        225
+      ],
+      "minSat": 0.3,
+      "color": "#59c3ff",
+      "ref": "#146e97"
+    }
+  ],
+  "vars": {
+    "--mt-accent": "#e8b04a",
+    "--mt-bg": "#060914",
+    "--mt-fg": "#e8ecf8",
+    "--mt-holo": "#59c3ff",
+    "--mt-gold": "#e8b04a"
+  }
+}

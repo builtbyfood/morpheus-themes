@@ -1,0 +1,59 @@
+/* Gear Works — theme.css (v0.10.0). Technic-style build: grey studless beams with pin holes, red, yellow and
+   blue pins, gears turning along the bottom. Original artwork and captions; no brand names or set designs. */
+@font-face { font-family: "MT Mona Sans"; font-weight: 400; font-display: swap; src: url("mt/mona-400.woff2") format("woff2"); }
+@font-face { font-family: "MT Mona Sans"; font-weight: 700; font-display: swap; src: url("mt/mona-700.woff2") format("woff2"); }
+@font-face { font-family: "MT Mona Sans"; font-weight: 800; font-display: swap; src: url("mt/mona-800.woff2") format("woff2"); }
+
+html[data-theme="gear-works"] body, html[data-theme="gear-works"] input, html[data-theme="gear-works"] select, html[data-theme="gear-works"] textarea, html[data-theme="gear-works"] button { font-family: "MT Mona Sans", "Segoe UI", Arial, sans-serif; }
+html[data-theme="gear-works"] h1, html[data-theme="gear-works"] h2, html[data-theme="gear-works"] h3, html[data-theme="gear-works"] .dashboard-widget-header { font-family: "MT Mona Sans", "Segoe UI", Arial, sans-serif; }
+html[data-theme="gear-works"] body { background-color: #1b1d20 !important; }
+
+/* header and nav */
+html[data-theme="gear-works"] #app-header > header, html[data-theme="gear-works"] #app-header { background: #2a2d31 !important; }
+html[data-theme="gear-works"] #app-header { box-shadow: inset 0 -4px 0 #c91a09 !important; }
+html[data-theme="gear-works"] #app-header a, html[data-theme="gear-works"] #app-header a *, html[data-theme="gear-works"] #app-header [class*="_toolbar-right_"], html[data-theme="gear-works"] #app-header [class*="_toolbar-right_"] * { color: #eef0f2 !important; }
+html[data-theme="gear-works"] #app-header [class*="_top-nav_"], html[data-theme="gear-works"] #app-header [class*="_sub-nav_"] { background: #6c6e68 !important; box-shadow: inset 0 -3px 0 #4e504b !important; }
+html[data-theme="gear-works"] #app-header [class*="_top-nav_"] *, html[data-theme="gear-works"] #app-header [class*="_sub-nav_"] * { color: #ffffff !important; }
+html[data-theme="gear-works"] #app-header [class*="_top-nav_"] a:hover { background: rgba(255,255,255,.15) !important; }
+html[data-theme="gear-works"] #app-header input { background: #1b1d20 !important; color: #eef0f2 !important; }
+
+/* panels */
+html[data-theme="gear-works"] .dashboard-widget { background: #25282c !important; border: 1px solid #3a3d42 !important; border-radius: 4px !important; box-shadow: 0 2px 0 rgba(0,0,0,.35) !important; }
+html[data-theme="gear-works"] .dashboard-widget-header { position: relative; background: #a0a5a9 !important; border-radius: 4px 4px 0 0; margin: 0 0 8px !important; padding-left: 12px !important; box-shadow: inset 0 -3px 0 #7d8286 !important; }
+html[data-theme="gear-works"] .dashboard-widget-header, html[data-theme="gear-works"] .dashboard-widget-header * { color: #15171a !important; }
+
+/* buttons and links */
+html[data-theme="gear-works"] .btn-primary, html[data-theme="gear-works"] .btn.btn-primary { background: #c91a09 !important; border: 0 !important; color: #fff !important; border-radius: 4px !important; box-shadow: inset 0 -3px 0 #8c1206 !important; }
+html[data-theme="gear-works"] .btn-primary:hover { filter: brightness(1.1); }
+html[data-theme="gear-works"] .btn-primary:active { transform: translateY(2px); }
+html[data-theme="gear-works"] a { color: #f2cd37; }
+html[data-theme="gear-works"] footer.footer { border-top: 4px solid #f2cd37 !important; }
+
+/* a faint workshop mat: a grid of beam holes */
+html[data-theme="gear-works"] body { background-image: radial-gradient(circle, #24272b 0 3px, transparent 3.5px) !important; background-size: 22px 22px !important; }
+/* panel titles are grey beams: a row of round pin holes along the bottom edge, a blue pin at each end */
+html[data-theme="gear-works"] .dashboard-widget-header { font-weight: 800; letter-spacing: .03em; }
+html[data-theme="gear-works"] .dashboard-widget-header::after {
+  content: ""; position: absolute; left: 6px; right: 6px; bottom: 4px; height: 8px; pointer-events: none; opacity: .55;
+  background: radial-gradient(circle at 8px 4px, #4e504b 0 3px, transparent 3.5px) 0 0 / 16px 8px repeat-x;
+}
+html[data-theme="gear-works"] .dashboard-widget-header::before {
+  content: ""; position: absolute; right: 8px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%;
+  background: #0055bf; box-shadow: -16px 0 0 #f2cd37, -32px 0 0 #c91a09;
+}
+html[data-theme="gear-works"] h1.title::after { display: inline-block; margin: 4px 0 0; padding: 2px 10px; border-radius: 3px; background: #6c6e68; color: #fff; font: 800 11px/1.6 "MT Mona Sans", Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+html[data-theme="gear-works"] body h1.title::after { content: "Assembly · check the gear ratio"; }
+html[data-theme="gear-works"] body[data-page="instances/index"] h1.title::after { content: "Running builds · all axles turning"; }
+html[data-theme="gear-works"] body[data-page="serverGroups/index"] h1.title::after { content: "Chassis"; }
+html[data-theme="gear-works"] body[data-page^="backups/"] h1.title::after { content: "Spare pins · you can never have too many"; }
+html[data-theme="gear-works"] body[data-page^="networks/"] h1.title::after { content: "Drive train · shafts, joints and couplings"; }
+html[data-theme="gear-works"] body[data-page^="storage"] h1.title::after { content: "Parts trays"; }
+html[data-theme="gear-works"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Build manuals · 2-in-1 models"; }
+html[data-theme="gear-works"] body[data-page^="workflows/"] h1.title::after { content: "Gearbox · one stage drives the next"; }
+html[data-theme="gear-works"] body[data-page^="tasks/"] h1.title::after { content: "Gearbox · one stage drives the next"; }
+html[data-theme="gear-works"] body[data-page^="policies"] h1.title::after { content: "Torque limits"; }
+html[data-theme="gear-works"] body[data-page^="logs"] h1.title::after { content: "Parts list"; }
+html[data-theme="gear-works"] body[data-page^="users"] h1.title::after { content: "Engineers"; }
+html[data-theme="gear-works"] body[data-page="dashboard/index"] .main.container::before { content: "TORQUE NOMINAL · 3 OF 3 GEARS MESHING · NO PINS LEFT OVER (SUSPICIOUS)"; display: block; margin: 16px 0 14px; padding: 9px 14px; border-radius: 4px; background: #f2cd37; box-shadow: inset 0 -4px 0 #c9a80f; color: #15171a; font: 800 12.5px/1.4 "MT Mona Sans", Arial, sans-serif; letter-spacing: .08em; }
+html[data-theme="gear-works"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="gear-works"] tr.empty-table-tableRow td::after { content: "Missing pin. It's in the carpet. It's always in the carpet."; font-size: 13px; color: #a0a5a9; }

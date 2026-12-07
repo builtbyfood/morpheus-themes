@@ -1,0 +1,10 @@
+/* Brick Space — effects.css (v0.10.0)
+   Along the bottom: a grey moon baseplate with craters, a blue-and-grey base with a turning radar dish, a shuttle that lifts off and lands again every 96 s, and a rover.
+   Click-through; nothing moves with "reduce motion". Fainter away from the dashboard. */
+/* artwork 1600x320 drawn 26vh tall; its focal point sits 70.7vh in: centred in the empty margin left of the
+   ~1180px content column, never closer than 9vw to the edge */
+html[data-theme="brick-space"] body::after {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 26vh; z-index: -1; pointer-events: none;
+  background: url("mt/scene.svg") calc(max(9vw, (100vw - 1180px) / 4) - 70.7vh) 100% / auto 100% repeat-x; opacity: .9;
+}
+html[data-theme="brick-space"] body:not([data-page="dashboard/index"])::after { opacity: .5; }

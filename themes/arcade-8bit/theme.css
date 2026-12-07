@@ -1,0 +1,60 @@
+/* 8-Bit Arcade — theme.css (v0.10.0). Arcade cabinet: hard pixel edges and drop shadows, pixel-font headings,
+   neon pink, cyan and coin gold, faint scanlines. Original artwork, sprite and captions; no game names or characters. */
+@font-face { font-family: "MT Inter"; font-weight: 400; font-display: swap; src: url("mt/inter-400.woff2") format("woff2"); }
+@font-face { font-family: "MT Inter"; font-weight: 600; font-display: swap; src: url("mt/inter-600.woff2") format("woff2"); }
+@font-face { font-family: "MT Inter"; font-weight: 700; font-display: swap; src: url("mt/inter-700.woff2") format("woff2"); }
+@font-face { font-family: "MT Pixel"; font-weight: 400; font-display: swap; src: url("mt/pixel-400.woff2") format("woff2"); }
+
+html[data-theme="arcade-8bit"] body, html[data-theme="arcade-8bit"] input, html[data-theme="arcade-8bit"] select, html[data-theme="arcade-8bit"] textarea, html[data-theme="arcade-8bit"] button { font-family: "MT Inter", "Segoe UI", Arial, sans-serif; }
+html[data-theme="arcade-8bit"] h1, html[data-theme="arcade-8bit"] h2, html[data-theme="arcade-8bit"] h3, html[data-theme="arcade-8bit"] .dashboard-widget-header { font-family: "MT Pixel", "Courier New", monospace; }
+html[data-theme="arcade-8bit"] body { background-color: #0b0b1a !important; }
+
+/* header and nav */
+html[data-theme="arcade-8bit"] #app-header > header, html[data-theme="arcade-8bit"] #app-header { background: #16163a !important; }
+html[data-theme="arcade-8bit"] #app-header { box-shadow: 0 4px 0 #ff5a8a !important; }
+html[data-theme="arcade-8bit"] #app-header a, html[data-theme="arcade-8bit"] #app-header a *, html[data-theme="arcade-8bit"] #app-header [class*="_toolbar-right_"], html[data-theme="arcade-8bit"] #app-header [class*="_toolbar-right_"] * { color: #ffffff !important; }
+html[data-theme="arcade-8bit"] #app-header [class*="_top-nav_"], html[data-theme="arcade-8bit"] #app-header [class*="_sub-nav_"] { background: #0b0b1a !important; box-shadow: inset 0 -4px 0 #3ee0ff !important; }
+html[data-theme="arcade-8bit"] #app-header [class*="_top-nav_"] *, html[data-theme="arcade-8bit"] #app-header [class*="_sub-nav_"] * { color: #3ee0ff !important; }
+html[data-theme="arcade-8bit"] #app-header [class*="_top-nav_"] a:hover { background: rgba(62,224,255,.18) !important; }
+html[data-theme="arcade-8bit"] #app-header input { background: #0b0b1a !important; color: #ffffff !important; }
+
+/* panels */
+html[data-theme="arcade-8bit"] .dashboard-widget { background: #141432 !important; border: 4px solid #2c2c6a !important; border-radius: 0 !important; box-shadow: 6px 6px 0 #000 !important; }
+html[data-theme="arcade-8bit"] .dashboard-widget-header { position: relative; background: #2c2c6a !important; border-radius: 0 0 0 0; margin: 0 0 8px !important; padding-left: 12px !important; box-shadow: none !important; }
+html[data-theme="arcade-8bit"] .dashboard-widget-header, html[data-theme="arcade-8bit"] .dashboard-widget-header * { color: #ffd34a !important; }
+
+/* buttons and links */
+html[data-theme="arcade-8bit"] .btn-primary, html[data-theme="arcade-8bit"] .btn.btn-primary { background: #ff5a8a !important; border: 0 !important; color: #0b0b1a !important; border-radius: 0 !important; box-shadow: 4px 4px 0 #000 !important; }
+html[data-theme="arcade-8bit"] .btn-primary:hover { filter: brightness(1.1); }
+html[data-theme="arcade-8bit"] .btn-primary:active { transform: translateY(2px); }
+html[data-theme="arcade-8bit"] a { color: #3ee0ff; }
+html[data-theme="arcade-8bit"] footer.footer { border-top: 4px solid #ffd34a !important; }
+
+html[data-theme="arcade-8bit"] * { border-radius: 0 !important; }
+/* scanlines over the page background */
+html[data-theme="arcade-8bit"] body { background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0 1px, transparent 1px 3px) !important; }
+html[data-theme="arcade-8bit"] h1, html[data-theme="arcade-8bit"] .dashboard-widget-header { font-size: 12px !important; line-height: 2 !important; letter-spacing: .04em; text-transform: uppercase; }
+html[data-theme="arcade-8bit"] h1.title { font-size: 16px !important; color: #ffd34a; text-shadow: 3px 3px 0 #ff5a8a; }
+html[data-theme="arcade-8bit"] #app-header [class*="_top-nav_"] * { font-family: "MT Pixel", "Courier New", monospace; font-size: 10px !important; text-transform: uppercase; }
+html[data-theme="arcade-8bit"] .btn-primary { font-family: "MT Pixel", "Courier New", monospace; font-size: 10px !important; text-transform: uppercase; }
+html[data-theme="arcade-8bit"] .btn-primary:active { box-shadow: 1px 1px 0 #000 !important; transform: translate(3px, 3px); }
+/* a blinking cursor after each panel title */
+html[data-theme="arcade-8bit"] .dashboard-widget-header::after { content: "▮"; margin-left: 6px; color: #3ee0ff; animation: mt-blink 1s steps(1, end) infinite; }
+@keyframes mt-blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { html[data-theme="arcade-8bit"] .dashboard-widget-header::after { animation: none; } }
+html[data-theme="arcade-8bit"] h1.title::after { display: inline-block; margin: 4px 0 0; padding: 4px 10px; background: #ff5a8a; color: #0b0b1a; font: 400 9px/1.8 "MT Pixel", monospace; text-transform: uppercase; box-shadow: 3px 3px 0 #000; }
+html[data-theme="arcade-8bit"] body h1.title::after { content: "Level select"; }
+html[data-theme="arcade-8bit"] body[data-page="instances/index"] h1.title::after { content: "Player select · all players ready"; }
+html[data-theme="arcade-8bit"] body[data-page="serverGroups/index"] h1.title::after { content: "Teams"; }
+html[data-theme="arcade-8bit"] body[data-page^="backups/"] h1.title::after { content: "Save points"; }
+html[data-theme="arcade-8bit"] body[data-page^="networks/"] h1.title::after { content: "Link cables"; }
+html[data-theme="arcade-8bit"] body[data-page^="storage"] h1.title::after { content: "Memory card · 15 blocks free"; }
+html[data-theme="arcade-8bit"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Choose your character"; }
+html[data-theme="arcade-8bit"] body[data-page^="workflows/"] h1.title::after { content: "Combos"; }
+html[data-theme="arcade-8bit"] body[data-page^="tasks/"] h1.title::after { content: "Combos"; }
+html[data-theme="arcade-8bit"] body[data-page^="policies"] h1.title::after { content: "How to play"; }
+html[data-theme="arcade-8bit"] body[data-page^="logs"] h1.title::after { content: "High scores"; }
+html[data-theme="arcade-8bit"] body[data-page^="users"] h1.title::after { content: "Player 1 · Player 2"; }
+html[data-theme="arcade-8bit"] body[data-page="dashboard/index"] .main.container::before { content: "PLAYER 1 READY · 3 LIVES · HIGH SCORE 999,990 · INSERT COIN TO CONTINUE"; display: block; margin: 16px 0 14px; padding: 12px 14px; background: #000; border: 4px solid #ff5a8a; box-shadow: 6px 6px 0 #3ee0ff; color: #ffd34a; font: 400 10.5px/1.8 "MT Pixel", monospace; }
+html[data-theme="arcade-8bit"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="arcade-8bit"] tr.empty-table-tableRow td::after { content: "GAME OVER. CONTINUE? 9... 8... 7..."; font-size: 13px; color: #ff5a8a; }

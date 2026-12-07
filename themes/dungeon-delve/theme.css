@@ -1,0 +1,62 @@
+/* Dungeon Delve — theme.css (v0.10.0). Tabletop adventure: parchment pages, a dark wood header with brass trim,
+   crimson banners, carved-capital headings. Original artwork and captions; no game names, logos or quotes. */
+@font-face { font-family: "MT Inter"; font-weight: 400; font-display: swap; src: url("mt/inter-400.woff2") format("woff2"); }
+@font-face { font-family: "MT Inter"; font-weight: 600; font-display: swap; src: url("mt/inter-600.woff2") format("woff2"); }
+@font-face { font-family: "MT Inter"; font-weight: 700; font-display: swap; src: url("mt/inter-700.woff2") format("woff2"); }
+@font-face { font-family: "MT Cinzel"; font-weight: 600; font-display: swap; src: url("mt/cinzel-600.woff2") format("woff2"); }
+@font-face { font-family: "MT Cinzel"; font-weight: 800; font-display: swap; src: url("mt/cinzel-800.woff2") format("woff2"); }
+
+html[data-theme="dungeon-delve"] body, html[data-theme="dungeon-delve"] input, html[data-theme="dungeon-delve"] select, html[data-theme="dungeon-delve"] textarea, html[data-theme="dungeon-delve"] button { font-family: "MT Inter", "Segoe UI", Arial, sans-serif; }
+html[data-theme="dungeon-delve"] h1, html[data-theme="dungeon-delve"] h2, html[data-theme="dungeon-delve"] h3, html[data-theme="dungeon-delve"] .dashboard-widget-header { font-family: "MT Cinzel", Georgia, serif; }
+html[data-theme="dungeon-delve"] body { background-color: #efe3c4 !important; }
+
+/* header and nav */
+html[data-theme="dungeon-delve"] #app-header > header, html[data-theme="dungeon-delve"] #app-header { background: #3a2a1a !important; }
+html[data-theme="dungeon-delve"] #app-header { box-shadow: inset 0 -4px 0 #c9a227 !important; }
+html[data-theme="dungeon-delve"] #app-header a, html[data-theme="dungeon-delve"] #app-header a *, html[data-theme="dungeon-delve"] #app-header [class*="_toolbar-right_"], html[data-theme="dungeon-delve"] #app-header [class*="_toolbar-right_"] * { color: #f4e6c4 !important; }
+html[data-theme="dungeon-delve"] #app-header [class*="_top-nav_"], html[data-theme="dungeon-delve"] #app-header [class*="_sub-nav_"] { background: #5a3a22 !important; box-shadow: inset 0 -2px 0 #2a1d12 !important; }
+html[data-theme="dungeon-delve"] #app-header [class*="_top-nav_"] *, html[data-theme="dungeon-delve"] #app-header [class*="_sub-nav_"] * { color: #f4e6c4 !important; }
+html[data-theme="dungeon-delve"] #app-header [class*="_top-nav_"] a:hover { background: rgba(201,162,39,.25) !important; }
+html[data-theme="dungeon-delve"] #app-header input { background: #f8efd8 !important; color: #2a1d12 !important; }
+
+/* panels */
+html[data-theme="dungeon-delve"] .dashboard-widget { background: #f8efd8 !important; border: 1px solid #c9b182 !important; border-radius: 3px !important; box-shadow: 0 2px 6px rgba(58,42,26,.18) !important; }
+html[data-theme="dungeon-delve"] .dashboard-widget-header { position: relative; background: #8c0e22 !important; border-radius: 3px 3px 0 0; margin: 0 0 8px !important; padding-left: 12px !important; box-shadow: inset 0 -3px 0 #5e0916 !important; }
+html[data-theme="dungeon-delve"] .dashboard-widget-header, html[data-theme="dungeon-delve"] .dashboard-widget-header * { color: #f8efd8 !important; }
+
+/* buttons and links */
+html[data-theme="dungeon-delve"] .btn-primary, html[data-theme="dungeon-delve"] .btn.btn-primary { background: #8c0e22 !important; border: 0 !important; color: #f8efd8 !important; border-radius: 3px !important; box-shadow: inset 0 -3px 0 #5e0916 !important; }
+html[data-theme="dungeon-delve"] .btn-primary:hover { filter: brightness(1.1); }
+html[data-theme="dungeon-delve"] .btn-primary:active { transform: translateY(2px); }
+html[data-theme="dungeon-delve"] a { color: #8c0e22; }
+html[data-theme="dungeon-delve"] footer.footer { border-top: 3px double #c9a227 !important; }
+
+/* parchment: soft blotches and a darker edge */
+html[data-theme="dungeon-delve"] body { background-image: radial-gradient(ellipse at 20% 10%, rgba(255,255,255,.35), transparent 40%),
+  radial-gradient(ellipse at 80% 60%, rgba(160,120,60,.12), transparent 45%), radial-gradient(ellipse at 50% 50%, transparent 60%, rgba(120,80,30,.18)) !important;
+  background-attachment: fixed !important; }
+html[data-theme="dungeon-delve"] body, html[data-theme="dungeon-delve"] .dashboard-widget { color: #2a1d12; }
+html[data-theme="dungeon-delve"] h1, html[data-theme="dungeon-delve"] .dashboard-widget-header { font-weight: 800; letter-spacing: .05em; }
+html[data-theme="dungeon-delve"] #app-header [class*="_top-nav_"] * { font-family: "MT Cinzel", Georgia, serif; font-weight: 600; letter-spacing: .06em; }
+/* panel titles are crimson banners with a swallowtail end */
+html[data-theme="dungeon-delve"] .dashboard-widget-header { margin-right: 14px !important; }
+html[data-theme="dungeon-delve"] .dashboard-widget-header::after {
+  content: ""; position: absolute; right: -14px; top: 0; bottom: 3px; width: 14px; background: #8c0e22;
+  clip-path: polygon(0 0, 100% 0, 45% 50%, 100% 100%, 0 100%);
+}
+html[data-theme="dungeon-delve"] h1.title::after { display: inline-block; margin: 4px 0 0; padding: 2px 10px; border-radius: 2px; background: #3a2a1a; color: #c9a227; font: 600 11px/1.7 "MT Cinzel", Georgia, serif; letter-spacing: .08em; }
+html[data-theme="dungeon-delve"] body h1.title::after { content: "Chapter one · the adventure begins"; }
+html[data-theme="dungeon-delve"] body[data-page="instances/index"] h1.title::after { content: "Your party · all at full health"; }
+html[data-theme="dungeon-delve"] body[data-page="serverGroups/index"] h1.title::after { content: "Guilds"; }
+html[data-theme="dungeon-delve"] body[data-page^="backups/"] h1.title::after { content: "Resurrection scrolls"; }
+html[data-theme="dungeon-delve"] body[data-page^="networks/"] h1.title::after { content: "Secret passages"; }
+html[data-theme="dungeon-delve"] body[data-page^="storage"] h1.title::after { content: "Treasure vault"; }
+html[data-theme="dungeon-delve"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Spellbook · choose a spell"; }
+html[data-theme="dungeon-delve"] body[data-page^="workflows/"] h1.title::after { content: "Quests"; }
+html[data-theme="dungeon-delve"] body[data-page^="tasks/"] h1.title::after { content: "Side quests"; }
+html[data-theme="dungeon-delve"] body[data-page^="policies"] h1.title::after { content: "House rules · the referee is always right"; }
+html[data-theme="dungeon-delve"] body[data-page^="logs"] h1.title::after { content: "Adventurer's journal"; }
+html[data-theme="dungeon-delve"] body[data-page^="users"] h1.title::after { content: "Character sheets"; }
+html[data-theme="dungeon-delve"] body[data-page="dashboard/index"] .main.container::before { content: "ROLL FOR INITIATIVE · THE PARTY IS AT FULL HEALTH · NO MIMICS DETECTED (PROBABLY)"; display: block; margin: 16px 0 14px; padding: 10px 14px; border: 1px solid #c9a227; border-radius: 3px; background: #3a2a1a; color: #f4e6c4; font: 800 12.5px/1.4 "MT Cinzel", Georgia, serif; letter-spacing: .08em; }
+html[data-theme="dungeon-delve"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="dungeon-delve"] tr.empty-table-tableRow td::after { content: "The room is empty. Suspiciously empty."; font-size: 13px; color: #6b5a44; }

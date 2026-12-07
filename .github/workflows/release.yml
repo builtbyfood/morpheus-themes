@@ -1,4 +1,4 @@
-# morpheus-themes — release workflow (v0.8.4)
+# morpheus-themes — release workflow (v0.10.0)
 # On a version tag (v*): build the plugin (Java 25, Gradle 9.1 wrapper), make one .mtheme.json pack per
 # theme, and attach the plugin jar, the packs and a source tarball to the GitHub release.
 name: release

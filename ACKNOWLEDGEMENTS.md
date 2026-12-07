@@ -9,3 +9,12 @@ Everything in this repository — code, theme artwork, captions — is original 
 Theme names and styles are homages to genres and eras (90s desktops, homepages, text-mode utilities,
 synthwave, racing, aviation, space opera, post-apocalyptic road movies, holiday action movies); none is
 affiliated with or endorsed by any company, product, film or brand.
+
+**Fonts.** The bundled web fonts are under the SIL Open Font License 1.1 and are used unmodified: Inter
+(Rasmus Andersson), Mona Sans (GitHub), Poppins (Indian Type Foundry), Mulish (Vernon Adams and others),
+Nunito (Vernon Adams and others), Orbitron (Matt McInerney), Cinzel (Natanael Gama) and Press Start 2P
+(CodeMan38), all packaged by Fontsource.
+
+The Nerd Pack themes (Gear Works, Space Opera, Dungeon Delve, 8-Bit Arcade, Brick Space) are homages to
+building toys, space adventures, tabletop games and arcade games in general; they use no names, logos,
+characters, set designs or quotes from any of them.

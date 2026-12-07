@@ -1,5 +1,36 @@
 # Changelog
 
+## 0.10.1 — 2026-12-06
+- Docs: install and upgrade steps now `chmod 755 themectl.py` after unpacking (a tarball unpacked or repacked
+  on Windows can lose the execute bit, and `themectl.py` then fails with *Permission denied*), and every
+  appliance command carries its own `sudo`. README quick start updated to match. No theme or plugin changes.
+
+## 0.10.0 — 2026-12-06
+- New: the **Nerd Pack**, five themes with their own scenes along the bottom of every page (left margin,
+  fainter away from the dashboard). All artwork and captions are original; no franchise names, logos,
+  characters or quotes.
+  - **Gear Works** (dark): Technic-style grey beams with pin holes and coloured pins; a gear train, crank and
+    piston, and conveyor. Mona Sans (OFL).
+  - **Space Opera** (dark): starship bridge in navy, holo blue and gold with Orbitron (OFL); starfield, ringed
+    planet, invented ships and a hyperspace jump.
+  - **Dungeon Delve** (light): parchment, dark wood and crimson banners with Cinzel (OFL); torchlit dungeon and
+    a rolling d20.
+  - **8-Bit Arcade** (dark): pixel edges, Press Start 2P (OFL), neon; an invented pixel hero runs a level.
+  - **Brick Space** (dark): blue and light-grey studded bricks on a starry sky; a moon base where a shuttle
+    lifts off and lands and a rover trundles past.
+- `tools/nerd_scenes.py` and `tools/brick_space_scene.py` draw the scenes; `tools/nerd_pack.py` writes the
+  theme files and copies the fonts.
+- Plugin names the new themes: upload the new jar.
+
+## 0.9.0 — 2026-12-06
+- New theme: Brick Builder (light). Toy-brick look: a red studded header and yellow nav, panels whose title strips
+  are studded bricks cycling red, blue, green and yellow, brick-shaped buttons that press in, Nunito (SIL OFL),
+  a faint baseplate of studs behind everything, instruction-booklet captions. Along the bottom of every page a
+  little house is built brick by brick, holds, tumbles and rebuilds (72 s), with a stray brick skidding past
+  now and then; the house sits in the empty left margin. Generic bricks only: no brand names, logos or figures.
+  `tools/brick_scene.py` draws it.
+- Plugin names the new theme: upload the new jar.
+
 ## 0.8.4 — 2026-12-03
 - Plugin: the reload after saving a new theme now works. 0.8.3 watched the save request, but User Settings
   sends it in a way the plugin couldn't see, so it fell back to a small button. Now, when Save is clicked with

@@ -1,0 +1,10 @@
+/* Space Opera — effects.css (v0.10.0)
+   Along the bottom: a starfield, a ringed planet, invented starships crossing, and every 97 s a hyperspace jump.
+   Click-through; nothing moves with "reduce motion". Fainter away from the dashboard. */
+/* artwork 1600x360 drawn 30vh tall; its focal point sits 100.0vh in: centred in the empty margin left of the
+   ~1180px content column, never closer than 9vw to the edge */
+html[data-theme="space-opera"] body::after {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 30vh; z-index: -1; pointer-events: none;
+  background: url("mt/scene.svg") calc(max(9vw, (100vw - 1180px) / 4) - 100.0vh) 100% / auto 100% repeat-x; opacity: .9;
+}
+html[data-theme="space-opera"] body:not([data-page="dashboard/index"])::after { opacity: .5; }

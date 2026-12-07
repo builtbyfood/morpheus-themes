@@ -1,0 +1,64 @@
+{
+  "code": "dungeon-delve",
+  "name": "Dungeon Delve",
+  "base": "hpe",
+  "dark": false,
+  "description": "Tabletop adventure: parchment pages, a dark wood header with brass trim, crimson banners and carved-capital headings, and along the bottom a torchlit dungeon where a d20 rolls now and then",
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.3,
+      "#1c1c1f"
+    ],
+    [
+      0.46,
+      "#45464d"
+    ],
+    [
+      0.8,
+      "#b4b6bd"
+    ],
+    [
+      0.91,
+      "#dcdde2"
+    ],
+    [
+      0.95,
+      "#eeeff2"
+    ],
+    [
+      1,
+      "#ffffff"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#8c0e22",
+      "ref": "#01a982"
+    },
+    {
+      "hues": [
+        195,
+        225
+      ],
+      "minSat": 0.3,
+      "color": "#5a3a22",
+      "ref": "#146e97"
+    }
+  ],
+  "vars": {
+    "--mt-accent": "#8c0e22",
+    "--mt-bg": "#efe3c4",
+    "--mt-fg": "#2a1d12",
+    "--mt-gold": "#c9a227",
+    "--mt-wood": "#3a2a1a"
+  }
+}

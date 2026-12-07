@@ -1,0 +1,60 @@
+{
+  "code": "brick-space",
+  "name": "Brick Space",
+  "base": "hpedark",
+  "dark": true,
+  "description": "Brick-built moon base: blue and light-grey studded bricks with trans-yellow canopies on a starry sky, and along the bottom a grey moon baseplate where a shuttle lands and lifts off and a rover trundles past",
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.11,
+      "#0a0f1e"
+    ],
+    [
+      0.133,
+      "#0a0f1e"
+    ],
+    [
+      0.22,
+      "#141b2e"
+    ],
+    [
+      0.5,
+      "#6d7396"
+    ],
+    [
+      1,
+      "#e9eaec"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#0b5ed7",
+      "ref": "#01a982"
+    },
+    {
+      "hues": [
+        195,
+        225
+      ],
+      "minSat": 0.3,
+      "color": "#f7d117",
+      "ref": "#146e97"
+    }
+  ],
+  "vars": {
+    "--mt-accent": "#0b5ed7",
+    "--mt-bg": "#0a0f1e",
+    "--mt-fg": "#e9eaec",
+    "--mt-grey": "#a0a5a9",
+    "--mt-tyellow": "#f7d117"
+  }
+}

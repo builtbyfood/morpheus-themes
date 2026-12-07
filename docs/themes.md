@@ -6,6 +6,7 @@ and can be switched off per user.
 | Theme | Mode | Look | Effects |
 |---|---|---|---|
 | **[Holiday Heist](images/holiday-heist-dashboard.png)** | dark | Christmas Eve in a glass tower: midnight blue, ornament red, tinsel gold. Floor-directory captions on page headings, party banner, candy-cane widget headers, jokes in empty tables. | string lights that twinkle (and blow a fuse), snow, a skyline behind the dashboard with a landmark tower left of centre (party floor lit, crane, blinking beacons) where, now and then, police cruisers pull up, a helicopter lands on the roof, a news van and a limo arrive, or the lights go out, an air vent whose grate drops away now and then to show a flame flickering deep in the duct |
+| **Brick Builder** | light | Toy bricks: a red studded header and yellow nav, panels with coloured studded title bricks, brick buttons, chunky rounded type, instruction-booklet captions. | a little house built brick by brick along the bottom of every page, which holds, tumbles and rebuilds; a stray brick skids past now and then |
 | **[Robot Lab](images/robot-lab-dashboard.png)** | dark | 1980s robotics lab: gunmetal consoles, warning-yellow stripes, CRT-green readouts, lab captions. | Ohm, the lab's own (original) robot, rolls across the bottom, peeks in from the right edge or dangles from a ceiling hoist now and then; CRT scan line |
 | **[Main Street Mischief](images/main-street-mischief-dashboard.png)** | dark | Christmas Eve in 1980s small-town Pine Hollow: pine-night greens, holiday red, warm window gold, storybook captions. | garland lights; snow; a lit Main Street behind the dashboard; frost imps (original characters) swing from the garland, unplug a stretch of lights, pop out of a snowbank, sled past and peek from the corner |
 | **[Orbital Drop](images/orbital-drop-dashboard.png)** | dark | Drop-pod trooper: gunmetal and hazard yellow, stencil caps. | marching hazard stripe, scan sweep |
@@ -22,6 +23,21 @@ and can be switched off per user.
 | **[Wasteland Run](images/wasteland-run-dashboard.png)** | dark | Post-apocalyptic road run: rust plates with rivets, stencils, convoy status with a fuel gauge on empty. | dunes, dust storm, heat haze |
 | **[Glacier](images/glacier-dashboard.png)** | dark | Calm arctic slate and frost. | — |
 | **[Ember](images/ember-dashboard.png)** | dark | Warm charcoal and orange. | — |
+
+## Nerd Pack
+
+Five themes for the tabletop, arcade and brick-building crowd. Like everything here, the art, ships, sprite and
+captions are original: no franchise names, logos, characters or quotes.
+
+| Theme | Mode | Look | Effects |
+|---|---|---|---|
+| **Gear Works** | dark | Technic-style build: grey beam panels with pin holes, red, yellow and blue pins, Mona Sans, workshop captions. | a gear train meshing at real ratios, a crank driving a piston, crates on a conveyor |
+| **Space Opera** | dark | Starship bridge: deep navy, holo-blue readout corners, gold trim, Orbitron display type, fleet captions. | starfield, ringed planet, invented starships crossing, a hyperspace jump every 97 s |
+| **Dungeon Delve** | light | Tabletop adventure: parchment, dark wood header with brass trim, crimson swallowtail banners, Cinzel capitals, quest captions. | torchlit stone dungeon, treasure chest, a d20 that rolls now and then (sometimes a critical hit) |
+| **8-Bit Arcade** | dark | Arcade cabinet: hard pixel edges and drop shadows, Press Start 2P headings, neon pink and cyan, scanlines, a blinking cursor. | an invented pixel hero running a platformer level, spinning coins, INSERT COIN |
+| **Brick Space** | dark | Brick-built moon base: blue and light-grey studded bricks, trans-yellow buttons, a starry sky, mission captions. | grey moon baseplate, a shuttle that lifts off and lands again, a rover, a turning radar dish |
+
+![Nerd Pack preview (mock page, not a live appliance)](images/nerd-pack-preview.png)
 
 Click a theme's name for its screenshot. All of them together:
 

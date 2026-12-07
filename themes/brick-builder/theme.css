@@ -1,0 +1,90 @@
+/* Brick Builder — theme.css (v0.9.0). Toy-brick look: studded primary-colour bricks. Original artwork and
+   captions; generic bricks only, no brand names, logos or figures. */
+
+@font-face { font-family: "MT Nunito"; font-weight: 700; font-display: swap; src: url("mt/nunito-700.woff2") format("woff2"); }
+@font-face { font-family: "MT Nunito"; font-weight: 800; font-display: swap; src: url("mt/nunito-800.woff2") format("woff2"); }
+@font-face { font-family: "MT Nunito"; font-weight: 900; font-display: swap; src: url("mt/nunito-900.woff2") format("woff2"); }
+
+html[data-theme="brick-builder"] body, html[data-theme="brick-builder"] input, html[data-theme="brick-builder"] select,
+html[data-theme="brick-builder"] textarea, html[data-theme="brick-builder"] button {
+  font-family: "MT Nunito", Nunito, "Segoe UI", Arial, sans-serif; font-weight: 700;
+}
+/* a light baseplate under everything: rows of faint studs */
+html[data-theme="brick-builder"] body {
+  background-color: var(--mt-bg) !important;
+  background-image: radial-gradient(circle at 50% 45%, #ffffff 0 4px, rgba(0,0,0,.06) 4.5px 5.5px, transparent 6px) !important;
+  background-size: 20px 20px !important;
+}
+
+/* header: a red brick with studs along its top edge; the nav underneath is a yellow brick */
+html[data-theme="brick-builder"] #app-header > header, html[data-theme="brick-builder"] #app-header { background: var(--mt-red) !important; }
+html[data-theme="brick-builder"] #app-header { box-shadow: inset 0 -5px 0 var(--mt-red-d) !important; }
+html[data-theme="brick-builder"] #app-header::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; pointer-events: none; z-index: 1;
+  background: radial-gradient(ellipse 7px 3px at 12px 3px, rgba(255,255,255,.35) 0 100%, transparent 101%) 0 0 / 24px 6px repeat-x;
+}
+html[data-theme="brick-builder"] #app-header a, html[data-theme="brick-builder"] #app-header a *,
+html[data-theme="brick-builder"] #app-header [class*="_toolbar-right_"], html[data-theme="brick-builder"] #app-header [class*="_toolbar-right_"] * { color: #fff !important; }
+html[data-theme="brick-builder"] #app-header [class*="_top-nav_"], html[data-theme="brick-builder"] #app-header [class*="_sub-nav_"] {
+  background: var(--mt-yellow) !important; box-shadow: inset 0 -5px 0 var(--mt-yellow-d) !important;
+}
+html[data-theme="brick-builder"] #app-header [class*="_top-nav_"] *, html[data-theme="brick-builder"] #app-header [class*="_sub-nav_"] * { color: #1c1c1f !important; font-weight: 800; }
+html[data-theme="brick-builder"] #app-header [class*="_top-nav_"] a:hover { background: rgba(255,255,255,.35) !important; }
+html[data-theme="brick-builder"] #app-header input { background: #fff !important; color: #1c1c1f !important; border-radius: 6px !important; }
+
+/* panels: white bricks; their title strip is a coloured brick with studs, colours cycling down the page */
+html[data-theme="brick-builder"] .dashboard-widget {
+  background: #fff !important; border: 0 !important; border-radius: 6px !important; overflow: visible !important;
+  box-shadow: inset 0 -5px 0 #dcdde2, 0 2px 0 rgba(0,0,0,.06) !important; margin-top: 8px;
+}
+html[data-theme="brick-builder"] .dashboard-widget-header {
+  --b: var(--mt-blue); --bd: var(--mt-blue-d);
+  position: relative; background: var(--b) !important; border-radius: 6px 6px 0 0; margin: 0 0 8px !important;
+  padding-left: 12px !important; box-shadow: inset 0 -4px 0 var(--bd) !important; font-weight: 900; letter-spacing: .02em;
+}
+html[data-theme="brick-builder"] .dashboard-widget-header, html[data-theme="brick-builder"] .dashboard-widget-header * { color: #fff !important; }
+html[data-theme="brick-builder"] .dashboard-widget-header::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -6px; height: 7px; pointer-events: none;
+  background: radial-gradient(ellipse 7px 3.5px at 12px 4px, var(--b) 0 100%, transparent 101%) 0 0 / 24px 7px repeat-x;
+}
+html[data-theme="brick-builder"] .dashboard-widget:nth-of-type(4n+1) .dashboard-widget-header { --b: var(--mt-red); --bd: var(--mt-red-d); }
+html[data-theme="brick-builder"] .dashboard-widget:nth-of-type(4n+2) .dashboard-widget-header { --b: var(--mt-blue); --bd: var(--mt-blue-d); }
+html[data-theme="brick-builder"] .dashboard-widget:nth-of-type(4n+3) .dashboard-widget-header { --b: var(--mt-green); --bd: var(--mt-green-d); }
+html[data-theme="brick-builder"] .dashboard-widget:nth-of-type(4n+4) .dashboard-widget-header { --b: var(--mt-yellow); --bd: var(--mt-yellow-d); }
+html[data-theme="brick-builder"] .dashboard-widget:nth-of-type(4n+4) .dashboard-widget-header,
+html[data-theme="brick-builder"] .dashboard-widget:nth-of-type(4n+4) .dashboard-widget-header * { color: #1c1c1f !important; }
+
+/* buttons: little bricks */
+html[data-theme="brick-builder"] .btn-primary, html[data-theme="brick-builder"] .btn.btn-primary {
+  background: var(--mt-red) !important; border: 0 !important; color: #fff !important; border-radius: 5px !important;
+  box-shadow: inset 0 -4px 0 var(--mt-red-d) !important; font-weight: 900;
+}
+html[data-theme="brick-builder"] .btn-primary:hover { filter: brightness(1.08); }
+html[data-theme="brick-builder"] .btn-primary:active { box-shadow: inset 0 -1px 0 var(--mt-red-d) !important; transform: translateY(2px); }
+html[data-theme="brick-builder"] a { color: var(--mt-blue); }
+
+/* instruction-booklet captions */
+html[data-theme="brick-builder"] h1.title::after {
+  display: inline-block; margin: 4px 0 0; padding: 2px 10px; border-radius: 4px; background: var(--mt-yellow); color: #1c1c1f;
+  box-shadow: inset 0 -3px 0 var(--mt-yellow-d); font: 900 11px/1.6 "MT Nunito", Arial, sans-serif; letter-spacing: .06em; text-transform: uppercase;
+}
+html[data-theme="brick-builder"] body h1.title::after                                 { content: "Step 1 · sort your pieces"; }
+html[data-theme="brick-builder"] body[data-page="instances/index"] h1.title::after    { content: "Your builds · every one a masterpiece"; }
+html[data-theme="brick-builder"] body[data-page="serverGroups/index"] h1.title::after { content: "Baseplates"; }
+html[data-theme="brick-builder"] body[data-page^="backups/"] h1.title::after          { content: "Spare parts bin · never throw a piece away"; }
+html[data-theme="brick-builder"] body[data-page^="networks/"] h1.title::after         { content: "Connector pieces"; }
+html[data-theme="brick-builder"] body[data-page^="storage"] h1.title::after           { content: "Storage bins · sorted by colour, obviously"; }
+html[data-theme="brick-builder"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Instruction booklets · pick a build"; }
+html[data-theme="brick-builder"] body[data-page^="workflows/"] h1.title::after,
+html[data-theme="brick-builder"] body[data-page^="tasks/"] h1.title::after            { content: "Build steps · one page at a time"; }
+html[data-theme="brick-builder"] body[data-page^="policies"] h1.title::after          { content: "House rules · no bare feet in the build room"; }
+html[data-theme="brick-builder"] body[data-page^="logs"] h1.title::after              { content: "Parts inventory"; }
+html[data-theme="brick-builder"] body[data-page^="users"] h1.title::after             { content: "Master builders"; }
+html[data-theme="brick-builder"] body[data-page="dashboard/index"] .main.container::before {
+  content: "BUILD IN PROGRESS · STEP 4 OF 196 · ALL PIECES ACCOUNTED FOR (WE THINK)";
+  display: block; margin: 16px 0 14px; padding: 9px 14px; border-radius: 6px; background: var(--mt-yellow);
+  box-shadow: inset 0 -5px 0 var(--mt-yellow-d); font: 900 12.5px/1.4 "MT Nunito", Arial, sans-serif; letter-spacing: .08em; color: #1c1c1f;
+}
+html[data-theme="brick-builder"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="brick-builder"] tr.empty-table-tableRow td::after { content: "Missing piece. Check under the couch."; font-size: 13px; color: #45464d; }
+html[data-theme="brick-builder"] footer.footer { border-top: 5px solid var(--mt-green) !important; }

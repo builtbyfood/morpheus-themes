@@ -2,13 +2,13 @@
 
 Custom UI themes for **HPE Morpheus 9.1+** (tested on 9.1.0), each user picks their own.
 
-Version: 0.8.4 · MIT licence · community project, not affiliated with or supported by HPE.
+Version: 0.10.1 · MIT licence · community project, not affiliated with or supported by HPE.
 
 ![Theme catalogue](docs/images/00-catalogue.png)
 
 ## What you get
 
-- **17 themes**, from calm (Glacier, Ember) to loud (Holiday Heist, Web 1996, Wasteland Run) — see the
+- **23 themes**, from calm (Glacier, Ember) to loud (Holiday Heist, Web 1996, Wasteland Run), plus a **Nerd Pack** (Gear Works, Space Opera, Dungeon Delve, 8-Bit Arcade, Brick Space) — see the
   [catalogue](docs/themes.md).
 - **Per-user choice** in the built-in **User Settings → Theme** dropdown. One user's theme never changes
   anyone else's view.
@@ -31,10 +31,11 @@ Nothing in the Morpheus install is modified. Details: [how it works](docs/how-it
 
 1. **Plugin** — upload `morpheus-themes-plugin-<version>-all.jar` (from a release, or
    [build it](docs/install.md#build-the-plugin)) under **Administration → Integrations → Plugins**.
-2. **Themes** — on the appliance, as root:
+2. **Themes** — on the appliance:
    ```bash
-   tar -xzf morpheus-themes-<version>.tgz -C /opt
-   /opt/morpheus-themes/themectl.py install --all
+   sudo tar -xzf morpheus-themes-<version>.tgz -C /opt
+   sudo chmod 755 /opt/morpheus-themes/themectl.py
+   sudo /opt/morpheus-themes/themectl.py install --all
    ```
 3. **Pick one** — every user: **User Settings → Theme**, save. The page reloads into the new theme.
 

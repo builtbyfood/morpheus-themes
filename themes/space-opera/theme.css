@@ -1,0 +1,65 @@
+/* Space Opera — theme.css (v0.10.0). Starship bridge: deep navy, holo-blue readouts, gold trim, wide-set
+   display type. Original artwork, ships and captions; no franchise names, logos, characters or quotes. */
+@font-face { font-family: "MT Inter"; font-weight: 400; font-display: swap; src: url("mt/inter-400.woff2") format("woff2"); }
+@font-face { font-family: "MT Inter"; font-weight: 600; font-display: swap; src: url("mt/inter-600.woff2") format("woff2"); }
+@font-face { font-family: "MT Inter"; font-weight: 700; font-display: swap; src: url("mt/inter-700.woff2") format("woff2"); }
+@font-face { font-family: "MT Orbitron"; font-weight: 600; font-display: swap; src: url("mt/orbitron-600.woff2") format("woff2"); }
+@font-face { font-family: "MT Orbitron"; font-weight: 800; font-display: swap; src: url("mt/orbitron-800.woff2") format("woff2"); }
+
+html[data-theme="space-opera"] body, html[data-theme="space-opera"] input, html[data-theme="space-opera"] select, html[data-theme="space-opera"] textarea, html[data-theme="space-opera"] button { font-family: "MT Inter", "Segoe UI", Arial, sans-serif; }
+html[data-theme="space-opera"] h1, html[data-theme="space-opera"] h2, html[data-theme="space-opera"] h3, html[data-theme="space-opera"] .dashboard-widget-header { font-family: "MT Orbitron", "MT Inter", Arial, sans-serif; }
+html[data-theme="space-opera"] body { background-color: #060914 !important; }
+
+/* header and nav */
+html[data-theme="space-opera"] #app-header > header, html[data-theme="space-opera"] #app-header { background: #0b1024 !important; }
+html[data-theme="space-opera"] #app-header { box-shadow: inset 0 -2px 0 #e8b04a !important; }
+html[data-theme="space-opera"] #app-header a, html[data-theme="space-opera"] #app-header a *, html[data-theme="space-opera"] #app-header [class*="_toolbar-right_"], html[data-theme="space-opera"] #app-header [class*="_toolbar-right_"] * { color: #e8ecf8 !important; }
+html[data-theme="space-opera"] #app-header [class*="_top-nav_"], html[data-theme="space-opera"] #app-header [class*="_sub-nav_"] { background: #0f1730 !important; box-shadow: inset 0 -1px 0 rgba(89,195,255,.45) !important; }
+html[data-theme="space-opera"] #app-header [class*="_top-nav_"] *, html[data-theme="space-opera"] #app-header [class*="_sub-nav_"] * { color: #cfe9ff !important; }
+html[data-theme="space-opera"] #app-header [class*="_top-nav_"] a:hover { background: rgba(89,195,255,.14) !important; }
+html[data-theme="space-opera"] #app-header input { background: #060914 !important; color: #e8ecf8 !important; }
+
+/* panels */
+html[data-theme="space-opera"] .dashboard-widget { background: rgba(13,19,40,.92) !important; border: 1px solid rgba(89,195,255,.28) !important; border-radius: 2px !important; box-shadow: 0 0 0 1px rgba(0,0,0,.4), 0 0 18px rgba(89,195,255,.08) !important; }
+html[data-theme="space-opera"] .dashboard-widget-header { position: relative; background: linear-gradient(90deg, rgba(89,195,255,.16), transparent 70%) !important; border-radius: 2px 2px 0 0; margin: 0 0 8px !important; padding-left: 12px !important; box-shadow: inset 3px 0 0 #e8b04a !important; }
+html[data-theme="space-opera"] .dashboard-widget-header, html[data-theme="space-opera"] .dashboard-widget-header * { color: #e8b04a !important; }
+
+/* buttons and links */
+html[data-theme="space-opera"] .btn-primary, html[data-theme="space-opera"] .btn.btn-primary { background: #e8b04a !important; border: 0 !important; color: #0b1024 !important; border-radius: 2px !important; box-shadow: 0 0 12px rgba(232,176,74,.35) !important; }
+html[data-theme="space-opera"] .btn-primary:hover { filter: brightness(1.1); }
+html[data-theme="space-opera"] .btn-primary:active { transform: translateY(2px); }
+html[data-theme="space-opera"] a { color: #59c3ff; }
+html[data-theme="space-opera"] footer.footer { border-top: 1px solid #e8b04a !important; }
+
+/* the void behind everything: a few fixed stars */
+html[data-theme="space-opera"] body { background-image:
+  radial-gradient(1px 1px at 12% 18%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 68% 9%, #cfe9ff 50%, transparent 51%),
+  radial-gradient(1.5px 1.5px at 41% 33%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 88% 41%, #fff 50%, transparent 51%),
+  radial-gradient(1px 1px at 23% 62%, #ffe6b0 50%, transparent 51%), radial-gradient(1px 1px at 77% 71%, #fff 50%, transparent 51%) !important;
+  background-size: 640px 420px !important; }
+html[data-theme="space-opera"] h1, html[data-theme="space-opera"] .dashboard-widget-header { text-transform: uppercase; letter-spacing: .12em; font-weight: 800; }
+html[data-theme="space-opera"] #app-header [class*="_top-nav_"] * { font-family: "MT Orbitron", "MT Inter", Arial, sans-serif; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; font-size: 11.5px; }
+/* holo readout corners on every panel */
+html[data-theme="space-opera"] .dashboard-widget { position: relative; }
+html[data-theme="space-opera"] .dashboard-widget::after {
+  content: ""; position: absolute; inset: -1px; pointer-events: none;
+  background: linear-gradient(#59c3ff, #59c3ff) 0 0 / 14px 2px, linear-gradient(#59c3ff, #59c3ff) 0 0 / 2px 14px,
+              linear-gradient(#59c3ff, #59c3ff) 100% 100% / 14px 2px, linear-gradient(#59c3ff, #59c3ff) 100% 100% / 2px 14px;
+  background-repeat: no-repeat;
+}
+html[data-theme="space-opera"] h1.title::after { display: inline-block; margin: 4px 0 0; padding: 2px 10px; border: 1px solid rgba(89,195,255,.5); color: #59c3ff; font: 600 10.5px/1.7 "MT Orbitron", Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+html[data-theme="space-opera"] body h1.title::after { content: "Bridge console · standing by"; }
+html[data-theme="space-opera"] body[data-page="instances/index"] h1.title::after { content: "The fleet · all ships reporting"; }
+html[data-theme="space-opera"] body[data-page="serverGroups/index"] h1.title::after { content: "Squadrons"; }
+html[data-theme="space-opera"] body[data-page^="backups/"] h1.title::after { content: "Escape pods · fuelled and ready"; }
+html[data-theme="space-opera"] body[data-page^="networks/"] h1.title::after { content: "Hyperspace lanes"; }
+html[data-theme="space-opera"] body[data-page^="storage"] h1.title::after { content: "Cargo holds"; }
+html[data-theme="space-opera"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Shipyard · choose a hull"; }
+html[data-theme="space-opera"] body[data-page^="workflows/"] h1.title::after { content: "Flight plans"; }
+html[data-theme="space-opera"] body[data-page^="tasks/"] h1.title::after { content: "Flight plans"; }
+html[data-theme="space-opera"] body[data-page^="policies"] h1.title::after { content: "Fleet regulations"; }
+html[data-theme="space-opera"] body[data-page^="logs"] h1.title::after { content: "Ship's log"; }
+html[data-theme="space-opera"] body[data-page^="users"] h1.title::after { content: "Crew manifest"; }
+html[data-theme="space-opera"] body[data-page="dashboard/index"] .main.container::before { content: "SECTOR 9 · HYPERDRIVES NOMINAL · SHIELDS AT 100% · THE FLEET AWAITS YOUR ORDERS, COMMANDER"; display: block; margin: 16px 0 14px; padding: 10px 14px; border: 1px solid rgba(232,176,74,.6); background: rgba(232,176,74,.08); color: #e8b04a; font: 600 12px/1.4 "MT Orbitron", Arial, sans-serif; letter-spacing: .14em; }
+html[data-theme="space-opera"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="space-opera"] tr.empty-table-tableRow td::after { content: "No contacts on scanners. Just the hum of the void."; font-size: 13px; color: #8fa3c7; }

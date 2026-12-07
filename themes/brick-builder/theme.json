@@ -1,0 +1,70 @@
+{
+  "code": "brick-builder",
+  "name": "Brick Builder",
+  "description": "Toy-brick building: primary-colour bricks with studs for panels and buttons, a red studded header and yellow nav, chunky rounded type, instruction-booklet captions, and along the bottom of every page a little house built brick by brick",
+  "base": "hpe",
+  "dark": false,
+  "neutrals": [
+    [
+      0,
+      "#000000"
+    ],
+    [
+      0.3,
+      "#1c1c1f"
+    ],
+    [
+      0.46,
+      "#45464d"
+    ],
+    [
+      0.8,
+      "#b4b6bd"
+    ],
+    [
+      0.91,
+      "#dcdde2"
+    ],
+    [
+      0.95,
+      "#eeeff2"
+    ],
+    [
+      1,
+      "#ffffff"
+    ]
+  ],
+  "accents": [
+    {
+      "hues": [
+        140,
+        195
+      ],
+      "minSat": 0.3,
+      "color": "#d7261e",
+      "ref": "#01a982"
+    },
+    {
+      "hues": [
+        195,
+        225
+      ],
+      "minSat": 0.3,
+      "color": "#0b5ed7",
+      "ref": "#146e97"
+    }
+  ],
+  "vars": {
+    "--mt-accent": "#d7261e",
+    "--mt-red": "#d7261e",
+    "--mt-red-d": "#a51b15",
+    "--mt-yellow": "#f7c600",
+    "--mt-yellow-d": "#c79c00",
+    "--mt-blue": "#0b5ed7",
+    "--mt-blue-d": "#08479f",
+    "--mt-green": "#1f9a3c",
+    "--mt-green-d": "#16742c",
+    "--mt-bg": "#f3f4f6",
+    "--mt-fg": "#1c1c1f"
+  }
+}
