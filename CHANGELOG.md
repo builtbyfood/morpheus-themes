@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.11.0 — 2026-12-09
+- New: **scripted features**. A theme can ship `assets/features.js`; `themectl.py` marks it in the theme's CSS
+  (`--mt-features`, a hash of the script) and the plugin loads a shared runtime (`mt-runtime.js`) and the
+  theme's script with the page's CSP nonce. The runtime gives themes layers behind and above the page,
+  random scheduling that pauses when the tab is hidden, Morpheus notification hooks, real counts, cheat codes
+  and day/dusk/night from the user's clock. Everything stays per user, obeys the Effects switch and reduced
+  motion. Guide: `docs/features.md`.
+- New theme: **Neon Coast**, an open-world crime-caper homage on a neon beach coast (original art, names and
+  jokes). Backdrop in three lights by the user's clock (`tools/neon_coast_scene.py`); traffic and police chases
+  on the coast road, a speedboat, banner planes, a night helicopter; a HUD with a minimap (a blip per
+  cluster), cash and heat stars from real counts; JOB DONE on success, HEAT RISING with sirens on errors; a
+  text radio with four invented stations; seven cheat codes. Bebas Neue and Poppins (OFL).
+- Plugin: upload the new jar (it carries the features loader and the runtime).
+
 ## 0.10.1 — 2026-12-06
 - Docs: install and upgrade steps now `chmod 755 themectl.py` after unpacking (a tarball unpacked or repacked
   on Windows can lose the execute bit, and `themectl.py` then fails with *Permission denied*), and every

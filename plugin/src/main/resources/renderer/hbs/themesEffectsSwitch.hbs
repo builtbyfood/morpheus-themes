@@ -1,11 +1,14 @@
-<script nonce="{{nonce}}" data-mt-version="{{version}}" data-mt-builder="{{asset "/mt-builder.js"}}?v={{version}}">
-/* Morpheus Themes {{version}}: per-user effects switch, theme builder launcher, reload after a theme change.
+<script nonce="{{nonce}}" data-mt-version="{{version}}" data-mt-builder="{{asset "/mt-builder.js"}}?v={{version}}" data-mt-runtime="{{asset "/mt-runtime.js"}}?v={{version}}">
+/* Morpheus Themes {{version}}: per-user effects switch, theme builder launcher, reload after a theme change,
+   and (0.11.0) the features loader: a theme whose CSS declares --mt-features gets the shared runtime and its
+   own mt/features.js, both loaded with this page's nonce.
    Effects choice lives in this browser only. The builder only loads when asked for (#theme-builder,
    or the button on User Settings) and only previews in this browser. */
 (function () {
   var KEY = 'mt-fx', root = document.documentElement;
   var me = document.currentScript, NONCE = me ? (me.nonce || me.getAttribute('nonce') || '') : '';
   var BUILDER = me ? me.getAttribute('data-mt-builder') : '';
+  var RUNTIME = me ? me.getAttribute('data-mt-runtime') : '';
   window.mtNonce = NONCE;
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function put(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -114,6 +117,29 @@
     var keep = false; try { keep = !!(JSON.parse(sessionStorage.getItem('mt-builder-state') || '{}')._active); } catch (e) {}
     if (location.hash === '#theme-builder' || keep) loadBuilder();
   }
+  /* 0.11.0 features: the theme's CSS sets --mt-features to a short hash of its features.js. Load the shared
+     runtime, then the theme's script from the same folder as its stylesheet (the versioned folder when the
+     page links app.css, else the stable <code>/ folder, which React pages use). React pages add their theme
+     CSS a moment after load, so wait up to ~6 s for the marker to appear. */
+  function script(src, then) {
+    var s = document.createElement('script');
+    s.src = src; if (NONCE) s.nonce = NONCE; s.async = false;
+    if (then) s.onload = then;
+    document.head.appendChild(s);
+  }
+  function features(tries) {
+    if (window.__mtFeatures) return;
+    var v = getComputedStyle(root).getPropertyValue('--mt-features').trim().replace(/["']/g, '');
+    if (!v) { if (tries < 30) setTimeout(function () { features(tries + 1); }, 200); return; }
+    var t = root.getAttribute('data-theme') || '';
+    if (!/^[a-z][a-z0-9-]{1,40}$/.test(t) || !/^[a-f0-9]{6,16}$/.test(v)) return;
+    window.__mtFeatures = true;
+    var l = document.querySelector('link[href*="/assets/themes/"][href*="/app"]');
+    var base = l ? l.getAttribute('href').replace(/[^\/]*(\?.*)?$/, '') : '/assets/themes/' + t + '/';
+    var go = function () { script(base + 'mt/features.js?v=' + v); };
+    if (window.MT || !RUNTIME) go(); else script(RUNTIME, go);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { features(0); }); else features(0);
   window.addEventListener('hashchange', function () { if (location.hash === '#theme-builder') loadBuilder(); });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build); else build();
 })();

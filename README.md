@@ -2,18 +2,22 @@
 
 Custom UI themes for **HPE Morpheus 9.1+** (tested on 9.1.0), each user picks their own.
 
-Version: 0.10.1 · MIT licence · community project, not affiliated with or supported by HPE.
+Version: 0.11.0 · MIT licence · community project, not affiliated with or supported by HPE.
 
 ![Theme catalogue](docs/images/00-catalogue.png)
 
 ## What you get
 
-- **23 themes**, from calm (Glacier, Ember) to loud (Holiday Heist, Web 1996, Wasteland Run), plus a **Nerd Pack** (Gear Works, Space Opera, Dungeon Delve, 8-Bit Arcade, Brick Space) — see the
+- **24 themes**, from calm (Glacier, Ember) to loud (Holiday Heist, Web 1996, Wasteland Run), plus a **Nerd Pack** (Gear Works, Space Opera, Dungeon Delve, 8-Bit Arcade, Brick Space) and **Neon Coast**, the first theme with scripted features — see the
   [catalogue](docs/themes.md).
 - **Per-user choice** in the built-in **User Settings → Theme** dropdown. One user's theme never changes
   anyone else's view.
 - **Effects** (snow, scanlines, starfields, dust storms, a vent that opens now and then…) in pure CSS:
   click-through, off for users with *reduce motion*, and an **Effects on/off** switch per user.
+- **Scripted features** (0.11.0): a theme can ship a `features.js` that the plugin loads with the page's
+  security nonce — random events, a HUD fed by your real Morpheus numbers, reactions to successful and failed
+  actions, cheat codes. Same rules: per user, off with the Effects switch, quiet with *reduce motion*. See
+  [docs/features.md](docs/features.md).
 - A **theme builder** inside Morpheus: pick colours and an effect, preview live on real pages, save a
   `.mtheme.json` pack.
 - **`themectl.py`** to install, update and remove themes, and to fetch released theme packs.

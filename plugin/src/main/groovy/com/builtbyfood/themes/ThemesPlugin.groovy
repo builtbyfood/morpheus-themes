@@ -5,7 +5,7 @@ import com.morpheusdata.views.HandlebarsRenderer
 import groovy.util.logging.Slf4j
 
 /**
- * Morpheus Themes (v0.9.0)
+ * Morpheus Themes (v0.11.0)
  *
  * 1. Ships i18n/messages.properties with gomorpheus.label.theme.<code> for every theme pack, so
  *    the built-in User Settings > Theme dropdown can list the custom themes. Each user picks their
@@ -18,7 +18,7 @@ import groovy.util.logging.Slf4j
 @Slf4j
 class ThemesPlugin extends Plugin {
 
-    static final String VERSION = '0.9.0'
+    static final String VERSION = '0.11.0'
 
     @Override
     String getCode() { return 'morpheus-themes' }

@@ -10,7 +10,7 @@ import com.morpheusdata.views.ViewModel
 import groovy.util.logging.Slf4j
 
 /**
- * Morpheus Themes (v0.9.0) — puts a small inline, nonced script on every page (hbs/themesEffectsSwitch).
+ * Morpheus Themes (v0.11.0) — puts a small inline, nonced script on every page (hbs/themesEffectsSwitch).
  * The script applies the user's saved effects choice before first paint and, on themes whose CSS
  * declares --mt-fx, shows a small switch in the bottom-left corner. Nothing is sent to the server.
  */

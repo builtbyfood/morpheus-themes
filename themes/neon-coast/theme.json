@@ -1,0 +1,21 @@
+{
+  "code": "neon-coast",
+  "name": "Neon Coast",
+  "description": "Open-world crime-caper homage on a neon beach coast: dusk purple, hot pink and teal, Bebas Neue HUD type, and a live features layer — traffic and police chases on the coast road, banner planes, a night helicopter, a minimap and heat stars from your real Morpheus numbers, JOB DONE when an action succeeds, a radio, and cheat codes",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [[0, "#000000"], [0.11, "#140a24"], [0.133, "#1a0d2e"], [0.22, "#2a1645"], [0.5, "#7a6a96"], [1, "#fbeffa"]],
+  "accents": [
+    {"hues": [140, 195], "minSat": 0.3, "color": "#ff3e9a", "ref": "#01a982"},
+    {"hues": [195, 225], "minSat": 0.3, "color": "#22e3d3", "ref": "#146e97"}
+  ],
+  "vars": {
+    "--mt-accent": "#ff3e9a",
+    "--mt-teal": "#22e3d3",
+    "--mt-orange": "#ff8a3d",
+    "--mt-sun": "#ffd23f",
+    "--mt-bg": "#140a24",
+    "--mt-panel": "#1f1036",
+    "--mt-fg": "#fbeffa"
+  }
+}

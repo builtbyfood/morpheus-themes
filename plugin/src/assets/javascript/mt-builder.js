@@ -1,4 +1,4 @@
-/* Morpheus Themes — theme builder (v0.10.1)
+/* Morpheus Themes — theme builder (v0.11.0)
  *
  * Runs entirely in this browser. Opens with #theme-builder (or the "Theme builder" button on User
  * Settings). It previews a theme live on the real page you are on, by recolouring the appliance's own
@@ -9,7 +9,7 @@
   'use strict';
   if (window.__mtBuilder) { window.__mtBuilder.open(); return; }
 
-  var VERSION = '0.10.1';
+  var VERSION = '0.11.0';
   var STORE = 'mt-builder-state';
   var NONCE = window.mtNonce || '';
 

@@ -1,0 +1,26 @@
+/* Neon Coast — effects.css (v0.11.0)
+   The backdrop: a pastel art-deco beach town on a neon coast, full width along the bottom of every page, in the
+   light of the user's own clock (day / dusk / night via <html data-mt-tod>, set by the features runtime; dusk
+   when scripts are off). The busy parts sit at the sides; the middle, behind the tables, is dimmed. Away from
+   the dashboard everything is at half strength. The moving extras (traffic, chases, planes, the HUD) come from
+   assets/features.js and vanish with the effects switch too. The backdrop sits at z-index -2 so the scripted
+   scene layer (-1) drives in front of it and still behind the page. */
+html[data-theme="neon-coast"] body::after {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 32vh; z-index: -2; pointer-events: none;
+  background: url("mt/scene-dusk.svg") 50% 100% / 100% 100% no-repeat; opacity: .95;
+  -webkit-mask-image: linear-gradient(to top, #000 80%, transparent),
+    linear-gradient(to right, #000 0, #000 calc(50% - 640px), rgba(0,0,0,.35) calc(50% - 520px), rgba(0,0,0,.35) calc(50% + 520px), #000 calc(50% + 640px), #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to top, #000 80%, transparent),
+    linear-gradient(to right, #000 0, #000 calc(50% - 640px), rgba(0,0,0,.35) calc(50% - 520px), rgba(0,0,0,.35) calc(50% + 520px), #000 calc(50% + 640px), #000 100%);
+  mask-composite: intersect;
+}
+html[data-theme="neon-coast"][data-mt-tod="day"] body::after { background-image: url("mt/scene-day.svg"); }
+html[data-theme="neon-coast"][data-mt-tod="night"] body::after { background-image: url("mt/scene-night.svg"); }
+html[data-theme="neon-coast"] body:not([data-page="dashboard/index"])::after { opacity: .5; }
+/* the scripted scene layer gets the same side-weighted mask */
+html[data-theme="neon-coast"] #mt-layer-scene {
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(50% - 640px), rgba(0,0,0,.35) calc(50% - 520px), rgba(0,0,0,.35) calc(50% + 520px), #000 calc(50% + 640px), #000 100%);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(50% - 640px), rgba(0,0,0,.35) calc(50% - 520px), rgba(0,0,0,.35) calc(50% + 520px), #000 calc(50% + 640px), #000 100%);
+}
+html[data-theme="neon-coast"] body:not([data-page="dashboard/index"]) #mt-layer-scene { opacity: .55; }

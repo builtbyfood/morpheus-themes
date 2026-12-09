@@ -39,6 +39,21 @@ captions are original: no franchise names, logos, characters or quotes.
 
 ![Nerd Pack preview (mock page, not a live appliance)](images/nerd-pack-preview.png)
 
+## Featured: Neon Coast
+
+The first theme with **scripted features** ([how they work](features.md)). An open-world crime-caper homage
+on a neon beach coast — original art, names and jokes, nothing from any real game.
+
+| Part | What it does |
+|---|---|
+| Look | Dusk purple, hot pink and teal; Bebas Neue HUD type and Poppins; neon-edged glass panels; crew captions ("Turf", "The stash", "Police scanner"). |
+| Backdrop | A pastel art-deco beach town: neon hotel sign, palms, lifeguard tower, pier and Ferris wheel. Day, dusk or night by your own clock. |
+| On the road | Traffic both ways at random, police chases every few minutes, a speedboat, banner planes with sysadmin wisdom, a helicopter with a searchlight at night. |
+| HUD | A minimap with a blip per cluster (red when an alarm is open), cash from your instance count, heat stars from open alarms. Wide screens only, in the margins, never takes a click. |
+| Reacts | A success notification shows **JOB DONE** and adds cash; an error shows **HEAT RISING**, flashes the edges red and blue and sends a chase down the road. |
+| Radio | Four invented stations (synthwave, talk, club, swamp country) as text in the corner; click to change. No sound. |
+| Cheats | Type outside a text field: up-up-down-down-left-right-left-right-B-A (flamingo traffic), `HEATWAVE`, `COOLDOWN`, `PATCHNOW`, `NIGHTDRIVE`, `SUNRISE`, `RADIO`. |
+
 Click a theme's name for its screenshot. All of them together:
 
 ![Theme catalogue](images/00-catalogue.png)

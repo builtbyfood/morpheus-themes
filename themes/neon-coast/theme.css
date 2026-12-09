@@ -1,0 +1,77 @@
+/* Neon Coast — theme.css (v0.11.0)
+   An open-world crime-caper homage set on a neon beach coast. Original art, names and jokes: no game, studio,
+   logo, font, character or map from any real game. Fonts: Bebas Neue and Poppins (SIL OFL), served from the
+   appliance. The scripted parts (traffic, HUD, radio, cheats) live in assets/features.js. */
+@font-face { font-family: "MT Bebas"; font-weight: 400; font-display: swap; src: url("mt/bebas-400.woff2") format("woff2"); }
+@font-face { font-family: "MT Poppins"; font-weight: 400; font-display: swap; src: url("mt/poppins-400.woff2") format("woff2"); }
+@font-face { font-family: "MT Poppins"; font-weight: 600; font-display: swap; src: url("mt/poppins-600.woff2") format("woff2"); }
+@font-face { font-family: "MT Poppins"; font-weight: 800; font-display: swap; src: url("mt/poppins-800.woff2") format("woff2"); }
+
+html[data-theme="neon-coast"] body, html[data-theme="neon-coast"] input, html[data-theme="neon-coast"] select,
+html[data-theme="neon-coast"] textarea, html[data-theme="neon-coast"] button { font-family: "MT Poppins", "Segoe UI", Arial, sans-serif; }
+html[data-theme="neon-coast"] ::selection { background: #ff3e9a; color: #fff; }
+html[data-theme="neon-coast"] body { background: linear-gradient(180deg, #1a0d2e 0%, #140a24 55%, #10081d 100%) fixed !important; }
+
+/* header: night-drive gradient with a neon pink edge */
+html[data-theme="neon-coast"] #app-header > header, html[data-theme="neon-coast"] #app-header {
+  background: linear-gradient(90deg, #2a0f4a 0%, #4a1460 45%, #2a0f4a 100%) !important;
+}
+html[data-theme="neon-coast"] #app-header { box-shadow: 0 2px 0 #ff3e9a, 0 0 18px rgba(255,62,154,.45) !important; }
+html[data-theme="neon-coast"] #app-header a, html[data-theme="neon-coast"] #app-header a *, html[data-theme="neon-coast"] #app-header button,
+html[data-theme="neon-coast"] #app-header [class*="_toolbar-right_"], html[data-theme="neon-coast"] #app-header [class*="_toolbar-right_"] * { color: #fbeffa !important; }
+html[data-theme="neon-coast"] #app-header [class*="_top-nav_"] * {
+  color: #22e3d3 !important; font-family: "MT Bebas", "MT Poppins", sans-serif; font-size: 17px; letter-spacing: .08em; text-transform: uppercase;
+}
+html[data-theme="neon-coast"] #app-header [class*="_top-nav_"] a:hover { background: rgba(34,227,211,.14) !important; text-shadow: 0 0 8px #22e3d3; }
+html[data-theme="neon-coast"] #app-header [class*="_sub-nav_"] { background: #1a0d2e !important; }
+html[data-theme="neon-coast"] #app-header input { background: #140a24 !important; color: #fbeffa !important; border: 1px solid #ff3e9a !important; }
+
+/* panels: dark glass with a neon edge that lights up on hover */
+html[data-theme="neon-coast"] .dashboard-widget {
+  background: rgba(31,16,54,.92) !important; border: 1px solid rgba(255,62,154,.35) !important; border-radius: 10px !important;
+  box-shadow: 0 6px 20px rgba(0,0,0,.35) !important; transition: box-shadow .25s, border-color .25s;
+}
+html[data-theme="neon-coast"] .dashboard-widget:hover { border-color: #22e3d3 !important; box-shadow: 0 0 0 1px #22e3d3, 0 0 22px rgba(34,227,211,.25) !important; }
+html[data-theme="neon-coast"] .dashboard-widget-header {
+  font-family: "MT Bebas", sans-serif !important; font-size: 22px !important; letter-spacing: .06em; text-transform: uppercase;
+  border-bottom: 1px solid rgba(255,62,154,.4) !important; background: transparent !important;
+}
+html[data-theme="neon-coast"] .dashboard-widget-header, html[data-theme="neon-coast"] .dashboard-widget-header * { color: #ff3e9a !important; text-shadow: 2px 2px 0 rgba(34,227,211,.35); }
+html[data-theme="neon-coast"] h1, html[data-theme="neon-coast"] h2 { font-family: "MT Bebas", sans-serif; letter-spacing: .05em; color: #fbeffa; }
+html[data-theme="neon-coast"] h1.title { font-size: 34px; text-shadow: 3px 3px 0 #ff3e9a, 6px 6px 0 rgba(34,227,211,.35); }
+html[data-theme="neon-coast"] a { color: #22e3d3; }
+html[data-theme="neon-coast"] .btn-primary, html[data-theme="neon-coast"] .btn.btn-primary {
+  background: linear-gradient(90deg, #ff3e9a, #ff8a3d) !important; border: 0 !important; color: #fff !important; border-radius: 20px !important;
+  font-weight: 800; letter-spacing: .03em; box-shadow: 0 0 14px rgba(255,62,154,.45) !important;
+}
+html[data-theme="neon-coast"] .btn-primary:hover { filter: brightness(1.12); }
+
+/* captions */
+html[data-theme="neon-coast"] h1.title::after {
+  display: block; margin-top: 2px; font: 600 11px/1.5 "MT Poppins", sans-serif; letter-spacing: .14em; text-transform: uppercase;
+  color: #22e3d3; text-shadow: none;
+}
+html[data-theme="neon-coast"] body h1.title::after                                    { content: "Neon Coast · stay out of trouble"; }
+html[data-theme="neon-coast"] body[data-page="instances/index"] h1.title::after       { content: "The crew · everyone on the payroll"; }
+html[data-theme="neon-coast"] body[data-page="serverGroups/index"] h1.title::after    { content: "Turf · the blocks you run"; }
+html[data-theme="neon-coast"] body[data-page^="clouds"] h1.title::after              { content: "Territories"; }
+html[data-theme="neon-coast"] body[data-page^="backups/"] h1.title::after             { content: "The stash · stored off-site, obviously"; }
+html[data-theme="neon-coast"] body[data-page^="networks/"] h1.title::after            { content: "Getaway routes"; }
+html[data-theme="neon-coast"] body[data-page^="storage"] h1.title::after              { content: "Lockups"; }
+html[data-theme="neon-coast"] body[data-page^="provisioning/catalog"] h1.title::after { content: "Jobs board · pick your next score"; }
+html[data-theme="neon-coast"] body[data-page^="workflows/"] h1.title::after,
+html[data-theme="neon-coast"] body[data-page^="tasks/"] h1.title::after               { content: "The plan · step by step, no improvising"; }
+html[data-theme="neon-coast"] body[data-page^="policies"] h1.title::after             { content: "House rules · no heat on the causeway"; }
+html[data-theme="neon-coast"] body[data-page^="logs"] h1.title::after                 { content: "Police scanner"; }
+html[data-theme="neon-coast"] body[data-page^="users"] h1.title::after                { content: "Contacts"; }
+html[data-theme="neon-coast"] body[data-page^="reports"] h1.title::after              { content: "The books"; }
+
+html[data-theme="neon-coast"] body[data-page="dashboard/index"] .main.container::before {
+  content: "WELCOME BACK TO THE COAST  ·  ALL CREW ACCOUNTED FOR  ·  KEEP THE HEAT DOWN";
+  display: block; margin: 16px 0 14px; padding: 10px 16px; border-radius: 10px;
+  background: linear-gradient(90deg, rgba(255,62,154,.2), rgba(34,227,211,.12)); border: 1px solid rgba(255,62,154,.5);
+  font: 400 21px/1.3 "MT Bebas", sans-serif; letter-spacing: .1em; color: #ffd23f; text-shadow: 2px 2px 0 #ff3e9a;
+}
+html[data-theme="neon-coast"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="neon-coast"] tr.empty-table-tableRow td::after { content: "Nothing here. Lay low."; font-size: 13px; color: #b9a6d6; }
+html[data-theme="neon-coast"] footer.footer { border-top: 2px solid #22e3d3 !important; box-shadow: 0 -2px 14px rgba(34,227,211,.25); }

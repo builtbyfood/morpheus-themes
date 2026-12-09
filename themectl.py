@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # morpheus-themes / themectl.py
-# Version: 0.10.1
+# Version: 0.11.0
 # Builds and registers custom UI themes on an HPE Morpheus 9.1+ appliance.
 #
 # How it works (verified on Morpheus 9.1.0):
@@ -26,7 +26,7 @@ import shutil
 import subprocess
 import sys
 
-VERSION = "0.10.1"
+VERSION = "0.11.0"
 
 STORAGE = "/var/opt/morpheus/nginx/storage/assets"
 MANIFESTS = [
@@ -453,6 +453,16 @@ def build(spec, effects=True):
                 fx_css = read_text(fx).replace('html[data-theme="', 'html:not(.mt-fx-off)[data-theme="')
                 layer += "\n/* ---- effects.css (off when <html> has .mt-fx-off) ---- */\n"
                 layer += ':root[data-theme="%s"]{--mt-fx:1}\n' % code + fx_css
+            # 0.11.0: a theme may ship assets/features.js (scripted effects). Mark it in the CSS with a short
+            # hash of the script: the plugin sees the marker, loads the runtime and mt/features.js?v=<hash>, and
+            # a changed script also changes app.css, so the page gets a fresh versioned folder.
+            feat = os.path.join(spec["_dir"], "assets", "features.js")
+            if effects and os.path.exists(feat):
+                import hashlib
+                with open(feat, "rb") as f:
+                    fh = hashlib.sha1(f.read()).hexdigest()[:10]
+                layer += '\n/* ---- features.js %s ---- */\n:root[data-theme="%s"]{--mt-features:"%s"}\n' % (fh, code, fh)
+                print("  features.js      %s" % fh)
             css += layer
             # The newer React pages (User Settings, Administration...) never link the theme's app.css;
             # the plugin loads this lighter file there instead (no 1 MB legacy layer, same theme layer).

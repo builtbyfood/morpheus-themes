@@ -1,4 +1,4 @@
-// morpheus-themes plugin - build.gradle (v0.10.1)
+// morpheus-themes plugin - build.gradle (v0.11.0)
 import groovy.json.JsonSlurper
 
 buildscript {
