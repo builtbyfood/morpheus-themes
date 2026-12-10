@@ -2,7 +2,7 @@
 
 Custom UI themes for **HPE Morpheus 9.1+** (tested on 9.1.0), each user picks their own.
 
-Version: 0.11.0 · MIT licence · community project, not affiliated with or supported by HPE.
+Version: 0.11.1 · MIT licence · community project, not affiliated with or supported by HPE.
 
 ![Theme catalogue](docs/images/00-catalogue.png)
 
@@ -10,6 +10,8 @@ Version: 0.11.0 · MIT licence · community project, not affiliated with or supp
 
 - **24 themes**, from calm (Glacier, Ember) to loud (Holiday Heist, Web 1996, Wasteland Run), plus a **Nerd Pack** (Gear Works, Space Opera, Dungeon Delve, 8-Bit Arcade, Brick Space) and **Neon Coast**, the first theme with scripted features — see the
   [catalogue](docs/themes.md).
+
+  ![Neon Coast at dusk](docs/images/neon-coast-dusk.png)
 - **Per-user choice** in the built-in **User Settings → Theme** dropdown. One user's theme never changes
   anyone else's view.
 - **Effects** (snow, scanlines, starfields, dust storms, a vent that opens now and then…) in pure CSS:

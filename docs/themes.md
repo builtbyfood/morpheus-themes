@@ -44,6 +44,13 @@ captions are original: no franchise names, logos, characters or quotes.
 The first theme with **scripted features** ([how they work](features.md)). An open-world crime-caper homage
 on a neon beach coast — original art, names and jokes, nothing from any real game.
 
+![Neon Coast at dusk: neon dashboard, minimap, cash and heat stars, a banner plane and a police chase on the coast road](images/neon-coast-dusk.png)
+
+![Neon Coast at night](images/neon-coast-night.png)
+
+*Screenshots from a stand-in dashboard at 1920×1080, caught mid-cheat (`PATCHNOW` and `HEATWAVE`); the HUD
+numbers are sample values. On an appliance they come from your own instances, clusters and alarms.*
+
 | Part | What it does |
 |---|---|
 | Look | Dusk purple, hot pink and teal; Bebas Neue HUD type and Poppins; neon-edged glass panels; crew captions ("Turf", "The stash", "Police scanner"). |

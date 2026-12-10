@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # morpheus-themes / tools/make-packs.py
-# Version: 0.11.0
+# Version: 0.11.1
 # Turns every theme folder under themes/ into a single <code>.mtheme.json pack (theme.json, theme.css,
 # effects.css and assets/ in one file; binary assets as base64) for publishing with a release.
 # Usage: python3 tools/make-packs.py [output-dir]      (default: dist/packs)

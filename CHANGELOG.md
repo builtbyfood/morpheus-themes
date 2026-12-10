@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.11.1 — 2026-12-09
+- Docs: Neon Coast screenshots (dusk and night) in the catalogue and the README. No theme, plugin or tool changes.
+
 ## 0.11.0 — 2026-12-09
 - New: **scripted features**. A theme can ship `assets/features.js`; `themectl.py` marks it in the theme's CSS
   (`--mt-features`, a hash of the script) and the plugin loads a shared runtime (`mt-runtime.js`) and the
