@@ -61,6 +61,27 @@ numbers are sample values. On an appliance they come from your own instances, cl
 | Radio | Four invented stations (synthwave, talk, club, swamp country) as text in the corner; click to change. No sound. |
 | Cheats | Type outside a text field: up-up-down-down-left-right-left-right-B-A (flamingo traffic), `HEATWAVE`, `COOLDOWN`, `PATCHNOW`, `NIGHTDRIVE`, `SUNRISE`, `RADIO`. |
 
+## Featured: Kilobit
+
+A classic 90s desktop media-player skin with a **working player** in the margins ([scripted features](features.md)).
+Built from scratch: no player name, mascot, tagline or skin artwork from any real player, and no sound is ever played.
+
+| Part | What it does |
+|---|---|
+| Look | Gunmetal chrome with one-pixel bevels, ridged title bars with tiny window buttons on every panel, green-on-black LCD tables with blue row selection, page titles on an LCD strip with a scrolling caption, chrome scrollbars. VT323 and Silkscreen. |
+| Player | Drag it by its title bar (the windows move together; position remembered). Time (click for remaining), a mini analyzer / oscilloscope (click to switch), scrolling title, kbps / kHz / stereo, seek, volume, balance, previous / play / pause / stop / next / eject, shuffle, repeat, shade and close. Starts in the left margin on wide screens, shaded in the corner on narrower ones. |
+| Playlist | Your instances as the tracks when Morpheus lets the page read them, otherwise an invented album ("DJ Failover — Uptime (Extended Mix)"). Double-click to play. |
+| Equalizer | Ten bands and a preamp that dance with the music; click a band to set it (it really shapes the visualizer), presets including DATACENTER and FAN NOISE. |
+| Backdrop | A full-width spectrum analyzer behind the page that follows the player and stops when you press stop; a static one when scripts are off. |
+| Keys | After clicking the player: Z previous, X play, C pause, V stop, B next. Never while typing. |
+| Reacts | A success notification scrolls "OK: …" and kicks the bass; an error scrolls "SKIPPED: …" and turns the bars red. |
+| Cheats | Up-up-down-down-left-right-left-right-B-A (disco), `ELEVEN`, `VISUAL`. |
+
+![Kilobit on a live Morpheus 9.1 dashboard: the player and playlist in the margin, ridged title bars, LCD panels and the analyzer along the bottom](images/kilobit-dashboard.png)
+
+*Live on a real appliance; instance names, addresses and the user name are blurred. The playlist is that
+appliance's own instances.*
+
 Click a theme's name for its screenshot. All of them together:
 
 ![Theme catalogue](images/00-catalogue.png)

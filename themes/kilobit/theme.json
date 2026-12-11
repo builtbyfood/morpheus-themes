@@ -1,0 +1,24 @@
+{
+  "code": "kilobit",
+  "name": "Kilobit",
+  "description": "Classic 90s desktop media-player skin: gunmetal chrome with bevels, ridged title bars, green-on-black LCD tables and scrolling captions, and a working player in the margins — draggable player, playlist and equalizer windows, a live spectrum analyzer and oscilloscope, a full-width visualizer behind the page, Z X C V B transport keys, and reactions to Morpheus notifications",
+  "base": "hpedark",
+  "dark": true,
+  "neutrals": [[0, "#000000"], [0.11, "#101018"], [0.133, "#16161f"], [0.22, "#2b2b39"], [0.5, "#77778f"], [1, "#e8e8f2"]],
+  "accents": [
+    {"hues": [140, 195], "minSat": 0.3, "color": "#00e05a", "ref": "#01a982"},
+    {"hues": [195, 225], "minSat": 0.3, "color": "#3c6cff", "ref": "#146e97"}
+  ],
+  "vars": {
+    "--mt-accent": "#00e05a",
+    "--mt-lcd": "#00ff66",
+    "--mt-lcd-dim": "#0a7a34",
+    "--mt-chrome": "#2b2b39",
+    "--mt-chrome-hi": "#565672",
+    "--mt-chrome-lo": "#0f0f17",
+    "--mt-ridge": "#b9a96e",
+    "--mt-select": "#1d36b8",
+    "--mt-bg": "#101018",
+    "--mt-fg": "#e8e8f2"
+  }
+}

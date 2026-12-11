@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.12.1 — 2026-12-11
+- Kilobit: panel title bars no longer draw their gold stripes through the title. The bar is now a row: stripes,
+  the title (plain text, icon + text, or several parts), stripes ending in the three window buttons. Seen on
+  Morpheus panels whose titles carry an icon (Environment, System Status, Favorites, Alarms…).
+
+## 0.12.0 — 2026-12-11
+- New theme: **Kilobit**, a classic 90s desktop media-player skin built from scratch. Gunmetal chrome with
+  bevels, ridged title bars on every panel, green-on-black LCD tables, LCD page titles with scrolling captions.
+  Scripted features: a draggable player, playlist (your instances when readable) and equalizer; a live mini
+  analyzer and oscilloscope; a full-width analyzer behind the page that follows play / pause / stop; Z X C V B
+  transport keys; "OK:" / "SKIPPED:" reactions to Morpheus notifications; three cheats. No sound is played.
+  VT323 and Silkscreen (OFL). Backdrop: `tools/kilobit_scene.py`.
+- Plugin: names the new theme; upload the new jar.
+
 ## 0.11.1 — 2026-12-09
 - Docs: Neon Coast screenshots (dusk and night) in the catalogue and the README. No theme, plugin or tool changes.
 

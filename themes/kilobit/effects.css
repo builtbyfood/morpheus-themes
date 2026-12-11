@@ -1,0 +1,21 @@
+/* Kilobit — effects.css (v0.12.0)
+   A spectrum analyzer along the bottom of every page: tall at both sides, low behind the content, gently
+   breathing. When the theme's features.js runs, it draws a live analyzer that follows the player (and stops
+   when you press stop) and hides this static one. Fainter away from the dashboard. */
+html[data-theme="kilobit"] body::after {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 26vh; z-index: -2; pointer-events: none;
+  background: url("mt/scene.svg") 50% 100% / 100% 100% no-repeat; opacity: .85;
+  -webkit-mask-image: linear-gradient(to top, #000 70%, transparent),
+    linear-gradient(to right, #000 0, #000 calc(50% - 640px), rgba(0,0,0,.3) calc(50% - 520px), rgba(0,0,0,.3) calc(50% + 520px), #000 calc(50% + 640px), #000 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to top, #000 70%, transparent),
+    linear-gradient(to right, #000 0, #000 calc(50% - 640px), rgba(0,0,0,.3) calc(50% - 520px), rgba(0,0,0,.3) calc(50% + 520px), #000 calc(50% + 640px), #000 100%);
+  mask-composite: intersect;
+}
+html[data-theme="kilobit"].kb-live body::after { display: none; }
+html[data-theme="kilobit"] body:not([data-page="dashboard/index"])::after { opacity: .45; }
+html[data-theme="kilobit"] #mt-layer-scene {
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(50% - 640px), rgba(0,0,0,.3) calc(50% - 520px), rgba(0,0,0,.3) calc(50% + 520px), #000 calc(50% + 640px), #000 100%);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(50% - 640px), rgba(0,0,0,.3) calc(50% - 520px), rgba(0,0,0,.3) calc(50% + 520px), #000 calc(50% + 640px), #000 100%);
+}
+html[data-theme="kilobit"] body:not([data-page="dashboard/index"]) #mt-layer-scene { opacity: .5; }

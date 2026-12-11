@@ -1,0 +1,117 @@
+/* Kilobit — theme.css (v0.12.1)
+   A classic 90s desktop media-player skin, done from scratch: gunmetal chrome with one-pixel bevels, ridged title
+   bars with tiny window buttons, green-on-black LCD tables, scrolling LCD captions. No player name, mascot,
+   tagline or skin artwork from any real player. Fonts: VT323 and Silkscreen (SIL OFL), served from the
+   appliance. The working player, playlist, equalizer and visualizer are in assets/features.js. */
+@font-face { font-family: "MT VT323"; font-weight: 400; font-display: swap; src: url("mt/vt323-400.woff2") format("woff2"); }
+@font-face { font-family: "MT Silkscreen"; font-weight: 400; font-display: swap; src: url("mt/silkscreen-400.woff2") format("woff2"); }
+@font-face { font-family: "MT Silkscreen"; font-weight: 700; font-display: swap; src: url("mt/silkscreen-700.woff2") format("woff2"); }
+
+html[data-theme="kilobit"] body { background: #101018 radial-gradient(ellipse at 50% -20%, #22223a 0%, #101018 60%) fixed !important; }
+html[data-theme="kilobit"] ::selection { background: #1d36b8; color: #fff; }
+
+/* bevel helpers, used everywhere: raised chrome and sunken LCD */
+html[data-theme="kilobit"] .dashboard-widget, html[data-theme="kilobit"] #app-header,
+html[data-theme="kilobit"] .btn, html[data-theme="kilobit"] .modal-content {
+  box-shadow: inset 1px 1px 0 #565672, inset -1px -1px 0 #0f0f17, 0 0 0 1px #000 !important;
+}
+
+/* header: one long chrome bar with a ridged strip and LCD-green nav */
+html[data-theme="kilobit"] #app-header > header, html[data-theme="kilobit"] #app-header {
+  background: linear-gradient(#3a3a4e, #2b2b39 55%, #23232f) !important;
+}
+html[data-theme="kilobit"] #app-header a, html[data-theme="kilobit"] #app-header a *, html[data-theme="kilobit"] #app-header button,
+html[data-theme="kilobit"] #app-header [class*="_toolbar-right_"], html[data-theme="kilobit"] #app-header [class*="_toolbar-right_"] * { color: #e8e8f2 !important; }
+html[data-theme="kilobit"] #app-header [class*="_top-nav_"] * {
+  font-family: "MT Silkscreen", "Courier New", monospace !important; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #00ff66 !important;
+}
+html[data-theme="kilobit"] #app-header [class*="_top-nav_"] a:hover { background: #000 !important; box-shadow: inset 1px 1px 0 #0f0f17, inset -1px -1px 0 #565672; }
+html[data-theme="kilobit"] #app-header [class*="_sub-nav_"] { background: #1c1c27 !important; }
+html[data-theme="kilobit"] #app-header input { background: #000 !important; color: #00ff66 !important; border: 0 !important; font-family: "MT VT323", monospace !important; font-size: 17px !important;
+  box-shadow: inset 1px 1px 0 #0f0f17, inset -1px -1px 0 #565672 !important; }
+
+/* panels are player windows: chrome frame, ridged title bar with three tiny buttons */
+html[data-theme="kilobit"] .dashboard-widget { background: #2b2b39 !important; border: 0 !important; border-radius: 0 !important; padding: 3px !important; }
+html[data-theme="kilobit"] .dashboard-widget-header {
+  display: flex !important; align-items: center; gap: 8px; min-height: 20px; padding: 2px 6px !important; margin: 0 0 4px !important;
+  background: #2b2b39 !important; border: 0 !important; border-radius: 0 !important;
+}
+html[data-theme="kilobit"] .dashboard-widget-header, html[data-theme="kilobit"] .dashboard-widget-header * {
+  font-family: "MT Silkscreen", "Courier New", monospace !important; font-size: 11px !important; letter-spacing: .12em; text-transform: uppercase; color: #e8e8f2 !important;
+}
+/* the stripes are two flexible pieces either side of the title, so they never run under it (works whether the
+   title is plain text, an icon plus text, or several elements); the right piece ends in three tiny buttons */
+html[data-theme="kilobit"] .dashboard-widget-header::before,
+html[data-theme="kilobit"] .dashboard-widget-header::after { content: ""; flex: 1 1 0; min-width: 16px; height: 9px; }
+html[data-theme="kilobit"] .dashboard-widget-header::before {
+  order: -1; background: repeating-linear-gradient(#b9a96e 0 1px, transparent 1px 3px);
+}
+html[data-theme="kilobit"] .dashboard-widget-header::after {
+  order: 99; min-width: 52px;
+  background: linear-gradient(#565672, #565672) right 22px top 0 / 8px 8px no-repeat,
+              linear-gradient(#565672, #565672) right 11px top 0 / 8px 8px no-repeat,
+              linear-gradient(#565672, #565672) right 0 top 0 / 8px 8px no-repeat,
+              repeating-linear-gradient(#b9a96e 0 1px, transparent 1px 3px) left 0 top 0 / calc(100% - 38px) 9px no-repeat;
+}
+html[data-theme="kilobit"] .dashboard-widget-header > * { flex: 0 0 auto; background: transparent !important; }
+/* the content of every window is an LCD: black, green text, blue selection */
+html[data-theme="kilobit"] .dashboard-widget table, html[data-theme="kilobit"] .dashboard-widget .widget-body,
+html[data-theme="kilobit"] .dashboard-widget [class*="body"] { background: #000 !important; }
+html[data-theme="kilobit"] .dashboard-widget table, html[data-theme="kilobit"] .dashboard-widget table * { color: #00ff66; border-color: #0a3a1c !important; }
+html[data-theme="kilobit"] .dashboard-widget table th { color: #0aa84a !important; font-family: "MT Silkscreen", monospace; font-size: 10px; letter-spacing: .08em; }
+html[data-theme="kilobit"] .dashboard-widget table tr:hover td { background: #1d36b8 !important; color: #fff !important; }
+html[data-theme="kilobit"] table.table, html[data-theme="kilobit"] .table { background: #050508; }
+html[data-theme="kilobit"] .table > tbody > tr:hover > td { background: #1d36b8 !important; }
+html[data-theme="kilobit"] a { color: #00ff66; }
+html[data-theme="kilobit"] a:hover { color: #fff; }
+
+/* buttons: raised chrome that sinks when pressed */
+html[data-theme="kilobit"] .btn, html[data-theme="kilobit"] .btn-primary, html[data-theme="kilobit"] .btn.btn-primary {
+  background: linear-gradient(#45455c, #2f2f40) !important; border: 0 !important; border-radius: 0 !important; color: #e8e8f2 !important;
+  font-family: "MT Silkscreen", monospace !important; font-size: 11px !important; letter-spacing: .06em; text-transform: uppercase;
+}
+html[data-theme="kilobit"] .btn-primary { color: #00ff66 !important; }
+html[data-theme="kilobit"] .btn:active { box-shadow: inset 1px 1px 0 #0f0f17, inset -1px -1px 0 #565672 !important; transform: translate(1px, 1px); }
+html[data-theme="kilobit"] input.form-control, html[data-theme="kilobit"] select.form-control, html[data-theme="kilobit"] textarea.form-control {
+  background: #000 !important; color: #00ff66 !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: inset 1px 1px 0 #0f0f17, inset -1px -1px 0 #565672 !important;
+}
+
+/* page title on an LCD strip, with a scrolling marquee caption underneath */
+html[data-theme="kilobit"] h1.title {
+  display: inline-block; font-family: "MT VT323", monospace !important; font-size: 34px !important; line-height: 1; color: #00ff66 !important;
+  background: #000; padding: 4px 12px 2px; text-shadow: 0 0 6px rgba(0,255,102,.45);
+  box-shadow: inset 1px 1px 0 #0f0f17, inset -1px -1px 0 #565672, 0 0 0 3px #2b2b39, 0 0 0 4px #000;
+}
+html[data-theme="kilobit"] h1.title::after {
+  display: block; overflow: hidden; white-space: nowrap; max-width: 420px; margin-top: 3px;
+  font: 400 17px/1.1 "MT VT323", monospace; color: #0aa84a; text-shadow: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme="kilobit"] h1.title::after { padding-left: 100%; animation: kb-marquee 14s linear infinite; }
+}
+@keyframes kb-marquee { to { transform: translateX(-100%); } }
+html[data-theme="kilobit"] body h1.title::after                                    { content: "*** Kilobit · 128 kbps · 44 kHz · stereo ***"; }
+html[data-theme="kilobit"] body[data-page="instances/index"] h1.title::after       { content: "*** Now playing: every instance you own · shuffle is off for a reason ***"; }
+html[data-theme="kilobit"] body[data-page="serverGroups/index"] h1.title::after    { content: "*** Clusters · the amplifiers · do not turn it up to 11 ***"; }
+html[data-theme="kilobit"] body[data-page^="backups/"] h1.title::after             { content: "*** Backups · the B-sides you will need one day ***"; }
+html[data-theme="kilobit"] body[data-page^="networks/"] h1.title::after            { content: "*** Networks · patch cables, all the way down ***"; }
+html[data-theme="kilobit"] body[data-page^="storage"] h1.title::after              { content: "*** Storage · your record collection, now in petabytes ***"; }
+html[data-theme="kilobit"] body[data-page^="provisioning/catalog"] h1.title::after { content: "*** Catalog · the request line is open ***"; }
+html[data-theme="kilobit"] body[data-page^="workflows/"] h1.title::after,
+html[data-theme="kilobit"] body[data-page^="tasks/"] h1.title::after               { content: "*** Automation · the playlist that plays itself ***"; }
+html[data-theme="kilobit"] body[data-page^="logs"] h1.title::after                 { content: "*** Logs · the liner notes ***"; }
+html[data-theme="kilobit"] body[data-page^="users"] h1.title::after                { content: "*** Users · the fan club ***"; }
+
+html[data-theme="kilobit"] body[data-page="dashboard/index"] .main.container::before {
+  content: "1. KILOBIT - MORPHEUS (DASHBOARD MIX)   ·   0:00 / ∞   ·   128 KBPS   ·   44 KHZ   ·   STEREO";
+  display: block; margin: 14px 0; padding: 6px 12px; background: #000; color: #00ff66; font: 400 22px/1.1 "MT VT323", monospace;
+  text-shadow: 0 0 6px rgba(0,255,102,.4); box-shadow: inset 1px 1px 0 #0f0f17, inset -1px -1px 0 #565672, 0 0 0 3px #2b2b39, 0 0 0 4px #000;
+}
+html[data-theme="kilobit"] tr.empty-table-tableRow td { font-size: 0 !important; }
+html[data-theme="kilobit"] tr.empty-table-tableRow td::after { content: "[ playlist empty — drop some files here ]"; font: 400 18px "MT VT323", monospace; color: #0aa84a; }
+html[data-theme="kilobit"] footer.footer { border-top: 2px solid #2b2b39 !important; }
+
+/* chrome scrollbars */
+html[data-theme="kilobit"] ::-webkit-scrollbar { width: 12px; height: 12px; background: #16161f; }
+html[data-theme="kilobit"] ::-webkit-scrollbar-thumb { background: linear-gradient(90deg, #45455c, #2f2f40); box-shadow: inset 1px 1px 0 #565672, inset -1px -1px 0 #0f0f17; }

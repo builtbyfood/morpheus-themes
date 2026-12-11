@@ -1,6 +1,6 @@
 # Install, upgrade, remove
 
-Version: 0.11.1 · Tested on HPE Morpheus 9.1.0 (single appliance). Appliance commands need root: each one below
+Version: 0.12.1 · Tested on HPE Morpheus 9.1.0 (single appliance). Appliance commands need root: each one below
 carries its own `sudo`.
 
 ## What gets installed where
@@ -54,7 +54,7 @@ Or straight from a GitHub release:
 
 ```bash
 sudo /opt/morpheus-themes/themectl.py fetch --release            # every pack in the latest release
-sudo /opt/morpheus-themes/themectl.py fetch --release v0.11.1     # a given release
+sudo /opt/morpheus-themes/themectl.py fetch --release v0.12.1     # a given release
 ```
 
 ## 3. Choose

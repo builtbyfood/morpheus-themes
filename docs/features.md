@@ -1,6 +1,6 @@
 # Scripted features (theme authors)
 
-Version: 0.11.1
+Version: 0.12.1
 
 A theme is normally CSS plus artwork. From 0.11.0 a theme can also ship **`assets/features.js`**: a script
 that runs on every page for users who picked that theme. Neon Coast is the worked example

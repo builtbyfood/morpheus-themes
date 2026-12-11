@@ -2,13 +2,13 @@
 
 Custom UI themes for **HPE Morpheus 9.1+** (tested on 9.1.0), each user picks their own.
 
-Version: 0.11.1 · MIT licence · community project, not affiliated with or supported by HPE.
+Version: 0.12.1 · MIT licence · community project, not affiliated with or supported by HPE.
 
 ![Theme catalogue](docs/images/00-catalogue.png)
 
 ## What you get
 
-- **24 themes**, from calm (Glacier, Ember) to loud (Holiday Heist, Web 1996, Wasteland Run), plus a **Nerd Pack** (Gear Works, Space Opera, Dungeon Delve, 8-Bit Arcade, Brick Space) and **Neon Coast**, the first theme with scripted features — see the
+- **25 themes**, from calm (Glacier, Ember) to loud (Holiday Heist, Web 1996, Wasteland Run), plus a **Nerd Pack** (Gear Works, Space Opera, Dungeon Delve, 8-Bit Arcade, Brick Space) and two with scripted features: **Neon Coast** and **Kilobit** — see the
   [catalogue](docs/themes.md).
 
   ![Neon Coast at dusk](docs/images/neon-coast-dusk.png)
